@@ -1,30 +1,63 @@
-# Jeeph Packs
+![Jeeph Packs — Animation skills for OpenCode](docs/jeeph-packs.svg)
 
-Reusable OpenCode skills for character modeling, animation direction, and Blender scene production. This release is **v1.0.0**.
+<p align="center">
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.0.0/jeeph-packs-v1.0.0.zip">Download v1.0.0</a></strong>
+  &nbsp; · &nbsp; <a href="#install">Install</a>
+  &nbsp; · &nbsp; <a href="#skills">Skills</a>
+  &nbsp; · &nbsp; <a href="docs/dependencies.md">Dependencies</a>
+</p>
+
+**Jeeph Packs** helps animators plan character performances and build shots in Blender with [OpenCode](https://opencode.ai/). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan. The pack includes five skills and the editable [Jeeph character model](skills/jeeph-animation-packs-character-model/references/roblox/models.md).
+
+## Try a shot
+
+Paste this prompt into OpenCode after installation:
+
+```text
+@jeeph-packs Plan a two-second shot at 24 fps. Jeeph hears a noise,
+freezes, then turns to look. Give me the key poses, frame numbers
+and a camera angle that keeps the eyes visible.
+```
+
+One way to time those 48 frames:
+
+| Frames | Performance | Camera |
+| :--- | :--- | :--- |
+| **01–08** | Jeeph hears the noise. The eyes move first. | Start in a three-quarter close-up. |
+| **09–20** | Hold the shoulders still and let the smile fade. | Hold the frame so the change reads. |
+| **21–36** | Turn the head, then let the shoulders follow. | Leave space in the direction of the turn. |
+| **37–48** | Settle into the new pose with a small blink. | Stay on the reaction before cutting away. |
 
 ## Install
 
-1. Download this repository as a ZIP and extract it.
-2. Copy the five directories inside `skills/` into your OpenCode global skills directory (`~/.config/opencode/skills/`). On Windows, this is commonly `%USERPROFILE%\.config\opencode\skills\`.
-3. Keep each skill directory name intact. The legacy `jeeph-packs-animation` redirect is included for compatibility.
-4. Restart or reload OpenCode if the skills do not appear, then invoke `@jeeph-packs`.
+1. Download `jeeph-packs-v1.0.0.zip` from the [release page](https://github.com/jeeph12o/jeeph-packs/releases/tag/v1.0.0) and extract it.
+2. Copy all five folders **inside** [`skills/`](skills/) to one of the locations below. Keep the folder names and contents intact so the skills can find one another.
+3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 
-## Included skills
+| Install for | Destination |
+| --- | --- |
+| One project | `.opencode/skills/` in the project root |
+| All projects on Windows | `%USERPROFILE%\.config\opencode\skills\` |
+| All projects on macOS or Linux | `~/.config/opencode/skills/` |
 
-- `jeeph-packs` — workflow routing and source organization
-- `jeeph-packs-animation` — legacy animation redirect
-- `jeeph-animation-packs-direction` — acting, choreography, timing and lip sync
-- `jeeph-animation-packs-production` — scenes, cameras, lighting, effects and rendering
-- `jeeph-animation-packs-character-model` — character design, Blender models and rigging guidance
+## Skills
 
-## Dependencies
+Start with `@jeeph-packs` for a complete shot, or call a specialist directly.
 
-The pack expects the OpenCode `browser` and `watch` skills for web-reference and video-research workflows. Blender, HyperFrames and specialized framing tools are needed only for workflows that use them. See `docs/dependencies.md`.
+| OpenCode skill | When to use it |
+| --- | --- |
+| [`@jeeph-packs`](skills/jeeph-packs/SKILL.md) | Coordinate a shot across skills or organize references by source. |
+| [`@jeeph-animation-packs-character-model`](skills/jeeph-animation-packs-character-model/SKILL.md) | Build a character, set up facial controls and check deformation. |
+| [`@jeeph-animation-packs-direction`](skills/jeeph-animation-packs-direction/SKILL.md) | Block poses, time dialogue and choreograph movement. |
+| [`@jeeph-animation-packs-production`](skills/jeeph-animation-packs-production/SKILL.md) | Stage a scene, frame the action and plan lights, effects and renders. |
+| [`@jeeph-packs-animation`](skills/jeeph-packs-animation/SKILL.md) | Run older prompts through Animation Direction. |
 
-## Assets and third-party references
+**External tools.** The v1.0.0 controller checks `browser` and `watch` at startup for web and video research. Blender, HyperFrames and `blender-camera-framing` support specific production tasks. See [dependencies](docs/dependencies.md).
 
-The character-model skill includes the Jeeph Blender model. Its use is governed by [`LICENSE-JEEPH.md`](LICENSE-JEEPH.md), separately from the MIT-licensed skill instructions and scripts. Cinder and third-party media are not bundled. Source-specific guidance should cite and link to references; only add third-party material when its license or written permission allows redistribution.
+## Model and licenses
 
-## License
+Open [Jeeph.blend](skills/jeeph-animation-packs-character-model/assets/roblox/Jeeph.blend) in Blender. You can pose, edit and animate Jeeph, including for commercial renders. Credit Jeeph as the creator where reasonably practicable. Sharing or selling the source model, including modified copies, requires prior written permission. See the [full model terms](LICENSE-JEEPH.md).
 
-Original skill instructions and scripts are MIT licensed; see `LICENSE`. Jeeph.blend has separate terms in `LICENSE-JEEPH.md`. No license for third-party materials is implied.
+The [MIT license](LICENSE) covers original skill instructions and scripts. Cinder and third-party media are excluded. Link to external references unless you have permission to redistribute them.
+
+[Credits](CREDITS.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
