@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0
+
+- Added a banner featuring the existing Jeeph model render. The image credits Alan Becker as inspiration for animation principles; it does not use or distribute an Alan Becker model.
+- Linked the separately released `@jeeph-sfx-extractor` offline add-on. The six core skills remain unchanged.
+- Added no new model source files.
+
 ## 1.2.0
 
 - Added 12 guides for 3D character performance, rig checks, camera work, lighting, editing and sound.

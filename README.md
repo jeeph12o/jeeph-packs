@@ -1,7 +1,7 @@
-![Jeeph Packs — 3D animation in Blender](docs/jeeph-packs.svg)
+![Jeeph Packs — 3D animation in Blender, animation principles inspired by Alan Becker](docs/jeeph-packs-banner.png)
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.2.0/jeeph-packs-v1.2.0.zip">Download v1.2.0</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.3.0/jeeph-packs-v1.3.0.zip">Download v1.3.0</a></strong>
   &nbsp; · &nbsp; <a href="#train-from-a-reference">Training</a>
   &nbsp; · &nbsp; <a href="#install">Install</a>
   &nbsp; · &nbsp; <a href="#skills">Skills</a>
@@ -15,6 +15,8 @@
 # From Rig to Final Frame: 3D Animation in Blender
 
 **Jeeph Packs** is a collection of six [OpenCode](https://opencode.ai/) skills focused on 3D character animation in Blender. Start with the editable [Jeeph character model](skills/jeeph-animation-packs-character-model/references/roblox/models.md). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan.
+
+**New in v1.3.0:** A new banner features the Jeeph model render and credits Alan Becker as inspiration for animation principles. The separate [offline SFX add-on](#optional-add-on) extracts local effects and syncs them to frames. No character model files were added.
 
 **New in v1.2.0:** Block a [rope swing](skills/jeeph-animation-packs-direction/references/animezang/rope-swing.md), give [two characters different walks at the same pace](skills/jeeph-animation-packs-direction/references/jujutsu-kaisen/paired-walk.md), or plan a [tracking shot](skills/jeeph-animation-packs-production/references/studiobinder/lenses-and-camera-movement.md). When you ask to reanimate a clip, Jeeph Packs flags unfamiliar techniques by timestamp. Choose **Learn first** to study them with the trainer or **Continue with limits** to keep working with the existing guides.
 
