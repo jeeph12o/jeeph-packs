@@ -23,8 +23,8 @@ The pack expects the OpenCode `browser` and `watch` skills for web-reference and
 
 ## Assets and third-party references
 
-No Blender model files or third-party media are bundled in this release. Character-model files are omitted while redistribution rights are reviewed. Source-specific guidance should cite and link to references; only add third-party material when its license or written permission allows redistribution.
+The character-model skill includes the Jeeph Blender model. Its use is governed by [`LICENSE-JEEPH.md`](LICENSE-JEEPH.md), separately from the MIT-licensed skill instructions and scripts. Cinder and third-party media are not bundled. Source-specific guidance should cite and link to references; only add third-party material when its license or written permission allows redistribution.
 
 ## License
 
-Original skill instructions and scripts are MIT licensed; see `LICENSE`. No license for third-party materials or omitted character models is implied.
+Original skill instructions and scripts are MIT licensed; see `LICENSE`. Jeeph.blend has separate terms in `LICENSE-JEEPH.md`. No license for third-party materials is implied.
