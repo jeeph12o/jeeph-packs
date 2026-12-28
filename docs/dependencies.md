@@ -11,6 +11,7 @@ For planning, timing and acting advice, install the six Jeeph folders as describ
 | Open the included [Jeeph model](../skills/jeeph-animation-packs-character-model/references/roblox/models.md), edit a rig or render a shot | Install the [Blender Foundation's Blender application](https://www.blender.org/download/). | Work from the brief or supplied previews. Report which edits or renders still need Blender. |
 | Check animated subjects against the camera frame | Use `blender-camera-framing` from [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills). | Review available frames manually and flag any unchecked range or clipping. |
 | Author or validate an editable HTML video | Follow [HeyGen's HyperFrames setup](https://github.com/heygen-com/hyperframes) for the `hyperframes` skill and CLI. | Prepare the media list, frame rate and edit cues. Leave composition and validation pending. |
+| Extract and sync effects from local footage | Install the optional [`jeeph-sfx-extractor`](https://github.com/jeeph12o/jeeph-sfx-extractor) add-on. Requires Python 3.10+, NumPy, FFmpeg and FFprobe. | Mark sound cues manually or keep the extraction step pending. |
 
 For local video inspection, `watch` uses [Python](https://www.python.org/downloads/) 3.10+, [FFmpeg](https://ffmpeg.org/download.html) for frame extraction and [yt-dlp](https://github.com/yt-dlp/yt-dlp) for supported URLs. Use `--engine local --no-whisper` by default. Get permission before uploading user files or using cloud processing.
 

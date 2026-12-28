@@ -76,6 +76,10 @@ When the user asks to apply a lesson or new technique to `@jeeph-packs`:
 4. If a lesson spans multiple skills, give each skill its own steps and link to shared guidance where needed. Keep one copy of each shared procedure.
 5. Verify the saved changes and links. In the final reply, tell the user what changed in each skill, giving its `@skill-id`, full file path and section heading. If the guidance already exists, point to its location and say what, if anything, changed.
 
+## Optional sound-effects add-on
+
+When the user asks to extract or retime sound effects from supplied local media, load `jeeph-sfx-extractor` if installed. Keep this add-on optional and media offline. If it is missing, link the [separate Jeeph SFX Extractor release](https://github.com/jeeph12o/jeeph-sfx-extractor/releases/tag/v1.0.0). Do not invoke it for ordinary animation or audio-planning tasks.
+
 ## Social accounts and posts
 
 For TikTok or YouTube profile links, studying the user's posts, preparing uploads or reviewing analytics, load the optional `jeeph-packs-social` companion once if installed. If absent, skip account prompts and work from supplied clips or reports. For bookmark requests, explain how to install the separate companion. Keep ordinary shot planning, script writing and narration free of account prompts.

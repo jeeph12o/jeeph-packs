@@ -5,6 +5,7 @@
   &nbsp; · &nbsp; <a href="#train-from-a-reference">Training</a>
   &nbsp; · &nbsp; <a href="#install">Install</a>
   &nbsp; · &nbsp; <a href="#skills">Skills</a>
+  &nbsp; · &nbsp; <a href="#optional-add-on">Add-on</a>
   &nbsp; · &nbsp; <a href="#story-and-voice">Story and voice</a>
   &nbsp; · &nbsp; <a href="docs/dependencies.md">Dependencies</a>
 </p>
@@ -91,6 +92,12 @@ On first social use, choose **TikTok**, **YouTube**, **Both** or **Skip**. A pro
 @jeeph-packs-social Prepare a YouTube Shorts title and a TikTok caption for my clip.
 @jeeph-packs-social Change my profile links.
 ```
+
+## Optional add-on
+
+Keep Jeeph Packs as the main project. Install sound extraction only when needed. [`@jeeph-sfx-extractor`](https://github.com/jeeph12o/jeeph-sfx-extractor) is a separate offline add-on for finding effects in local clips and syncing WAV cues to animation frames. It does not change the six core skills.
+
+Download the [Jeeph SFX Extractor v1.0.0 ZIP](https://github.com/jeeph12o/jeeph-sfx-extractor/releases/tag/v1.0.0), then copy `skills/jeeph-sfx-extractor/` beside the Jeeph skill folders. It requires Python 3.10+, NumPy, FFmpeg and FFprobe. See its [workflow](https://github.com/jeeph12o/jeeph-sfx-extractor/blob/main/skills/jeeph-sfx-extractor/SKILL.md).
 
 ## Story and voice
 
