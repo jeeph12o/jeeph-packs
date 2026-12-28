@@ -56,3 +56,13 @@ When the user asks to apply a lesson or new technique to `@jeeph-packs`:
 1. Follow [Organize additions by source](#organize-additions-by-source) for source-specific techniques. Keep general guidance in the matching skill and `jeeph-packs-animation` as a redirect.
 2. If a lesson spans multiple skills, give each skill its own steps and link to shared guidance where needed. Keep one copy of each shared procedure.
 3. Verify the saved changes and links. In the final reply, tell the user what changed in each skill, giving its `@skill-id`, full file path and section heading. If the guidance already exists, point to its location and say what, if anything, changed.
+
+## Story and voice
+
+Load these optional skills only for the requested steps. Reuse any loaded skills, approved script or supplied recording.
+
+1. For a new or revised short story, load [tiktok-storyteller](https://github.com/jeeph12o/tiktok-storyteller) for the script and timed shot list.
+2. For a voice recording or narration edit, load [story-voice](https://github.com/jeeph12o/story-voice). Pass only the selected spoken lines or supplied take. Keep sensitive scripts local. Get permission before cloud synthesis or payment.
+3. Give Animation Direction and Production the shot list, final take and available caption times. Base poses, lip sync and cuts on measured timing. Label estimates when audio is pending.
+
+If a companion is missing, link its setup instructions and continue with available text, recordings or a provisional shot plan.

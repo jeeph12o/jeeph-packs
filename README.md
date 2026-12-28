@@ -4,6 +4,7 @@
   <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.0.0/jeeph-packs-v1.0.0.zip">Download v1.0.0</a></strong>
   &nbsp; · &nbsp; <a href="#install">Install</a>
   &nbsp; · &nbsp; <a href="#skills">Skills</a>
+  &nbsp; · &nbsp; <a href="#story-and-voice">Story and voice</a>
   &nbsp; · &nbsp; <a href="docs/dependencies.md">Dependencies</a>
 </p>
 
@@ -52,7 +53,26 @@ Start with `@jeeph-packs` for a complete shot, or call a specialist directly.
 | [`@jeeph-animation-packs-production`](skills/jeeph-animation-packs-production/SKILL.md) | Stage a scene, frame the action and plan lights, effects and renders. |
 | [`@jeeph-packs-animation`](skills/jeeph-packs-animation/SKILL.md) | Run older prompts through Animation Direction. |
 
-**External tools.** For shot planning and animation advice, all you need is OpenCode and the five included skills. Web research, video inspection, Blender work and HTML video production use additional tools on demand. See the [dependency guide](docs/dependencies.md) for setup, project credits and optional skills by task.
+**External tools.** The v1.0.0 controller checks `browser` and `watch` at startup for web and video research. See the [dependency guide](docs/dependencies.md) for production tools.
+
+## Story and voice
+
+Install either companion separately by copying its folder from `skills/` into the same location as Jeeph Packs.
+
+| Companion | What it adds | Release |
+| --- | --- | --- |
+| [TikTok Storyteller](https://github.com/jeeph12o/tiktok-storyteller) | Writes original short stories, hooks, spoken lines and timed shot lists. | [v1.0.0](https://github.com/jeeph12o/tiktok-storyteller/releases/tag/v1.0.0) |
+| [Story Voice](https://github.com/jeeph12o/story-voice) | Records narration or prepares supplied audio and measures the take for animation. | [v1.0.0](https://github.com/jeeph12o/story-voice/releases/tag/v1.0.0) |
+
+With both installed, try:
+
+```text
+@jeeph-packs @tiktok-storyteller @story-voice
+Write a 30-second mystery about Jeeph getting a voice message from tomorrow.
+Record the spoken lines with a local voice. Time the shots to the take at 24 fps.
+```
+
+The controller on `main` can select either companion when you request its task. With the original Jeeph Packs v1.0.0 ZIP, mention the companions explicitly as shown above.
 
 ## Model and licenses
 
