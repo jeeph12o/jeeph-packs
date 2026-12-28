@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Jeeph Packs — Animation skills for OpenCode</title>
+  <title id="title">Jeeph Packs — 3D animation in Blender</title>
   <desc id="desc">An orange cube character leaps between two wireframe poses above a keyframe timeline.</desc>
   <defs>
     <radialGradient id="sky" cx="76%" cy="42%" r="64%">
@@ -39,7 +39,7 @@
   <rect width="1200" height="264" fill="url(#grid)" mask="url(#mask)"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="52" y="151" font-size="105" font-weight="bold" letter-spacing="-6" fill="#f8f6ef">Jeeph Packs</text>
-    <text x="57" y="206" font-size="33" fill="#c0cfe6">Animation skills for OpenCode</text>
+    <text x="57" y="206" font-size="33" fill="#c0cfe6">3D animation in Blender</text>
   </g>
 
   <!-- Three poses on the same motion arc. -->

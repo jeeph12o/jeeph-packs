@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- Added 12 guides for 3D character performance, rig checks, camera work, lighting, editing and sound.
+- Added optional training before reanimation. The trainer reuses the clip and timestamps, backs up affected skills before edits and returns to the requested shot.
+- Documented tools by task, corrected the bundled Jeeph model instructions and added optional Story Writer and Social workflows.
+
 ## 1.1.0
 
 - Added `@jeeph-packs-train` with guided questions, source verification and linked lessons. Start it explicitly when studying a reference.

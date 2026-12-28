@@ -1,7 +1,7 @@
-![Jeeph Packs — Animation skills for OpenCode](docs/jeeph-packs.svg)
+![Jeeph Packs — 3D animation in Blender](docs/jeeph-packs.svg)
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.1.0/jeeph-packs-v1.1.0.zip">Download v1.1.0</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.2.0/jeeph-packs-v1.2.0.zip">Download v1.2.0</a></strong>
   &nbsp; · &nbsp; <a href="#train-from-a-reference">Training</a>
   &nbsp; · &nbsp; <a href="#install">Install</a>
   &nbsp; · &nbsp; <a href="#skills">Skills</a>
@@ -11,7 +11,11 @@
 
 [![Follow @jeeph50 on TikTok](https://img.shields.io/badge/TikTok-%40jeeph50-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@jeeph50)
 
-**Jeeph Packs** helps animators plan character performances and build shots in Blender with [OpenCode](https://opencode.ai/). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan. The pack includes six skills and the editable [Jeeph character model](skills/jeeph-animation-packs-character-model/references/roblox/models.md).
+# From Rig to Final Frame: 3D Animation in Blender
+
+**Jeeph Packs** is a collection of six [OpenCode](https://opencode.ai/) skills focused on 3D character animation in Blender. Start with the editable [Jeeph character model](skills/jeeph-animation-packs-character-model/references/roblox/models.md). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan.
+
+**New in v1.2.0:** Block a [rope swing](skills/jeeph-animation-packs-direction/references/animezang/rope-swing.md), give [two characters different walks at the same pace](skills/jeeph-animation-packs-direction/references/jujutsu-kaisen/paired-walk.md), or plan a [tracking shot](skills/jeeph-animation-packs-production/references/studiobinder/lenses-and-camera-movement.md). When you ask to reanimate a clip, Jeeph Packs flags unfamiliar techniques by timestamp. Choose **Learn first** to study them with the trainer or **Continue with limits** to keep working with the existing guides.
 
 ## Try a shot
 
@@ -34,7 +38,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download `jeeph-packs-v1.1.0.zip` from the [release page](https://github.com/jeeph12o/jeeph-packs/releases/tag/v1.1.0) and extract it.
+1. Download `jeeph-packs-v1.2.0.zip` from the [release page](https://github.com/jeeph12o/jeeph-packs/releases/tag/v1.2.0) and extract it.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 
@@ -57,7 +61,7 @@ Start with `@jeeph-packs` for a complete shot, or call a specialist directly.
 | [`@jeeph-animation-packs-production`](skills/jeeph-animation-packs-production/SKILL.md) | Stage a scene, frame the action and plan lights, effects and renders. |
 | [`@jeeph-packs-animation`](skills/jeeph-packs-animation/SKILL.md) | Run older prompts through Animation Direction. |
 
-**External tools.** The controller checks `browser` and `watch` at startup for web and video research. See the [dependency guide](docs/dependencies.md) for production tools.
+**External tools.** The controller loads research tools on demand. Training sessions check the tools needed to verify references. See the [dependency guide](docs/dependencies.md) for production tools.
 
 ## Train from a reference
 
@@ -76,24 +80,36 @@ Keep the clip local. Show me the timing before saving notes to Direction.
 
 Training edits local skill files. Review changes before sharing them. The [trainer](skills/jeeph-packs-train/SKILL.md) lists external helpers separately. Notes can be taken without reconstruction tools. Uploads and paid jobs require approval.
 
+## Optional social profiles (separate preview)
+
+`@jeeph-packs-social` is a separate companion. To install it, copy `skills/jeeph-packs-social/` from the `jeeph-packs-social-release` checkout into the same skills directory as Jeeph Packs. All six pack skills work without it. Python 3.9+ saves preferences per operating system user.
+
+On first social use, choose **TikTok**, **YouTube**, **Both** or **Skip**. A profile link is a local bookmark. You can skip, change profiles or forget them later. Sign-in, uploads and live metrics are unavailable in this preview.
+
+```text
+@jeeph-packs-social Compare these two analytics exports and suggest one opening to test.
+@jeeph-packs-social Prepare a YouTube Shorts title and a TikTok caption for my clip.
+@jeeph-packs-social Change my profile links.
+```
+
 ## Story and voice
 
 Install either companion separately by copying its folder from `skills/` into the same location as Jeeph Packs.
 
 | Companion | What it adds | Release |
 | --- | --- | --- |
-| [TikTok Storyteller](https://github.com/jeeph12o/tiktok-storyteller) | Writes original short stories, hooks, spoken lines and timed shot lists. | [v1.0.0](https://github.com/jeeph12o/tiktok-storyteller/releases/tag/v1.0.0) |
+| Story Writer (`@story-writer`) | Asks for a format and genre, then writes the script and timed shot list for your animation. | Install the `story-writer` folder separately. |
 | [Story Voice](https://github.com/jeeph12o/story-voice) | Records narration or prepares supplied audio and measures the take for animation. | [v1.0.0](https://github.com/jeeph12o/story-voice/releases/tag/v1.0.0) |
 
 With both installed, try:
 
 ```text
-@jeeph-packs @tiktok-storyteller @story-voice
+@jeeph-packs @story-writer @story-voice
 Write a 30-second mystery about Jeeph getting a voice message from tomorrow.
 Record the spoken lines with a local voice. Time the shots to the take at 24 fps.
 ```
 
-The controller on `main` can select either companion when you request its task. With the original Jeeph Packs v1.0.0 ZIP, mention the companions explicitly as shown above.
+Story Writer and Social are separate local previews. For short videos, the published [TikTok Storyteller](https://github.com/jeeph12o/tiktok-storyteller) also works with Story Voice.
 
 ## Model and licenses
 

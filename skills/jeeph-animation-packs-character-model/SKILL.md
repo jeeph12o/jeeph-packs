@@ -7,9 +7,9 @@ description: Create, refine, rig, and document reusable character models for Ble
 
 Use this skill when the requested result is a character asset or a documented rig. Begin from the user's supplied files when available.
 
-## Roblox model availability
+## Bundled Jeeph model
 
-This release does not include Roblox character model files. See the [Roblox model availability](references/roblox/models.md) note. The user must provide a model file they have rights to use.
+For Jeeph, open the bundled file in Blender using the [Roblox model index](references/roblox/models.md). For other characters, request a model the user has rights to use. If Blender is unavailable, work from supplied previews and flag any model checks still needed.
 
 ## Boundaries
 
@@ -19,6 +19,8 @@ This release does not include Roblox character model files. See the [Roblox mode
 
 ## Workflow
 
+For a supported swing, inverted tuck or grip transfer, run the [rope swing pose tests](references/animezang/rope-swing.md) on the selected rig.
+
 1. **Confirm the asset brief.** Identify style, proportions, intended actions, required views, Blender version, file format, and delivery path. Ask only for details that change the model or rig.
 2. **Inspect the source.** Review the existing file and its collections, object names, materials, scale, origin, and rig before editing. Preserve source structure where practical. Do not clear or overwrite an existing scene without an explicit request.
 3. **Establish the silhouette.** Check front, side, and three-quarter views. Resolve proportion, balance, and readable negative space before adding small details.
@@ -26,6 +28,7 @@ This release does not include Roblox character model files. See the [Roblox mode
    - For speaking or emotionally expressive characters, use the [facial controls and speech pose tests](references/model-rig-review.md#facial-controls) to check brows, eyelids, gaze, mouth and useful combinations. Document the available controls for Animation Direction.
    - For a flexible accessory or a large lock of hair, follow [Floppy and jiggle rigs](references/floppy-jiggle-rig.md). Test the bend by hand before connecting the handles to Production's rigid bodies.
 5. **Test representative poses.** Check neutral, crouch, reach, turn, and contact poses as relevant. For action rigs, include anticipation, a long line of attack, an off-balance pose, and a held recovery. Look for joint flips, mesh intersections, foot or hand control drift, facial readability, and unwanted deformation.
+   - For a walk with a held prop or sustained lean, run the [Jujutsu Kaisen paired walk rig tests](references/jujutsu-kaisen/paired-walk.md).
 6. **Package the handoff.** Save an editable source file at the agreed path and report the Blender version, primary controls, rest pose, known limits, and any external assets.
 
 For a quick validation list, use [Model and rig review](references/model-rig-review.md). For a performance plan, use `jeeph-animation-packs-direction`.

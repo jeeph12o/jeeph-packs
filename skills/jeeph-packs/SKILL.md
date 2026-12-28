@@ -1,31 +1,46 @@
 ---
 name: Jeeph Packs
-description: Use for jeeph-packs, adding or identifying Jeeph references, or the full Jeeph animation workflow, including character expressions, emotional acting, facial rigging and jiggle physics.
+description: Use for Blender 3D animation, reanimating video clips, jeeph-packs, adding or identifying Jeeph references, or the full Jeeph animation workflow, including character expressions, emotional acting, facial rigging and jiggle physics.
 ---
 
 # Jeeph Packs
 
-## Check required skills
+## Load the Jeeph skills
 
-Before each task, use the `skill` tool to load the four Jeeph skills and both research skills below in parallel. Reuse any already loaded in this conversation.
+Before each task, use the `skill` tool to load the four Jeeph skills below in parallel. Reuse any already loaded in this conversation. Apply Animation Direction once.
 
 - `jeeph-packs-animation` — legacy redirect to Animation Direction.
 - `jeeph-animation-packs-direction` — acting, facial expressions, timing, lip sync and choreography.
 - `jeeph-animation-packs-production` — scenes, cameras, lighting, simulations, effects and rendering.
 - `jeeph-animation-packs-character-model` — character design, modeling, rigging, deformation and expression controls.
-- `browser` (Browser) — inspect web sources and compare images.
-- `watch` — inspect videos using timestamped visual evidence.
 
-Apply Animation Direction once. Check the Browser connection with `tools.browser.tabs.list()` and follow `watch`'s setup check once per session. If a skill or check fails, name it, explain what cannot be verified and continue the work supported by available tools.
+## Use external tools on demand
+
+For planning, timing or advice from a supplied brief, skip external setup checks. Load each research skill only when its task arises:
+
+- For web research or online image comparison, load `browser` and check `tools.browser.tabs.list()` before first use in the session.
+- For video inspection, load `watch` and run its setup check before first use in the session. Use `--engine local --no-whisper` unless the user authorizes cloud processing.
+
+If a needed skill, application or check is unavailable, name it, explain what remains unverified and continue supported work. Offer setup guidance or request evidence such as timestamped frames. Leave uncertain sources unfiled until the user confirms them or the evidence resolves the match.
 
 For floppy hair clumps, straps or bouncing accessories, read [Floppy and jiggle rigs](../jeeph-animation-packs-character-model/references/floppy-jiggle-rig.md). Direction sets the timing, Character Model builds the flexible part, and Production runs the simulation.
+
+## Check for missing techniques before reanimation
+
+Run this check when the user asks to reanimate a video clip. Skip it when the trainer loads this pack for guidance or returns to the same request.
+
+1. Before blocking, inspect the requested shots with `watch`. For local clips use `--engine local --no-whisper` unless the user authorized cloud processing. Note the timestamps for required action, timing, camera moves, effects, lighting, simulations and rig behavior. If the clip is missing or a key moment is unclear, ask for the clip or a clearer view before judging coverage.
+2. Check each technique against the owning skill's general guides and relevant source references. A new clip or missing source folder alone does not mean a technique is missing. If existing guidance covers the requested result, proceed without a training prompt.
+3. Group uncovered techniques into one short list with timestamps. Use `question` with one item and `multiple: false`: “The pack lacks guidance for [techniques and times]. Should I learn these with @jeeph-packs-train before reanimating?” Offer **Learn first (Recommended)** and **Continue with limits**. If the tool is unavailable, ask in chat. Wait for an explicit choice. If dismissed, wait for a reply.
+4. **Learn first:** Pause reanimation. Call the `skill` tool with `{"id":"jeeph-packs-train"}` and start training in this conversation. Reuse the trainer if already loaded. Pass the original request, clip, inspected frames, timestamps, approved gaps and known constraints. Follow the [reanimation handoff](../jeeph-packs-train/SKILL.md#training-during-reanimation). If loading fails, report the failure and leave the request paused.
+5. **Continue with limits:** Skip training and pack edits. Reanimate with existing guidance. Identify approximations or omissions by timestamp. Do not repeat the offer for those gaps on this request.
 
 ## Identify the source before filing
 
 For each new technique, reference, example, animation, model or asset, use the source the user explicitly names. If they leave the source unnamed, search the web before choosing a folder, even when the material looks familiar.
 
 1. Inspect the supplied image or model preview. For video, use `watch` to examine distinctive frames at relevant timestamps; captions alone cannot establish a visual match. For text alone, extract specific terms, credits or descriptions.
-2. Search using distinctive public clues such as emblems, costumes, locations, interface text or move names. Keep user files local unless the user authorizes an upload. For local video analysis use `--engine local --no-whisper` unless cloud processing is authorized.
+2. Search using distinctive public clues such as emblems, costumes, locations, interface text or move names. Keep user files local unless the user authorizes an upload.
 3. Use Browser to open credible results, prioritizing the original creator, studio or game publisher. Compare the supplied visuals directly with published images or footage. Check which anime, game or project produced the material. For example, a Roblox recreation can reference Jujutsu Kaisen; record the game and its inspiration separately. Style alone is insufficient.
 4. Treat platform and inspiration as separate facts. If it may be Roblox and the evidence does not establish that, ask the user directly whether it is a Roblox model or asset before filing it. If the source remains unclear or evidence conflicts, ask the user for the source or a clearer reference before assigning a folder.
 5. Report the match, supporting URL and distinguishing details, with timestamps for video. Record uncertainty when the evidence is incomplete.
@@ -55,15 +70,21 @@ For guided training, invite the user to invoke [@jeeph-packs-train](../jeeph-pac
 
 When the user asks to apply a lesson or new technique to `@jeeph-packs`:
 
-1. Follow [Organize additions by source](#organize-additions-by-source) for source-specific techniques. Keep general guidance in the matching skill and `jeeph-packs-animation` as a redirect.
-2. If a lesson spans multiple skills, give each skill its own steps and link to shared guidance where needed. Keep one copy of each shared procedure.
-3. Verify the saved changes and links. In the final reply, tell the user what changed in each skill, giving its `@skill-id`, full file path and section heading. If the guidance already exists, point to its location and say what, if anything, changed.
+1. Before editing installed skills, save dated copies of every affected file outside the skill folders. Keep the backup until the user confirms the changes are uploaded to GitHub. If Git is available, preserve a commit or branch too. Report the backup path.
+2. Treat training results as proposals. Wait for the user's explicit approval before applying them to installed skills, unless the user explicitly requested automatic application.
+3. Follow [Organize additions by source](#organize-additions-by-source) for source-specific techniques. Keep general guidance in the matching skill and `jeeph-packs-animation` as a redirect.
+4. If a lesson spans multiple skills, give each skill its own steps and link to shared guidance where needed. Keep one copy of each shared procedure.
+5. Verify the saved changes and links. In the final reply, tell the user what changed in each skill, giving its `@skill-id`, full file path and section heading. If the guidance already exists, point to its location and say what, if anything, changed.
+
+## Social accounts and posts
+
+For TikTok or YouTube profile links, studying the user's posts, preparing uploads or reviewing analytics, load the optional `jeeph-packs-social` companion once if installed. If absent, skip account prompts and work from supplied clips or reports. For bookmark requests, explain how to install the separate companion. Keep ordinary shot planning, script writing and narration free of account prompts.
 
 ## Story and voice
 
 Load these optional skills only for the requested steps. Reuse any loaded skills, approved script or supplied recording.
 
-1. For a new or revised short story, load [tiktok-storyteller](https://github.com/jeeph12o/tiktok-storyteller) for the script and timed shot list.
+1. For a script and timed shot list, load `story-writer` if installed. For short videos, [TikTok Storyteller](https://github.com/jeeph12o/tiktok-storyteller) is also supported. Wait for the user's story choice before planning a new animation.
 2. For a voice recording or narration edit, load [story-voice](https://github.com/jeeph12o/story-voice). Pass only the selected spoken lines or supplied take. Keep sensitive scripts local. Get permission before cloud synthesis or payment.
 3. Give Animation Direction and Production the shot list, final take and available caption times. Base poses, lip sync and cuts on measured timing. Label estimates when audio is pending.
 

@@ -1,16 +1,27 @@
 ---
 name: Jeeph Packs Train
-description: Study a reference one question at a time and save confirmed lessons to the relevant Jeeph Packs skills.
-disable-model-invocation: true
+description: Train Jeeph Packs only when the user requests training directly or accepts the offer to learn missing techniques before reanimation.
 ---
 
 # Jeeph Packs Train
 
 Interactive learning and training for @jeeph-packs. Runs question rounds, verifies sources with watch/browser/last30days, reconstructs motion with motion2code and scenario-video-to-motion, and files each confirmed technique into the right jeeph-packs skill folder before applying it to @jeeph-packs.
 
+## Training during reanimation
+
+For a reanimation request, start training only after the user accepts the [training offer](../jeeph-packs/SKILL.md#check-for-missing-techniques-before-reanimation) or explicitly asks to train first.
+
+- Use the approved gaps as the lesson and the existing clip as the reference. Keep the original deliverable and constraints. Reuse inspected frames, timestamps and answers. Start with the first unresolved question in Phase 1 or proceed directly to source verification if intake is complete.
+- Consent to train covers the agreed techniques only. Wait for explicit approval before applying lessons to installed skills, unless the user explicitly requested automatic application. Obtain separate permission for uploads or cloud processing.
+- After verifying approved changes, resume the original reanimation with the new guidance. If the user declines saving, leave the pack unchanged and continue with existing guidance. Flag any remaining approximations by timestamp. Skip the training offer for gaps already handled.
+
+## Learning from social posts
+
+When the user asks to study their own TikTok or YouTube posts or performance reports, reuse or load the optional `jeeph-packs-social` companion if installed. Follow its first-use rule once. If absent, continue with supplied evidence. Skip account prompts for ordinary training. Keep account data and private reports out of saved lessons. Confirm each proposed lesson before editing.
+
 ## Before each session
 
-Load these skills in parallel and keep them loaded:
+Reuse skills already loaded in this conversation. Load the rest in parallel and keep them loaded:
 
 - @jeeph-packs — pack-wide guidance and the filing rules
 - @jeeph-animation-packs-direction — acting, timing, choreography, performance
@@ -44,7 +55,7 @@ Use `grill-me` for decision ordering: ask only questions whose prerequisites are
 1. Use OpenCode's `question` tool with exactly one item in `questions` per call. Set `multiple: false` unless the answers can be combined. Give the question a short header and put the recommended option first with `(Recommended)` in its label when there is a defensible default.
 2. Offer choices relevant to the task. For a URL, path, timestamp, or other free-form detail, say what to enter under the tool's built-in **Type your own answer** option. Do not add a duplicate option. If an answer requires an attachment, let the user attach it in chat and wait for the file.
 3. Wait for the answer before choosing the next question. Reuse answers already given, verify facts you can check, and skip branches that do not apply. If the user dismisses the prompt, wait for their reply before making that decision. If the host lacks the tool, ask the same single question in chat and wait.
-4. Apply this rule to intake, follow-ups, unresolved source or platform questions, and the final confirmation. Summarize the proposed lesson, evidence, and destination in the confirmation prompt. Wait for approval before writing to the pack; if the user requests a change, ask the next relevant question.
+4. Apply this rule to intake, follow-ups, unresolved source or platform questions, and the final confirmation. Summarize the proposed lesson, evidence, and destination in the confirmation prompt. Wait for approval before writing to the pack unless the user explicitly requested automatic application; if the user requests a change, ask the next relevant question.
 
 ### Phase 2: Verify the source
 
@@ -95,4 +106,4 @@ Caveman voice: answer first, kill ceremony, short words, one idea per sentence, 
 
 When a source is confirmed, report: match, URL, distinguishing details, timestamps, and the target folder. When uncertain, state uncertainty and do not assign a folder.
 
-Stop after the final reply unless the user asks to continue.
+For training during reanimation, include the training report with the original deliverable. For standalone training, stop after the training report unless the user asks to continue.

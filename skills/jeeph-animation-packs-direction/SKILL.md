@@ -9,7 +9,12 @@ Start with one sentence a viewer could infer from the action alone. Identify the
 
 ## Choose the work
 
+- **Direct a supported rope swing, inversion or grip change:** use the [rope swing timing map](references/animezang/rope-swing.md) to separate travel, body rotation and contact.
+
+- **Direct contrasting walks at a shared pace:** use the [Jujutsu Kaisen paired walk](references/jujutsu-kaisen/paired-walk.md) for visible timing cues and a two-character drill.
+
 - **Plan or review a performance:** read the [12 principles guide](references/12-principles.md) and use the passes below. For a worked jump and timing chart, read [Rio: Star Reach](references/rio-star-reach.md).
+- **Choose an animation method, stage a change of thought or mix holds across body parts:** use [StudioBinder: animation methods and timing](references/studiobinder/animation-methods-and-timing.md) for a 24 fps exercise with fixed contact and reaction cues.
 - **Design facial emotion or an expression change:** use [Facial expression acting](references/facial-expression-acting.md) to plan brows, lids, gaze, mouth, head, intensity, and emotional transitions as one performance.
 - **Block dialogue or fix lip sync:** use [Dialogue and lip sync](references/dialogue-lip-sync.md) to mark speech contacts and stressed vowels in the story keys. Check the whole expression against the recorded take at delivery speed.
 - **Direct secondary motion:** for swinging hair or accessories, [plan the motion](../jeeph-animation-packs-character-model/references/floppy-jiggle-rig.md#plan-the-motion) around the main stop. Give Production the swing limit and settle frame. Hand-key any exact contacts.
