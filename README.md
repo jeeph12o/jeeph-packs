@@ -9,6 +9,8 @@
   &nbsp; · &nbsp; <a href="docs/dependencies.md">Dependencies</a>
 </p>
 
+[![Follow @jeeph50 on TikTok](https://img.shields.io/badge/TikTok-%40jeeph50-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@jeeph50)
+
 **Jeeph Packs** helps animators plan character performances and build shots in Blender with [OpenCode](https://opencode.ai/). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan. The pack includes six skills and the editable [Jeeph character model](skills/jeeph-animation-packs-character-model/references/roblox/models.md).
 
 ## Try a shot
