@@ -1,14 +1,15 @@
 ![Jeeph Packs — Animation skills for OpenCode](docs/jeeph-packs.svg)
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.0.0/jeeph-packs-v1.0.0.zip">Download v1.0.0</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.1.0/jeeph-packs-v1.1.0.zip">Download v1.1.0</a></strong>
+  &nbsp; · &nbsp; <a href="#train-from-a-reference">Training</a>
   &nbsp; · &nbsp; <a href="#install">Install</a>
   &nbsp; · &nbsp; <a href="#skills">Skills</a>
   &nbsp; · &nbsp; <a href="#story-and-voice">Story and voice</a>
   &nbsp; · &nbsp; <a href="docs/dependencies.md">Dependencies</a>
 </p>
 
-**Jeeph Packs** helps animators plan character performances and build shots in Blender with [OpenCode](https://opencode.ai/). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan. The pack includes five skills and the editable [Jeeph character model](skills/jeeph-animation-packs-character-model/references/roblox/models.md).
+**Jeeph Packs** helps animators plan character performances and build shots in Blender with [OpenCode](https://opencode.ai/). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan. The pack includes six skills and the editable [Jeeph character model](skills/jeeph-animation-packs-character-model/references/roblox/models.md).
 
 ## Try a shot
 
@@ -31,8 +32,8 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download `jeeph-packs-v1.0.0.zip` from the [release page](https://github.com/jeeph12o/jeeph-packs/releases/tag/v1.0.0) and extract it.
-2. Copy all five folders **inside** [`skills/`](skills/) to one of the locations below. Keep the folder names and contents intact so the skills can find one another.
+1. Download `jeeph-packs-v1.1.0.zip` from the [release page](https://github.com/jeeph12o/jeeph-packs/releases/tag/v1.1.0) and extract it.
+2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 
 | Install for | Destination |
@@ -48,12 +49,30 @@ Start with `@jeeph-packs` for a complete shot, or call a specialist directly.
 | OpenCode skill | When to use it |
 | --- | --- |
 | [`@jeeph-packs`](skills/jeeph-packs/SKILL.md) | Coordinate a shot across skills or organize references by source. |
+| [`@jeeph-packs-train`](skills/jeeph-packs-train/SKILL.md) | Study a reference and save a reusable lesson in the relevant skill. |
 | [`@jeeph-animation-packs-character-model`](skills/jeeph-animation-packs-character-model/SKILL.md) | Build a character, set up facial controls and check deformation. |
 | [`@jeeph-animation-packs-direction`](skills/jeeph-animation-packs-direction/SKILL.md) | Block poses, time dialogue and choreograph movement. |
 | [`@jeeph-animation-packs-production`](skills/jeeph-animation-packs-production/SKILL.md) | Stage a scene, frame the action and plan lights, effects and renders. |
 | [`@jeeph-packs-animation`](skills/jeeph-packs-animation/SKILL.md) | Run older prompts through Animation Direction. |
 
-**External tools.** The v1.0.0 controller checks `browser` and `watch` at startup for web and video research. See the [dependency guide](docs/dependencies.md) for production tools.
+**External tools.** The controller checks `browser` and `watch` at startup for web and video research. See the [dependency guide](docs/dependencies.md) for production tools.
+
+## Train from a reference
+
+Attach a clip you own and start a session explicitly:
+
+```text
+@jeeph-packs-train Study my clip from 00:03 to 00:05 at 24 fps.
+How many frames pass between the eyes moving and the head turning?
+Keep the clip local. Show me the timing before saving notes to Direction.
+```
+
+1. **Choose the lesson.** The trainer asks one question at a time. Choose notes, 2D reconstruction or 3D motion extraction.
+2. **Check the evidence.** The trainer inspects frames and records timestamps. If the source is unclear, it asks for more detail.
+3. **Approve the destination.** Review the lesson and evidence before any edits. Timing notes go under `jeeph-animation-packs-direction/references/<source>/`. Camera lessons go to Production and rig lessons to Character Model.
+4. **Reuse it.** The trainer links the notes from the owning `SKILL.md` and reports the changed paths. Ask `@jeeph-packs` to use that lesson in your next shot.
+
+Training edits local skill files. Review changes before sharing them. The [trainer](skills/jeeph-packs-train/SKILL.md) lists external helpers separately. Notes can be taken without reconstruction tools. Uploads and paid jobs require approval.
 
 ## Story and voice
 

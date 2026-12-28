@@ -12,9 +12,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for skill in jeeph-packs jeeph-packs-animation jeeph-animation-packs-direction jeeph-animation-packs-production jeeph-animation-packs-character-model; do
+          for skill in jeeph-packs jeeph-packs-train jeeph-packs-animation jeeph-animation-packs-direction jeeph-animation-packs-production jeeph-animation-packs-character-model; do
             test -f "skills/$skill/SKILL.md"
           done
+          test -s skills/jeeph-packs-train/references/training-rounds.md
+          test -s skills/jeeph-packs-train/references/source-verification.md
           test -f skills/jeeph-animation-packs-character-model/assets/roblox/Jeeph.blend
           test -f LICENSE-JEEPH.md
           if find . -type f \( -iname '*.blend' -o -iname '*.blend1' \) ! -path './skills/jeeph-animation-packs-character-model/assets/roblox/Jeeph.blend' | grep -q .; then

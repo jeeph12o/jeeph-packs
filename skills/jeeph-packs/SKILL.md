@@ -51,6 +51,8 @@ When a specific animation or model is requested, use the matching source folder 
 
 ## Apply learned techniques
 
+For guided training, invite the user to invoke [@jeeph-packs-train](../jeeph-packs-train/SKILL.md) explicitly with a reference and technique. Keep it out of routine shot planning.
+
 When the user asks to apply a lesson or new technique to `@jeeph-packs`:
 
 1. Follow [Organize additions by source](#organize-additions-by-source) for source-specific techniques. Keep general guidance in the matching skill and `jeeph-packs-animation` as a redirect.
