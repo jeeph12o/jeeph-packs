@@ -52,7 +52,7 @@ Start with `@jeeph-packs` for a complete shot, or call a specialist directly.
 | [`@jeeph-animation-packs-production`](skills/jeeph-animation-packs-production/SKILL.md) | Stage a scene, frame the action and plan lights, effects and renders. |
 | [`@jeeph-packs-animation`](skills/jeeph-packs-animation/SKILL.md) | Run older prompts through Animation Direction. |
 
-**External tools.** The v1.0.0 controller checks `browser` and `watch` at startup for web and video research. Blender, HyperFrames and `blender-camera-framing` support specific production tasks. See [dependencies](docs/dependencies.md).
+**External tools.** For shot planning and animation advice, all you need is OpenCode and the five included skills. Web research, video inspection, Blender work and HTML video production use additional tools on demand. See the [dependency guide](docs/dependencies.md) for setup, project credits and optional skills by task.
 
 ## Model and licenses
 
