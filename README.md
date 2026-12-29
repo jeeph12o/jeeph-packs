@@ -13,8 +13,8 @@
 | :---: | :---: |
 | Gemini Helium · High effort · Free version | Claude Sonnet 5.6 · Medium effort · Free version |
 | ![Jeeph Packs: render a 5sec animation 2nd home coming seating on a chair eating on a soup in 1st person perspective](docs/soup-prompt.png) | ![/jeeph-packs render an 5 sec animation, green stick figure seating eating a soup at 1st person perspective](docs/claude-soup-prompt.png) |
-| [![Blender viewport: The Second Coming lifts a spoonful of soup.](docs/soup-pov.webp)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4) | [![A green stick figure scoops up soup and looks toward the window as the spoon rises.](docs/claude-soup-pov.webp)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/claude-soup-pov.mp4) |
-| [Blender viewport recording (MP4)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4) | [Animation clip (MP4)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/claude-soup-pov.mp4) |
+| [![Gemini Helium final Blender render: The Second Coming lifts a spoonful of soup in golden window light.](docs/gemini-soup-render.webp)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/gemini-soup-render.mp4) | [![A green stick figure scoops up soup and looks toward the window as the spoon rises.](docs/claude-soup-pov.webp)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/claude-soup-pov.mp4) |
+| [**Full Blender render (MP4, 5 seconds)**](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/gemini-soup-render.mp4) · [Viewport recording](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4) | [Animation clip (MP4)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/claude-soup-pov.mp4) |
 
 I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
 
