@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.0
+
+- New shots use [Helium Sunlight](docs/helium-sunlight.jpg) by default, including warm directional light, volumetric rays and bloom. The original soft Helium preset remains available.
+- Added a [Blender 5.2 lighting preset](skills/jeeph-animation-packs-production/scripts/sunlight.py) with controls for scene scale, light direction and shadow casters. Existing scenes and requested styles keep their lighting.
+
 ## 1.8.0
 
 - New Blender shots default to the soft Helium style. Existing projects, requested looks and reference matches take priority. Volumetric rays are available on request.

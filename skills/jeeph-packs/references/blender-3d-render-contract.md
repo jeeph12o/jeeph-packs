@@ -19,15 +19,28 @@ Keep the render contract visible in the delivery brief:
 
 ## Helium
 
-Use **Helium** for new shots when the brief leaves the look open. Match the soft daylight in the Gemini Helium soup viewport example. Use the user's requested style, source match or existing art direction first. Preserve authored lighting and materials when continuing a project. A request for a specific engine, such as Cycles, overrides that setting only.
+Use **Helium Sunlight** for new shots when the brief leaves the look open. Match the golden light in the finished soup render: warm highlights, visible shafts in the air, readable shaded surfaces, and a soft glow around bright openings. Keep the subject, setting and framing specific to the brief. The requested look, reference match and existing art direction take priority. Preserve authored lighting and materials when continuing a project.
 
 1. **Shape the surfaces.** Keep silhouettes simple. Round close edges with small bevels and smooth curved surfaces. Use Principled BSDF with distinct roughness: try 0.4–0.55 for matte characters or wood, 0.18 for glazed ceramic and 0.1 for polished metal with Metallic 1. Keep grain and bump subtle at camera distance.
-2. **Light the new scene.** In Blender 5.2, run [helium.py](../../jeeph-animation-packs-production/scripts/helium.py) once on the new scene before adding shot-specific lights. Start without the startup point light. The script sets Material Preview, an EEVEE World with the packed `forest.exr`, soft contact shading and AgX. It replaces the active scene's World assignment, renderer and grade. It leaves objects, materials, cameras, frame settings and files alone. For a different engine or an existing scene, adapt the look manually.
-3. **Check the camera render.** Compare a representative frame with Material Preview. Look for soft gradients on the subject, a narrow shadow where it touches the ground, visible detail on the dark side and controlled reflections. Keep the same exposure across a cut. If a room blocks the light, add a broad Area light at the window and recheck. Use the actual render for approval; Material Preview ignores scene lights and the scene World.
+2. **Light the new scene.** In Blender 5.2 start without the startup light. Apply [sunlight.py](../../jeeph-animation-packs-production/scripts/sunlight.py) once before adding other lights or a compositor. Place the light just behind and to one side of the action. Use an opening or branches to divide the beam. Adjust the direction to suit the set and keep the source fixed through camera moves.
+3. **Check the camera render.** Use Rendered view with Scene Lights, Scene World and the camera compositor. Check [God rays](#god-rays), highlights and contact shadows from the delivery camera. Keep detail on the shaded side of the subject and the same exposure across cuts. Material Preview omits the camera lighting and finish.
 
-The preset uses Blender's bundled studio light at strength 1 and rotation 0, with Scene Lights and Scene World off in Material Preview. For camera renders, the environment lights and reflects in the scene while the camera sees a neutral backdrop. Start with EEVEE at 64 samples, AgX Medium High Contrast and exposure −0.7 EV. Adjust exposure for the shot. If the studio light is unavailable, report the substitution and use a neutral World with a large soft key and gentle fill.
+### Apply the sunlight preset
 
-From a Blender build script, set `preset` to the installed `helium.py` path and run `runpy.run_path(str(preset), run_name="__main__")` after importing `runpy`. For a viewport-only request, use `runpy.run_path(str(preset))["apply_preview"]()` to keep render settings unchanged.
+Set `preset` to the installed `sunlight.py` path in a Blender build script:
+
+```python
+import bpy, runpy
+
+sunlight = runpy.run_path(str(preset))
+rig = sunlight["apply_render"](bpy.context.scene, origin=(0, 0, 0), scale=1, yaw=0, cutters=True)
+sunlight["apply_preview"]()
+```
+
+- Place `origin` at the base of the action. `scale=1` fits the 32 cm soup bowl and a camera about 65 cm away. For a standing character about 1.6 m tall, start at `scale=5`. Scale changes light distances, power, haze density and volume range together. Check that the camera and action stay inside the haze through the move.
+- `yaw` rotates the rig in degrees about Z. At zero the source sits toward −X and +Y with the camera on the −Y side. Set `cutters=False` when the set has its own window or shadow casters. The default dividers cast shadows without drawing a window in the render.
+- The preset creates an editable **Helium • Sunlight** collection, a new World and a compositor. It uses a Sun, a focused Spot, two soft Area lights, a bounded volume, EEVEE at 64 samples, AgX Medium High Contrast, −0.92 EV and bloom. A second call returns the existing collection. Adjust the rig directly or rebuild from the clean scene to change parameters.
+- For a requested engine such as Cycles, keep that engine and adapt the [lighting and volume](#god-rays) manually. For **soft Helium** or the old Material Preview look, use [helium.py](../../jeeph-animation-packs-production/scripts/helium.py) instead. It uses the packed `forest.exr`, diffuse daylight and −0.7 EV. For viewport-only work call the selected script's `apply_preview()` alone.
 
 ## Environment Shading and Finishing
 
@@ -37,7 +50,7 @@ Keep one coherent lighting direction. Check the world, key light, shaded faces, 
 
 ## God rays
 
-Keep the default air clear. When the brief, handoff or reference calls for [volumetric god rays](../../jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md#volumetric-god-rays), use the guide's light, occluder and volume setup. Check the effect from the delivery camera at the intended exposure. For transparent assets with rays, keep the clean layer and supply the lit composite or a separate synchronized atmosphere pass.
+Include [volumetric god rays](../../jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md#volumetric-god-rays) by default. Compare the same frame with **Morning haze** hidden from render and enabled, then leave it enabled. If the shafts wash out the action, reduce the Spot's volume contribution or the haze density. If the shot needs clear air, follow that direction. For transparent assets with rays, keep the clean layer and supply the lit composite or a separate synchronized atmosphere pass.
 
 ## Delivery checks
 
