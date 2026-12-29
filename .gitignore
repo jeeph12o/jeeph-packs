@@ -8,6 +8,7 @@
 *.blend1
 *.mp4
 !/docs/soup-pov.mp4
+!/docs/claude-soup-pov.mp4
 *.mov
 *.wav
 *.mp3

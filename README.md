@@ -1,16 +1,14 @@
 ![Jeeph Packs — Jeeph and The Second Coming high-five. Animation principles inspired by Alan Becker.](docs/jeeph-packs-banner.png)
 
-<p align="center">
-  <strong>Simple example: Eating soup in first person</strong><br>
-  <img src="docs/soup-prompt.png" width="560" alt="Jeeph Packs: render a 5sec animation 2nd home coming seating on a chair eating on a soup in 1st person perspective">
-</p>
+<p align="center"><strong>Eating soup in first person · Two five-second animation prompts</strong></p>
+
+| Gemini Helium | Claude Browser |
+| :---: | :---: |
+| ![Jeeph Packs: render a 5sec animation 2nd home coming seating on a chair eating on a soup in 1st person perspective](docs/soup-prompt.png) | ![/jeeph-packs render an 5 sec animation, green stick figure seating eating a soup at 1st person perspective](docs/claude-soup-prompt.png) |
+| [![Blender viewport: The Second Coming lifts a spoonful of soup.](docs/soup-pov.webp)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4) | [![A green stick figure scoops up soup and looks toward the window as the spoon rises.](docs/claude-soup-pov.webp)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/claude-soup-pov.mp4) |
+| [Blender viewport recording (MP4)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4) | [Animation clip (MP4)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/claude-soup-pov.mp4) |
 
 I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4"><img src="docs/soup-pov.webp" width="560" alt="Blender viewport preview: an orange arm lifts a spoonful of soup toward the camera."></a><br>
-  <a href="https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4">Full Blender viewport recording (13 seconds, MP4)</a>
-</p>
 
 <p align="center">
   <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.7.0/jeeph-packs-v1.7.0.zip">Download core skills v1.7.0</a></strong>
