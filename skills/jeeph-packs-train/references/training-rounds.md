@@ -4,8 +4,8 @@ Use these prompts as a question bank. Follow [Ask interactively in every phase](
 
 ## Start here
 
-- If the lesson is unspecified, ask what to study. Offer Direction and performance, Scene and effects, Character and rigging, or Source verification. Let the user name a different topic.
-- If no reference was supplied, ask what they have. Offer Video, Image, Text or link, or No reference yet. Request the actual reference in a follow-up only if it is still missing.
+- If the lesson is unspecified, ask what to study. Offer Direction and performance, Scene and effects, Sound effects and sync, Character and rigging, or Source verification. Let the user name a different topic.
+- If no reference was supplied, ask what they have. Offer Video, Audio recording, Image, Text or link, or No reference yet. Request the actual reference in a follow-up only if it is still missing.
 - Suggest the owning skill from the lesson. Ask the user to choose only if the lesson spans owners and their preference affects the result.
 
 ## Direction and performance
@@ -28,6 +28,17 @@ Use these prompts as a question bank. Follow [Ask interactively in every phase](
 - Q13 — Is there a moving shot, sliding scenery, or drifting subject? If yes, identify what stays in frame and which landmark shows the move.
 - Q14 — What triggers each effect, where does it start, how does it travel or grow, when does it contact, how does it end, and what limits or counters it?
 - Q15 — For jiggle physics on hair, props, or accessories, what are the swing and settle frames?
+
+## Sound effects and sync
+
+Ask only for missing details, one at a time. Skip the motion reconstruction question for sound alone.
+
+- Which sound should we study? Offer examples from the reference, such as a splash, footstep or impact.
+- What should the lesson produce? Offer timing notes, individual WAVs, or both. Honor any request for notes only.
+- Which time range contains the sound? Accept source timestamps or a scan of the supplied recording.
+- For sync to another shot, which frame should the sound land on? Ask for the target frame rate separately if it cannot be read from the shot.
+
+Continue with [Recorded sound effects](source-verification.md#recorded-sound-effects).
 
 ## Character, model, rig, deformation, expression controls
 

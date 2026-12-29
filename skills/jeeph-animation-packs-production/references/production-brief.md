@@ -6,12 +6,17 @@ For repeated geometry, grass, anime materials and UVs, image cards, lighting, fo
 
 ## Delivery
 
+For a visual deliverable, follow the [Blender 3D render contract](../../jeeph-packs/references/blender-3d-render-contract.md). Record the lighting comparison at the same exposure and camera position.
+
 | Field | Value |
 |---|---|
 | Blender version / renderer | |
 | FPS / frame range | |
 | Resolution / aspect ratio | |
-| Scene file / render path | |
+| Editable `.blend` / render path | |
+| Active camera / lighting proof frame | |
+| Volume off and on / beam visibility / contact shadows | |
+| Scene reopened / output dimensions, timing and frame count verified | |
 | Audio or synchronization needs | |
 
 ## Shared timing

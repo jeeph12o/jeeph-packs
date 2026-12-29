@@ -1,11 +1,15 @@
 ---
 name: Jeeph Packs Train
-description: Train Jeeph Packs only when the user requests training directly or accepts the offer to learn missing techniques before reanimation.
+description: Train Jeeph Packs only when the user requests training directly or accepts the offer to learn missing techniques before reanimation. Render visual exercises in Blender 3D with environment shading and volumetric god rays.
 ---
 
 # Jeeph Packs Train
 
 Interactive learning and training for @jeeph-packs. Runs question rounds, verifies sources with watch/browser/last30days, reconstructs motion with motion2code and scenario-video-to-motion, and files each confirmed technique into the right jeeph-packs skill folder before applying it to @jeeph-packs.
+
+## Blender 3D training renders
+
+Always render visual exercises, reconstructions, previews and resumed reanimations in Blender 3D. Follow the [Blender 3D render contract](../jeeph-packs/references/blender-3d-render-contract.md) and apply [Environment Shading and Finishing](../jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md) with volumetric god rays and readable shadows. Use 2D motion studies and extracted poses as reference inputs. Keep notes-only work and source inspection separate from rendering. Preserve the approval and upload rules below.
 
 ## Training during reanimation
 
@@ -59,6 +63,8 @@ Use `grill-me` for decision ordering: ask only questions whose prerequisites are
 
 ### Phase 2: Verify the source
 
+For an agreed sound effects or audio sync lesson, follow [Recorded sound effects](references/source-verification.md#recorded-sound-effects). Skip audio extraction for unrelated training and notes-only requests.
+
 Follow [source verification](references/source-verification.md). Keep private details out of searches. Ask before uploading files, using cloud processing or spending credits. For notes only, skip reconstruction. For selected reconstruction, use `motion2code` for flat 2D animation or `scenario-video-to-motion` for human motion on a skeleton. Use authorized material and compare results with the reference at the recorded timestamps. If tools are missing, offer notes instead.
 
 For video: use `watch` to inspect distinctive frames at relevant timestamps. Captions alone cannot establish a visual match. For local video use `--engine local --no-whisper` unless the user authorizes cloud processing.
@@ -72,7 +78,7 @@ Record the match, supporting URL, distinguishing details, and timestamps. Treat 
 When saving the first reference for an identified source, create `<skill>/references/<source>/` using the lowercase hyphenated source name (e.g., `one-piece`, `jujutsu-kaisen`, `roblox`). Reuse that folder for later additions.
 
 - Performance references → `jeeph-animation-packs-direction/references/<source>/`
-- Scene, camera, lighting, simulation, effects, rendering → `jeeph-animation-packs-production/references/<source>/`
+- Scene, camera, lighting, simulation, visual effects, sound effects, audio sync and rendering → `jeeph-animation-packs-production/references/<source>/`
 - Character, model, rig, deformation, expression controls → `jeeph-animation-packs-character-model/references/<source>/`
 - Pack-wide guidance → `jeeph-packs`
 
@@ -96,6 +102,7 @@ When applying a lesson:
 - `watch` — timestamped video inspection
 - `browser` — web source search and image comparison
 - `last30days` — recent source and creator research
+- `jeeph-sfx-extractor` (optional, installed separately) — measure sound cues and cut local recordings for [sound effects lessons](references/source-verification.md#recorded-sound-effects)
 - `motion2code` — reconstruct video animation as SVG/GSAP code (flat shapes, one GSAP timeline, verified frame by frame against the source)
 - `scenario-video-to-motion` — extract 3D human motion from video onto a skeleton (upload clip, fit, recommend member, dry_run, run, inspect, download)
 - `caveman` — terse output voice for this skill
@@ -106,4 +113,4 @@ Caveman voice: answer first, kill ceremony, short words, one idea per sentence, 
 
 When a source is confirmed, report: match, URL, distinguishing details, timestamps, and the target folder. When uncertain, state uncertainty and do not assign a folder.
 
-For training during reanimation, include the training report with the original deliverable. For standalone training, stop after the training report unless the user asks to continue.
+For training during reanimation, include the training report with the original deliverable. Include the `.blend`, rendered files and lighting checks for visual exercises. For standalone training, stop after the report and any agreed exercise.

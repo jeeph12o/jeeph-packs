@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.0
+
+- Added a shared Blender delivery checklist for previews, story renders, reanimation and visual training exercises. It covers the editable scene, lighting proof and final output checks.
+- Added Cycles and EEVEE guidance for volumetric light shafts, occlusion, contact shadows and flicker checks.
+- Added sound training for timing notes and optional local WAV extraction. Visual contact estimates and measured sound onsets are recorded separately.
+
 ## 1.6.0
 
 - Made the Alan Becker study and the 12 principles of animation the shared starting point for Jeeph Packs, Direction, Production and Character Model. Existing designs and explicit shot requirements take priority.

@@ -1,7 +1,8 @@
 ![Jeeph Packs — Jeeph and The Second Coming high-five. Animation principles inspired by Alan Becker.](docs/jeeph-packs-banner.png)
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.6.0/jeeph-packs-v1.6.0.zip">Download core skills v1.6.0</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.7.0/jeeph-packs-v1.7.0.zip">Download core skills v1.7.0</a></strong>
+  &nbsp; · &nbsp; <a href="#blender-rendering">Rendering</a>
   &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>
   &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
   &nbsp; · &nbsp; <a href="#train-from-a-reference">Training</a>
@@ -18,9 +19,15 @@
 
 **Jeeph Packs** is a collection of six [OpenCode](https://opencode.ai/) skills focused on 3D character animation in Blender. Use your own characters or choose a [model pack](#model-packs). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan.
 
+## Blender rendering
+
+For previews, finished shots and visual training exercises, v1.7.0 guides you through a Blender scene in Cycles or EEVEE. The [render checklist](skills/jeeph-packs/references/blender-3d-render-contract.md) covers the editable `.blend`, camera, lighting and final media. Each shot uses [volumetric light shafts](skills/jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md#volumetric-god-rays). Compare the same frame with the volume off and on to check that faces and contact shadows stay clear.
+
+Planning, notes and audio-only work can run without Blender. For [sound training](skills/jeeph-packs-train/references/training-rounds.md#sound-effects-and-sync), choose timing notes, WAV cuts or both. The [SFX extractor](#optional-add-on) is a separate install for measured cues and audio cuts.
+
 ## Animation core
 
-Jeeph Packs v1.6.0 uses the [Alan Becker study and the 12 principles of animation](skills/jeeph-packs/references/alan-becker/animation-core.md) by default. Start with `@jeeph-packs` or call Direction, Production or Character Model directly. Your chosen design, rig, style and sound requirements take priority. With no character design specified, the starting point is an original, simple stick figure.
+Jeeph Packs v1.7.0 uses the [Alan Becker study and the 12 principles of animation](skills/jeeph-packs/references/alan-becker/animation-core.md) by default. Start with `@jeeph-packs` or call Direction, Production or Character Model directly. Your chosen design, rig, style and sound requirements take priority. With no character design specified, the starting point is an original, simple stick figure.
 
 The [rolling spool example](skills/jeeph-packs/references/alan-becker/animation-core.md#example-catch-a-rolling-spool) shows how a single contact frame guides a hand pose, camera angle and sound cue. The [production brief](skills/jeeph-animation-packs-production/references/production-brief.md#shared-timing) keeps those decisions on the same timeline.
 
@@ -28,7 +35,7 @@ The [14-episode study notes](skills/jeeph-packs/references/alan-becker/animation
 
 ## Model packs
 
-The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.6.0/jeeph-packs-v1.6.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.7.0/jeeph-packs-v1.7.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
 | Optional download | Contents | Credits and terms |
 | --- | --- | --- |
@@ -64,7 +71,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download and extract the [v1.6.0 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.6.0/jeeph-packs-v1.6.0.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
+1. Download and extract the [v1.7.0 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.7.0/jeeph-packs-v1.7.0.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 

@@ -1,6 +1,6 @@
 ---
 name: Jeeph Animation Production
-description: Plan Blender scenes and 2D or 3D shots using the Alan Becker study and the 12 principles of animation. Use for camera angles, framing, tracking, orbits, parallax, close-ups, staging, cuts, continuity, animated Shorts, sound effects, audio sync and mixing, anime environments, props, jiggle physics, rigid bodies, materials, image cards, lighting, visual effects, compositing, rendering or HyperFrames handoff.
+description: Plan and render Blender 3D shots with environment shading and volumetric god rays using the Alan Becker study and the 12 principles of animation. Use for camera angles, framing, tracking, orbits, parallax, close-ups, staging, cuts, continuity, animated Shorts, sound effects, audio sync and mixing, anime environments, props, jiggle physics, rigid bodies, materials, image cards, lighting, visual effects, compositing, rendering or HyperFrames handoff.
 ---
 
 # Produce a Blender animation scene
@@ -19,7 +19,7 @@ Start from the change the viewer needs to see or hear. Keep a stable landmark th
 
 ## Workflow
 
-1. **Set the delivery contract.** Record frame rate, frame range, resolution, aspect ratio, renderer, output path, audio needs, and any delivery format. State defaults when the user leaves a choice open.
+1. **Set the delivery contract.** Always use the [Blender 3D render contract](../jeeph-packs/references/blender-3d-render-contract.md) for visual outputs, including direct requests and story handoffs. Record frame rate, frame range, resolution, aspect ratio, renderer, output path, audio needs, and any delivery format. State defaults when the user leaves a choice open.
    - For recording a take, planning Foley or checking a mix against picture, use [StudioBinder: sound for animation](references/studiobinder/sound-for-animation.md).
 2. **Gather the handoff.** For character shots, use the asset and control notes from `jeeph-animation-packs-character-model` and the beat sheet or shot plan from `jeeph-animation-packs-direction`. For animated or heavily edited fight references, use Direction's `references/cinematic-fight-performance.md` to separate the performer path from camera movement, cuts, and effects. For a set alone, record the intended views and a known dimension. Mark assumptions.
 3. **Lay out the scene and coverage.** Establish scale, ground, travel space, props, and environment.
@@ -32,7 +32,7 @@ Start from the change the viewer needs to see or hear. Keep a stable landmark th
    - For an anime background, matching a reference camera or building repeated set pieces, use [Anime environment blockout](references/anime-environment-blockout.md). Check framing and contact surfaces before detailing.
 4. **Design effects and abilities.** Show the origin, path, contact and lasting change. Specify the limit or counter. For desktop or block interactions, track the pointer, pivot or supporting cell. Add trails, contact accents and residue separately. Shorten residue if it suggests a second hit or hides the recovery.
    - For jiggle physics on hair, props or accessories, follow [the rigid body setup](../jeeph-animation-packs-character-model/references/floppy-jiggle-rig.md#set-up-the-simulation) using Character Model's handles. Check the swing and settle against Direction's cues before baking.
-5. **Build the look.** For repeated geometry, grass, anime materials, signage, image cards, lighting, focus or compositing, follow [Anime environment shading and finishing](references/anime-environment-shading-and-finishing.md). Check that atmosphere, simulations and effects preserve faces, contacts, silhouettes and target movement.
+5. **Build the look.** Apply [Environment Shading and Finishing](references/anime-environment-shading-and-finishing.md) to every shot, including previews. Set materials, light and focus for the scene. Build [volumetric god rays](references/anime-environment-shading-and-finishing.md#volumetric-god-rays) and check cast and contact shadows. Preserve faces, silhouettes, lettering and target movement.
    - For set dressing, motivated light or matching faces across locations and reverses, use [StudioBinder: set design and lighting](references/studiobinder/set-design-and-lighting.md).
 6. **Spot and mix sound when in scope.** Respect silent briefs. Choose the listener's position, the material in contact and the action worth accenting. Try a continuous background, a short contact and a distinct recovery only where each helps. Leave space for dialogue and deliberate pauses.
    - Mark the picture event first. Apply [synchronization and mixing](references/alan-becker/scene-and-sound.md#14-synchronization-and-mixing) to check pre-roll, fades, duplicate audio and headroom. Keep audible onset, peak and energy crest distinct. Use the project's clock and material, never a fixed offset from the study.
@@ -40,7 +40,7 @@ Start from the change the viewer needs to see or hear. Keep a stable landmark th
 7. **Validate the scene.** Check frame range, camera cuts, timing, contacts, collisions, effect visibility, lighting, and render settings. First inspect the body action with a simple camera and effects disabled; then review the complete cut sequence at delivery speed and confirm that camera and effects preserve the action's direction, contacts, and timing. For an emotional close-up, check expression, eye light, contrast, focus, and facial readability at delivery size.
    - For animated Shorts, apply lesson 16 in the shared core. Test the first visible task and final change in the phone crop. Recheck the actual cut and audio tail for a loop.
    - For retiming, eye trace, transitions, split screens, sound bridges or subtitle readability, use [StudioBinder: editing and subtitles](references/studiobinder/editing-and-subtitles.md).
-8. **Deliver honestly.** Save the editable scene and requested renders at the agreed paths. Report what was rendered, what was heard and what remains unverified.
+8. **Deliver honestly.** Save the editable `.blend` and rendered media at the agreed paths. For visuals, report the engine, file paths, proof frames and checks for god rays and shadows. Report what was rendered, what was heard and what remains unverified.
 
 For a reusable shot brief and ability-system worksheet, use [Production brief](references/production-brief.md). For facial intent and expression changes, use the [facial expression acting guide](../jeeph-animation-packs-direction/references/facial-expression-acting.md). For Blender subject bounds and camera-fit checks, use `blender-camera-framing`. For performance intention, pose, and timing, use `jeeph-animation-packs-direction`.
 

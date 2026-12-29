@@ -1,6 +1,6 @@
 ---
 name: Jeeph Packs
-description: Coordinate Jeeph Packs animation using the Alan Becker study and the 12 principles of animation. Use for Blender 3D animation, full shots, reanimating clips, character acting and rigs, jiggle physics, camera angles, effects, sound sync, or organizing Jeeph references.
+description: Coordinate Blender 3D animation with environment shading and volumetric god rays using the Alan Becker study and the 12 principles of animation. Use for full shots, reanimating clips, character acting and rigs, jiggle physics, camera angles, effects, sound sync, story renders or organizing Jeeph references.
 ---
 
 # Jeeph Packs
@@ -10,6 +10,10 @@ description: Coordinate Jeeph Packs animation using the Alan Becker study and th
 For every animation, model, shot plan or review, apply [Alan Becker and the 12 principles of animation](references/alan-becker/animation-core.md) before making creative choices. Use both by default, even when the brief names neither. Read the shared guide once and give Direction, Character Model and Production the same intent, constraints and cue times.
 
 Use the requested design and source for character identity and asset selection. Apply the core to how the character moves, how the shot is framed and how the action sounds. Keep ordinary production independent of training and optional add-ons.
+
+## Blender 3D delivery
+
+Always render animations, reanimations, visual previews and finished stories in Blender 3D. Follow the [Blender 3D render contract](references/blender-3d-render-contract.md) and apply [Environment Shading and Finishing](../jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md) with volumetric god rays and readable shadows in every shot. Carry this requirement through both reanimation branches and Story Writer handoffs. Give Production the shot timings and have it deliver the editable `.blend` and verified render. Keep requests limited to advice, notes, planning, sound or maintenance within their stated scope.
 
 ## Load the Jeeph skills
 

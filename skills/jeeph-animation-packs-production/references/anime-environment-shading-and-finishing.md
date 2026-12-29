@@ -50,6 +50,13 @@ Inspect the plane's orientation, cast shadows and frame coverage through the [ca
 2. **Practical lights** ([ep. 3.2, 18:00](https://youtu.be/mmLtg2yHVNE?t=1080)). Use emission for the visible lamp and a small point light for its spill on nearby surfaces. Inspect shadows and sampling in the target renderer; the course uses older shadow controls.
 3. **Focus** ([ep. 3.2, 24:00](https://youtu.be/mmLtg2yHVNE?t=1440)). Set the camera's focus object on the intended subject plane. Compare depth of field on and off at the nearest and farthest subject positions and at each reveal. Raise the f-stop or adjust focus if required faces, contacts or lettering blur.
 
+## Volumetric god rays
+
+1. Choose a source that belongs in the shot: sunlight through shutters, a streetlamp behind branches or a stage light through a gap. Aim a shadow-casting Sun or Spot through the opening. Keep its direction consistent with the lit surfaces and cast shadows. The source can be just outside the crop.
+2. Enclose the beam path in a mesh with a volume material. Connect **Principled Volume → Material Output → Volume** and leave Surface empty. Begin with low density at scene scale. Adjust density, anisotropy, light power and the camera angle until separate shafts read against the background. Keep the volume boundary out of view. Use a darker background or reduce fill before adding more haze.
+3. Render with Cycles or EEVEE. In EEVEE check volumetric shadows and volume sampling. Adjust softness and sampling until the occluder shapes the beam and contact shadows still anchor the subject. Use bloom only to finish highlights.
+4. Compare the same camera frame with the volume off and on at fixed exposure. Restore the volume. Check that the shafts follow the opening, faces and action stay legible, and the beam ends naturally on the set. Inspect adjacent frames around movement and cuts for noise, flicker or sliding light.
+
 ## Compositing and paint-over
 
 1. **Keep a bypass** ([ep. 3.2, 25:40](https://youtu.be/mmLtg2yHVNE?t=1540)). In Blender 5.2, `scene.compositing_node_group` holds the compositor. A tested path is Render Layers → [Lens Distortion](https://docs.blender.org/manual/en/5.2/compositing/types/transform/lens_distortion.html) → [Glare](https://docs.blender.org/manual/en/5.2/compositing/types/filter/glare.html) in Bloom mode → Group Output (Image). Compare the same frame with `scene.render.use_compositing` off and on, then restore the intended setting.
