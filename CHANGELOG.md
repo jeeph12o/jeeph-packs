@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.1
+
+- Removed the Stick Figures Studio download and updated the model guide. The separate Jeeph Model Pack remains available.
+
 ## 1.9.0
 
 - New shots use [Helium Sunlight](docs/helium-sunlight.jpg) by default, including warm directional light, volumetric rays and bloom. The original soft Helium preset remains available.

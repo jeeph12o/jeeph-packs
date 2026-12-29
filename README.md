@@ -19,7 +19,7 @@
 I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.0/jeeph-packs-v1.9.0.zip">Download core skills v1.9.0</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.1/jeeph-packs-v1.9.1.zip">Download core skills v1.9.1</a></strong>
   &nbsp; · &nbsp; <a href="#blender-rendering">Rendering</a>
   &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>
   &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
@@ -57,16 +57,13 @@ The [14-episode study notes](skills/jeeph-packs/references/alan-becker/animation
 
 ## Model packs
 
-The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.0/jeeph-packs-v1.9.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.1/jeeph-packs-v1.9.1.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
 | Optional download | Contents | Credits and terms |
 | --- | --- | --- |
 | [Jeeph Model Pack v1.0.0](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-model-pack-v1.0.0.zip) | Editable `Jeeph.blend` character and rig | [Jeeph model terms](LICENSE-JEEPH.md) |
-| [Stick Figures Studio v1.0.0 · Unofficial fan models](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/alan-becker-fan-models-v1.0.0.zip) | 15 Blender rigs, 15 GLB exports and a full-cast scene | Original characters by [Alan Becker](https://www.youtube.com/@alanbecker). [Credits and rights](CREDITS.md) |
 
 **Jeeph:** Extract the Jeeph Model Pack and open `Jeeph.blend` in Blender. To use the rig with OpenCode, give it the file path or follow the [model installation guide](skills/jeeph-animation-packs-character-model/references/roblox/models.md). If you already have Jeeph from v1.4.0, keep your copy. The model is unchanged.
-
-**Stick Figures Studio:** Open `All 15.blend` for the cast, choose a rig such as `Characters/The Second Coming.blend`, or import a file from `GLB/`. These fan models are independent of Alan Becker and his studio.
 
 The [offline SFX add-on](#optional-add-on) is a separate download.
 
@@ -93,7 +90,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download and extract the [v1.9.0 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.0/jeeph-packs-v1.9.0.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
+1. Download and extract the [v1.9.1 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.1/jeeph-packs-v1.9.1.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 
@@ -176,6 +173,6 @@ Story Writer and Social are separate local previews. For short videos, the publi
 
 The optional [Jeeph Model Pack](#model-packs) has separate terms. You can pose, edit and animate Jeeph, including for commercial renders. Credit Jeeph as the creator where reasonably practicable. Sharing or selling the source model, including modified copies, requires prior written permission. See the [full model terms](LICENSE-JEEPH.md).
 
-The [MIT license](LICENSE) covers original skill instructions and scripts. The core download excludes character files. The separate fan collection is outside the MIT and Jeeph model licenses. Link to external references unless you have permission to redistribute them.
+The [MIT license](LICENSE) covers original skill instructions and scripts. The core download excludes character files. Link to external references unless you have permission to redistribute them.
 
 [Credits](CREDITS.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)

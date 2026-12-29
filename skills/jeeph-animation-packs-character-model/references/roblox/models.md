@@ -8,8 +8,6 @@ The six core skills work without a model. Use your own file or choose the option
 2. If needed, extract the model ZIP. Open `Jeeph.blend` in Blender and give OpenCode its path, or copy the `assets/` folder from `skills/jeeph-animation-packs-character-model/` into the installed character skill folder. Keep existing edits when merging.
 3. Save your scene under a new name. The model ZIP includes `LICENSE-JEEPH.md` with credit and redistribution terms.
 
-## Separate stick-figure collection
-
-[Stick Figures Studio v1.0.0](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/alan-becker-fan-models-v1.0.0.zip) is an optional collection of 15 unofficial fan rigs. Original characters by [Alan Becker](https://www.youtube.com/@alanbecker). Extract the ZIP and use the path to the selected `.blend` or `.glb`. For the whole cast, open `All 15.blend`. See `CREDITS.md` in the model ZIP.
+## Other characters
 
 For other characters, supply a file you have rights to use. Cinder is outside these packs.
