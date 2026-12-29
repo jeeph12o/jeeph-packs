@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0
+
+- Replaced the README banner with a Blender still of Jeeph and The Second Coming high-fiving. Credited Alan Becker for the character and the animation inspiration.
+- Kept the six skills and bundled Jeeph model unchanged. The SFX extractor remains a separate add-on.
+
 ## 1.3.0
 
 - Added a banner featuring the existing Jeeph model render. The image credits Alan Becker as inspiration for animation principles; it does not use or distribute an Alan Becker model.
