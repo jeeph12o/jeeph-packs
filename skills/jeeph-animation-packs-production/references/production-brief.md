@@ -14,6 +14,16 @@ For repeated geometry, grass, anime materials and UVs, image cards, lighting, fo
 | Scene file / render path | |
 | Audio or synchronization needs | |
 
+## Shared timing
+
+Use the [animation core](../../jeeph-packs/references/alan-becker/animation-core.md#coordinate-the-shot) and Direction's existing beat times. If a cue sheet already exists, add the relevant columns there. Record the first frame and audio time origin. Label proposed cues and keep a silent brief silent.
+
+| Frame or time | Pose, support and target | Angle, move or cut | Visible change | Sound or silence | Playback check |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+For a recorded cue, note the file, in-file anchor, audible onset if known and tail. After retiming, check the affected cut, contact, response and audio together. Use [sync and mixing](alan-becker/scene-and-sound.md#14-synchronization-and-mixing) for overlap, fades and level checks.
+
 ## HyperFrames handoff (when requested)
 
 | Field | Value |

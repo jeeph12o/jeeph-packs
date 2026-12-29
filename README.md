@@ -1,7 +1,8 @@
 ![Jeeph Packs — Jeeph and The Second Coming high-five. Animation principles inspired by Alan Becker.](docs/jeeph-packs-banner.png)
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-packs-v1.5.0.zip">Download core skills v1.5.0</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.6.0/jeeph-packs-v1.6.0.zip">Download core skills v1.6.0</a></strong>
+  &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>
   &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
   &nbsp; · &nbsp; <a href="#train-from-a-reference">Training</a>
   &nbsp; · &nbsp; <a href="#install">Install</a>
@@ -17,9 +18,17 @@
 
 **Jeeph Packs** is a collection of six [OpenCode](https://opencode.ai/) skills focused on 3D character animation in Blender. Use your own characters or choose a [model pack](#model-packs). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan.
 
+## Animation core
+
+Jeeph Packs v1.6.0 uses the [Alan Becker study and the 12 principles of animation](skills/jeeph-packs/references/alan-becker/animation-core.md) by default. Start with `@jeeph-packs` or call Direction, Production or Character Model directly. Your chosen design, rig, style and sound requirements take priority. With no character design specified, the starting point is an original, simple stick figure.
+
+The [rolling spool example](skills/jeeph-packs/references/alan-becker/animation-core.md#example-catch-a-rolling-spool) shows how a single contact frame guides a hand pose, camera angle and sound cue. The [production brief](skills/jeeph-animation-packs-production/references/production-brief.md#shared-timing) keeps those decisions on the same timeline.
+
+The [14-episode study notes](skills/jeeph-packs/references/alan-becker/animation-core.md#return-to-an-earlier-action) show how to match a repeated action across edits with different frame rates. The [performance guide](skills/jeeph-animation-packs-direction/references/alan-becker/performance.md) covers recovery and group reactions. The [rig guide](skills/jeeph-animation-packs-character-model/references/alan-becker/support-and-reach.md#two-hands-and-two-feet-under-load) checks both hands and feet under load. The [sound suggestions](skills/jeeph-animation-packs-production/references/alan-becker/scene-and-sound.md#sound-proposals-from-the-14-episodes) use visual cues from silent study copies.
+
 ## Model packs
 
-The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-packs-v1.5.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.6.0/jeeph-packs-v1.6.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
 | Optional download | Contents | Credits and terms |
 | --- | --- | --- |
@@ -55,7 +64,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download and extract the [six core skills](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-packs-v1.5.0.zip). Character models are optional.
+1. Download and extract the [v1.6.0 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.6.0/jeeph-packs-v1.6.0.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 
@@ -71,11 +80,11 @@ Start with `@jeeph-packs` for a complete shot, or call a specialist directly.
 
 | OpenCode skill | When to use it |
 | --- | --- |
-| [`@jeeph-packs`](skills/jeeph-packs/SKILL.md) | Coordinate a shot across skills or organize references by source. |
+| [`@jeeph-packs`](skills/jeeph-packs/SKILL.md) | Apply the animation core across a shot or organize references by source. |
 | [`@jeeph-packs-train`](skills/jeeph-packs-train/SKILL.md) | Study a reference and save a reusable lesson in the relevant skill. |
-| [`@jeeph-animation-packs-character-model`](skills/jeeph-animation-packs-character-model/SKILL.md) | Build a character, set up facial controls and check deformation. |
-| [`@jeeph-animation-packs-direction`](skills/jeeph-animation-packs-direction/SKILL.md) | Block poses, time dialogue and choreograph movement. |
-| [`@jeeph-animation-packs-production`](skills/jeeph-animation-packs-production/SKILL.md) | Stage a scene, frame the action and plan lights, effects and renders. |
+| [`@jeeph-animation-packs-character-model`](skills/jeeph-animation-packs-character-model/SKILL.md) | Build a character, set up facial controls and check silhouette, support, reach and deformation. |
+| [`@jeeph-animation-packs-direction`](skills/jeeph-animation-packs-direction/SKILL.md) | Block poses, time dialogue, stage groups and choreograph movement and reactions. |
+| [`@jeeph-animation-packs-production`](skills/jeeph-animation-packs-production/SKILL.md) | Choose camera angles and cuts, plan lights and visual effects, sync and mix sound, and deliver renders. |
 | [`@jeeph-packs-animation`](skills/jeeph-packs-animation/SKILL.md) | Run older prompts through Animation Direction. |
 
 **External tools.** The controller loads research tools on demand. Training sessions check the tools needed to verify references. See the [dependency guide](docs/dependencies.md) for production tools.

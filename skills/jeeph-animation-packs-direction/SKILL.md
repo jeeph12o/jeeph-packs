@@ -1,19 +1,27 @@
 ---
 name: Jeeph Animation Direction
-description: Plan, block, direct, and review character performance for 2D or 3D shots. Use for facial acting, emotion, expressions, microexpressions, anime expressions, dialogue and lip sync, pose design, timing, secondary motion and follow-through, choreography, fight reactions, action readability, animation principles, HyperFrames performance timing, or shot feedback.
+description: Direct and review 2D or 3D performance using the Alan Becker study and the 12 principles of animation. Use for blocking, stick figures, facial acting, emotion, microexpressions, anime expressions, dialogue and lip sync, pose design, timing, secondary action and follow-through, choreography, fight reactions, action readability, HyperFrames timing or shot feedback.
 ---
 
 # Direct character performance
 
+## Animation core
+
+For every performance, including direct calls to this skill, apply [Alan Becker and the 12 principles of animation](../jeeph-packs/references/alan-becker/animation-core.md). Use the [12 principles guide](references/12-principles.md) alongside [the performance study, lessons 01 to 05](references/alan-becker/performance.md). Reuse them if already loaded.
+
 Start with one sentence a viewer could infer from the action alone. Identify the character's intention, the moment it becomes visible, and what changes afterward.
 
+Block the thought with the head, chest, hands and supporting foot. Check the key poses small, with labels and effects hidden. For a speaking or expressive character, preserve the take and refine the face over that body action. For a close-up, test the visible gaze and head turn in the actual crop.
+
 ## Choose the work
+
+- **Fight or group action:** mark the approach, contact or miss, recipient's change of balance and next support. Stagger witnesses' reactions so the decisive hand and its target stay visible. Test the exchange without trails or impact sounds.
 
 - **Direct a supported rope swing, inversion or grip change:** use the [rope swing timing map](references/animezang/rope-swing.md) to separate travel, body rotation and contact.
 
 - **Direct contrasting walks at a shared pace:** use the [Jujutsu Kaisen paired walk](references/jujutsu-kaisen/paired-walk.md) for visible timing cues and a two-character drill.
 
-- **Plan or review a performance:** read the [12 principles guide](references/12-principles.md) and use the passes below. For a worked jump and timing chart, read [Rio: Star Reach](references/rio-star-reach.md).
+- **Plan or review a performance:** use the passes below. For a worked jump and timing chart, read [Rio: Star Reach](references/rio-star-reach.md).
 - **Choose an animation method, stage a change of thought or mix holds across body parts:** use [StudioBinder: animation methods and timing](references/studiobinder/animation-methods-and-timing.md) for a 24 fps exercise with fixed contact and reaction cues.
 - **Design facial emotion or an expression change:** use [Facial expression acting](references/facial-expression-acting.md) to plan brows, lids, gaze, mouth, head, intensity, and emotional transitions as one performance.
 - **Block dialogue or fix lip sync:** use [Dialogue and lip sync](references/dialogue-lip-sync.md) to mark speech contacts and stressed vowels in the story keys. Check the whole expression against the recorded take at delivery speed.
@@ -28,11 +36,11 @@ Start with one sentence a viewer could infer from the action alone. Identify the
 
 1. **Set the intention and constraints.** Record the frame rate, duration, style, contacts, sync cues, and the viewer's focus for each beat. Mark assumptions.
 2. **Block the complete action.** Follow the [08:36 demonstration](https://www.youtube.com/watch?v=uDqjIdI4bF4&t=516s): story keys, extremes, breakdowns, then in-betweens. Check each pass across the whole shot before refining it.
-3. **Shape weight and timing.** Mark contact, release, reaction, and recovery. Trace the weight-bearing mass and leading limb. Preserve plants, grips, and impacts; use spacing and holds to make the action read at delivery speed.
+3. **Shape weight and timing.** Mark first touch, compression, release, reaction and recovery where present. Trace the weight-bearing mass and leading limb. Preserve plants, grips and fixed sync points. If a repeated move feels mechanical, vary the wait before it separately from the duration of the move.
 4. **Add performance detail.** Refine facial acting and hand gestures around the blocked contacts. For emotional changes or expressive reactions, read [Facial expression acting](references/facial-expression-acting.md). Let clothing and loose parts follow the main action. Keep secondary gestures subordinate to the intended focus.
 5. **Review against playback.** Compare blocking and final motion at the same speed and framing. Label checks as unverified when playback evidence is unavailable.
 
-Direction owns the character's action and reaction cues. Production owns the mechanics and visual construction of powers and effects; coordinate those using explicit frame or time markers.
+Direction owns the character's action and reaction cues. Give Production the exact rate, time origin and visible markers for framing, cuts, effects and sound. Flag deliberate offsets and any cue still awaiting audio. Give Character Model the most demanding support and reach poses.
 
 For footage references, record uncertain or hidden action as such. A close-up, smear, cutaway, or moving background can cue a beat without showing enough information to define the full-body pose or root path.
 

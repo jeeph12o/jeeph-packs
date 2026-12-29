@@ -12,7 +12,11 @@ The [optional model pack](https://github.com/jeeph12o/jeeph-packs/releases/downl
 
 The banner is an unofficial Blender render of Jeeph high-fiving The Second Coming, a character created by [Alan Becker](https://www.youtube.com/@alanbecker). The core ZIP contains the rendered banner only. The editable fan rig is in the optional pack.
 
-Animation principles inspired by Alan Becker. The [12 Principles of Animation guide](skills/jeeph-animation-packs-direction/references/12-principles.md) references Alan Becker's educational video as inspiration for animation principles. Jeeph Packs is an independent project and is not affiliated with or endorsed by Alan Becker.
+## Animation core
+
+Frank Thomas and Ollie Johnston described the [12 principles of animation](skills/jeeph-animation-packs-direction/references/12-principles.md). The guide links to [Alan Becker's educational series](https://www.youtube.com/watch?v=uDqjIdI4bF4). The [animation core](skills/jeeph-packs/references/alan-becker/animation-core.md) pairs those principles with a study of his published work.
+
+The [performance](skills/jeeph-animation-packs-direction/references/alan-becker/performance.md) and [camera, effects and sound](skills/jeeph-animation-packs-production/references/alan-becker/scene-and-sound.md) guides link to the examples. The exercises, [modeling choices](skills/jeeph-animation-packs-character-model/references/alan-becker/stick-figures.md) and [rig tests](skills/jeeph-animation-packs-character-model/references/alan-becker/support-and-reach.md) belong to the Jeeph Packs study. Jeeph Packs is an independent project and is not affiliated with or endorsed by Alan Becker.
 
 ## Other references
 

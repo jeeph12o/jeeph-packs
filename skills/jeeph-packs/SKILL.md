@@ -1,9 +1,15 @@
 ---
 name: Jeeph Packs
-description: Use for Blender 3D animation, reanimating video clips, jeeph-packs, adding or identifying Jeeph references, or the full Jeeph animation workflow, including character expressions, emotional acting, facial rigging and jiggle physics.
+description: Coordinate Jeeph Packs animation using the Alan Becker study and the 12 principles of animation. Use for Blender 3D animation, full shots, reanimating clips, character acting and rigs, jiggle physics, camera angles, effects, sound sync, or organizing Jeeph references.
 ---
 
 # Jeeph Packs
+
+## Animation core
+
+For every animation, model, shot plan or review, apply [Alan Becker and the 12 principles of animation](references/alan-becker/animation-core.md) before making creative choices. Use both by default, even when the brief names neither. Read the shared guide once and give Direction, Character Model and Production the same intent, constraints and cue times.
+
+Use the requested design and source for character identity and asset selection. Apply the core to how the character moves, how the shot is framed and how the action sounds. Keep ordinary production independent of training and optional add-ons.
 
 ## Load the Jeeph skills
 
@@ -11,7 +17,7 @@ Before each task, use the `skill` tool to load the four Jeeph skills below in pa
 
 - `jeeph-packs-animation` — legacy redirect to Animation Direction.
 - `jeeph-animation-packs-direction` — acting, facial expressions, timing, lip sync and choreography.
-- `jeeph-animation-packs-production` — scenes, cameras, lighting, simulations, effects and rendering.
+- `jeeph-animation-packs-production` — scenes, cameras, lighting, simulations, visual effects, sound effects, sync, mixing and rendering.
 - `jeeph-animation-packs-character-model` — character design, modeling, rigging, deformation and expression controls.
 
 ## Use external tools on demand
@@ -59,7 +65,7 @@ Choose the owning skill and source folder before adding material:
 
 - Pack-wide guidance belongs in `jeeph-packs`.
 - Acting, timing, choreography, and performance references belong in `jeeph-animation-packs-direction/references/<source>/`.
-- Scene, camera, lighting, simulation, effects, and rendering references belong in `jeeph-animation-packs-production/references/<source>/`.
+- Scene, camera, lighting, simulation, visual effects, sound effects, sync, mixing and rendering references belong in `jeeph-animation-packs-production/references/<source>/`.
 - Character, model, rig, deformation, and expression-control references belong in `jeeph-animation-packs-character-model/references/<source>/`.
 
 When a specific animation or model is requested, use the matching source folder as the selection boundary.

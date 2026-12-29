@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0
+
+- Made the Alan Becker study and the 12 principles of animation the shared starting point for Jeeph Packs, Direction, Production and Character Model. Existing designs and explicit shot requirements take priority.
+- Added a shared timing sheet and a worked example connecting a character's pose, a camera angle and a sound cue. Character files and the sound extractor remain optional.
+- Integrated notes from the 14-episode study on matching actions across edits, recovery, group reactions, camera continuity, effect visibility and four-point support. Sound proposals for the silent study copies are based on picture timing.
+
 ## 1.5.0
 
 - Split the six core skills and the optional Jeeph Model Pack into separate ZIP downloads. The model and its terms are unchanged from v1.4.0.

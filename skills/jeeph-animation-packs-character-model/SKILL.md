@@ -1,11 +1,15 @@
 ---
 name: Jeeph Character Model
-description: Create, refine, rig, and document reusable character models for Blender. Use for silhouette and proportion work, model construction, rig controls, B-Bone rigs for floppy parts and jiggle physics, facial-expression controls, lip-sync rigs and visemes, deformation checks, character asset handoff, or preparing a character asset for a HyperFrames video.
+description: Design and rig Blender characters using the Alan Becker study and the 12 principles of animation. Use for stick figures, silhouette and proportion work, model construction, rig controls, support and reach, B-Bone rigs for floppy parts and jiggle physics, facial controls, lip-sync rigs and visemes, deformation checks, asset documentation or HyperFrames handoff.
 ---
 
 # Build a reusable character model
 
-Use this skill when the requested result is a character asset or a documented rig. Begin from the user's supplied files when available.
+## Animation core
+
+For every character, apply [Alan Becker and the 12 principles of animation](../jeeph-packs/references/alan-becker/animation-core.md). Begin with the supplied files and requested design. For an original figure with no design brief, start with a simple round head, clean continuous limbs, a distinct color and one recognizable proportion or prop. Make the attitude readable at thumbnail size.
+
+Use [silhouette, joint, prop and export checks](references/alan-becker/stick-figures.md) and [support and reach, lesson 15](references/alan-becker/support-and-reach.md). Transfer the tests to the selected rig. Reserve Studio 3D control names, dimensions and test values for those rigs. Preserve the existing face, materials, control names and hierarchy when adapting another model.
 
 ## Optional character models
 
@@ -28,6 +32,7 @@ For a supported swing, inverted tuck or grip transfer, run the [rope swing pose 
    - For speaking or emotionally expressive characters, use the [facial controls and speech pose tests](references/model-rig-review.md#facial-controls) to check brows, eyelids, gaze, mouth and useful combinations. Document the available controls for Animation Direction.
    - For a flexible accessory or a large lock of hair, follow [Floppy and jiggle rigs](references/floppy-jiggle-rig.md). Test the bend by hand before connecting the handles to Production's rigid bodies.
 5. **Test representative poses.** Check neutral, crouch, reach, turn, and contact poses as relevant. For action rigs, include anticipation, a long line of attack, an off-balance pose, and a held recovery. Look for joint flips, mesh intersections, foot or hand control drift, facial readability, and unwanted deformation.
+   - Compare the deepest bend and longest reach with neutral, then reset. Check limb lengths as well as foot and grip positions. Use knee and spine angles for compression on rigid rigs. After shifting the chest, check the opposite arm and attachments again. Report any reach that needs a step or a revised pose.
    - For a walk with a held prop or sustained lean, run the [Jujutsu Kaisen paired walk rig tests](references/jujutsu-kaisen/paired-walk.md).
 6. **Package the handoff.** Save an editable source file at the agreed path and report the Blender version, primary controls, rest pose, known limits, and any external assets.
 
