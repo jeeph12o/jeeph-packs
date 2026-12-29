@@ -1,6 +1,18 @@
 ![Jeeph Packs — Jeeph and The Second Coming high-five. Animation principles inspired by Alan Becker.](docs/jeeph-packs-banner.png)
 
 <p align="center">
+  <strong>Simple example: Eating soup in first person</strong><br>
+  <img src="docs/soup-prompt.png" width="560" alt="Jeeph Packs: render a 5sec animation 2nd home coming seating on a chair eating on a soup in 1st person perspective">
+</p>
+
+I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4"><img src="docs/soup-pov.webp" width="560" alt="Blender viewport preview: an orange arm lifts a spoonful of soup toward the camera."></a><br>
+  <a href="https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4">Full Blender viewport recording (13 seconds, MP4)</a>
+</p>
+
+<p align="center">
   <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.7.0/jeeph-packs-v1.7.0.zip">Download core skills v1.7.0</a></strong>
   &nbsp; · &nbsp; <a href="#blender-rendering">Rendering</a>
   &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>

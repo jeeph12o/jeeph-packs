@@ -10,7 +10,7 @@ Original characters by [Alan Becker](https://www.youtube.com/@alanbecker). Visit
 
 The [optional model pack](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/alan-becker-fan-models-v1.0.0.zip) contains fan-made 3D interpretations of The Second Coming, Red, Yellow, Green, Blue, Purple, King Orange, The Chosen One, The Dark Lord, victim, Mitsi, Agent, Ballista, Hazard and Primal. The files are separate from the core skills and the Jeeph Model Pack. Neither the MIT license nor the Jeeph model terms grant rights to these characters. No permission from Alan Becker is claimed.
 
-The banner is an unofficial Blender render of Jeeph high-fiving The Second Coming, a character created by [Alan Becker](https://www.youtube.com/@alanbecker). The core ZIP contains the rendered banner only. The editable fan rig is in the optional pack.
+The banner and the [first-person soup example](README.md) show unofficial fan artwork of The Second Coming, a character created by [Alan Becker](https://www.youtube.com/@alanbecker). The editable fan rig is in the optional pack.
 
 ## Animation core
 
