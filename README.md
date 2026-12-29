@@ -21,13 +21,16 @@
 
 The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-packs-v1.5.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
-| Optional download | Contents | Terms |
+| Optional download | Contents | Credits and terms |
 | --- | --- | --- |
 | [Jeeph Model Pack v1.0.0](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-model-pack-v1.0.0.zip) | Editable `Jeeph.blend` character and rig | [Jeeph model terms](LICENSE-JEEPH.md) |
+| [Stick Figures Studio v1.0.0 · Unofficial fan models](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/alan-becker-fan-models-v1.0.0.zip) | 15 Blender rigs, 15 GLB exports and a full-cast scene | Original characters by [Alan Becker](https://www.youtube.com/@alanbecker). [Credits and rights](CREDITS.md) |
 
-Extract the model ZIP and open `Jeeph.blend` in Blender. To use the rig with OpenCode, give it the file path or follow the [model installation guide](skills/jeeph-animation-packs-character-model/references/roblox/models.md). If you already have Jeeph from v1.4.0, keep your copy. The model is unchanged.
+**Jeeph:** Extract the Jeeph Model Pack and open `Jeeph.blend` in Blender. To use the rig with OpenCode, give it the file path or follow the [model installation guide](skills/jeeph-animation-packs-character-model/references/roblox/models.md). If you already have Jeeph from v1.4.0, keep your copy. The model is unchanged.
 
-The Second Coming appears in the [banner artwork](CREDITS.md) only. The [offline SFX add-on](#optional-add-on) is a separate download.
+**Stick Figures Studio:** Open `All 15.blend` for the cast, choose a rig such as `Characters/The Second Coming.blend`, or import a file from `GLB/`. These fan models are independent of Alan Becker and his studio.
+
+The [offline SFX add-on](#optional-add-on) is a separate download.
 
 **New in v1.2.0:** Block a [rope swing](skills/jeeph-animation-packs-direction/references/animezang/rope-swing.md), give [two characters different walks at the same pace](skills/jeeph-animation-packs-direction/references/jujutsu-kaisen/paired-walk.md), or plan a [tracking shot](skills/jeeph-animation-packs-production/references/studiobinder/lenses-and-camera-movement.md). When you ask to reanimate a clip, Jeeph Packs flags unfamiliar techniques by timestamp. Choose **Learn first** to study them with the trainer or **Continue with limits** to keep working with the existing guides.
 
@@ -135,6 +138,6 @@ Story Writer and Social are separate local previews. For short videos, the publi
 
 The optional [Jeeph Model Pack](#model-packs) has separate terms. You can pose, edit and animate Jeeph, including for commercial renders. Credit Jeeph as the creator where reasonably practicable. Sharing or selling the source model, including modified copies, requires prior written permission. See the [full model terms](LICENSE-JEEPH.md).
 
-The [MIT license](LICENSE) covers original skill instructions and scripts. Cinder and third-party character files are excluded. Link to external references unless you have permission to redistribute them.
+The [MIT license](LICENSE) covers original skill instructions and scripts. The core download excludes character files. The separate fan collection is outside the MIT and Jeeph model licenses. Link to external references unless you have permission to redistribute them.
 
 [Credits](CREDITS.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
