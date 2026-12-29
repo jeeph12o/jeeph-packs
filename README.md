@@ -1,9 +1,17 @@
 ![Jeeph Packs — Jeeph and The Second Coming high-five. Animation principles inspired by Alan Becker.](docs/jeeph-packs-banner.png)
 
-<p align="center"><strong>Eating soup in first person · Two five-second animation prompts</strong></p>
+<p align="center"><strong>Eating soup in first person · OpenCode with GPT-6.3 Astra</strong></p>
 
-| Gemini Helium | Claude Browser |
+<p align="center">
+  <a href="https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/opencode-soup-pov.mp4">
+    <img src="docs/opencode-soup-pov.webp" width="640" alt="A green stick figure scoops up steaming soup and takes a sip as sunlight streams through the window.">
+  </a><br>
+  <a href="https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/opencode-soup-pov.mp4"><strong>Watch with sound (MP4, 5 seconds)</strong></a> · Blender 5.2 · Helium Sunlight
+</p>
+
+| Antigravity | Claude Browser |
 | :---: | :---: |
+| Gemini Helium · High effort · Free version | Claude Sonnet 5.6 · Medium effort · Free version |
 | ![Jeeph Packs: render a 5sec animation 2nd home coming seating on a chair eating on a soup in 1st person perspective](docs/soup-prompt.png) | ![/jeeph-packs render an 5 sec animation, green stick figure seating eating a soup at 1st person perspective](docs/claude-soup-prompt.png) |
 | [![Blender viewport: The Second Coming lifts a spoonful of soup.](docs/soup-pov.webp)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4) | [![A green stick figure scoops up soup and looks toward the window as the spoon rises.](docs/claude-soup-pov.webp)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/claude-soup-pov.mp4) |
 | [Blender viewport recording (MP4)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/soup-pov.mp4) | [Animation clip (MP4)](https://raw.githubusercontent.com/jeeph12o/jeeph-packs/main/docs/claude-soup-pov.mp4) |
