@@ -15,7 +15,8 @@ For a visual deliverable, follow the [Blender 3D render contract](../../jeeph-pa
 | Resolution / aspect ratio | |
 | Editable `.blend` / render path | |
 | Active camera / lighting proof frame | |
-| Volume off and on / beam visibility / contact shadows | |
+| Look (default: Helium) / camera render / contact shadows | |
+| If using rays: volume off and on / beam visibility | |
 | Scene reopened / output dimensions, timing and frame count verified | |
 | Audio or synchronization needs | |
 

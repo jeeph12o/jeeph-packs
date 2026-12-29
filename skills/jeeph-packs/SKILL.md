@@ -1,6 +1,6 @@
 ---
 name: Jeeph Packs
-description: Coordinate Blender 3D animation with environment shading and volumetric god rays using the Alan Becker study and the 12 principles of animation. Use for full shots, reanimating clips, character acting and rigs, jiggle physics, camera angles, effects, sound sync, story renders or organizing Jeeph references.
+description: Coordinate Blender 3D animation with the soft Helium look, the Alan Becker study and the 12 principles of animation. Use for full shots, reanimating clips, character acting and rigs, jiggle physics, camera angles, effects, sound sync, story renders or organizing Jeeph references.
 ---
 
 # Jeeph Packs
@@ -13,7 +13,7 @@ Use the requested design and source for character identity and asset selection. 
 
 ## Blender 3D delivery
 
-Always render animations, reanimations, visual previews and finished stories in Blender 3D. Follow the [Blender 3D render contract](references/blender-3d-render-contract.md) and apply [Environment Shading and Finishing](../jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md) with volumetric god rays and readable shadows in every shot. Carry this requirement through both reanimation branches and Story Writer handoffs. Give Production the shot timings and have it deliver the editable `.blend` and verified render. Keep requests limited to advice, notes, planning, sound or maintenance within their stated scope.
+Render animations, reanimations, previews and finished stories in Blender 3D. For new shots, default to [Helium](references/blender-3d-render-contract.md#helium): rounded forms, natural materials, soft environment lighting and clear contact shadows. Preserve the user's style, existing art direction and reference matches. Pass the chosen look and timings to Production through both reanimation branches and Story Writer handoffs. Follow the [Blender 3D render contract](references/blender-3d-render-contract.md) for the editable `.blend` and verified render. Keep advice, notes, planning, sound and maintenance within their stated scope.
 
 ## Load the Jeeph skills
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0
+
+- New Blender shots default to the soft Helium style. Existing projects, requested looks and reference matches take priority. Volumetric rays are available on request.
+- Added a Blender 5.2 preset for Material Preview and EEVEE camera renders, with a packed environment texture and AgX color management.
+- Added paired Gemini Helium and Claude Browser examples and a [camera render using the preset](docs/helium.jpg).
+
 ## 1.7.0
 
 - Added a shared Blender delivery checklist for previews, story renders, reanimation and visual training exercises. It covers the editable scene, lighting proof and final output checks.

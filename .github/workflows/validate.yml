@@ -17,6 +17,9 @@ jobs:
           done
           test -s skills/jeeph-packs-train/references/training-rounds.md
           test -s skills/jeeph-packs-train/references/source-verification.md
+          test -s docs/helium.jpg
+          test -s skills/jeeph-animation-packs-production/scripts/helium.py
+          python -m py_compile skills/jeeph-animation-packs-production/scripts/helium.py
           test -f LICENSE-JEEPH.md
           test "$(find skills -name SKILL.md | wc -l)" -eq 6
           if git ls-files | grep -Ei '\.(blend[0-9]*|blend(@|\.gz)|glb|gltf|fbx|obj|dae|usd[acz]?|ply|stl|rbxm[lx]?|zip|7z|rar)$'; then

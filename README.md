@@ -11,7 +11,7 @@
 I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.7.0/jeeph-packs-v1.7.0.zip">Download core skills v1.7.0</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.8.0/jeeph-packs-v1.8.0.zip">Download core skills v1.8.0</a></strong>
   &nbsp; · &nbsp; <a href="#blender-rendering">Rendering</a>
   &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>
   &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
@@ -31,13 +31,17 @@ I was trying out Gemini Helium and didn’t expect the animation to turn out thi
 
 ## Blender rendering
 
-For previews, finished shots and visual training exercises, v1.7.0 guides you through a Blender scene in Cycles or EEVEE. The [render checklist](skills/jeeph-packs/references/blender-3d-render-contract.md) covers the editable `.blend`, camera, lighting and final media. Each shot uses [volumetric light shafts](skills/jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md#volumetric-god-rays). Compare the same frame with the volume off and on to check that faces and contact shadows stay clear.
+**Helium is the default look for new scenes.** It takes its soft daylight from the Gemini Helium viewport example above. Rounded forms, subtle surface textures and soft shadows carry through to the camera render. [See a Blender render](docs/helium.jpg) or [check the settings](skills/jeeph-packs/references/blender-3d-render-contract.md#helium).
+
+Just describe the shot. For a different look, specify it in the prompt, for example `@jeeph-packs Render a toy robot watering a plant at sunset with volumetric god rays.` Existing scenes keep their lighting. [Volumetric light shafts](skills/jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md#volumetric-god-rays) are optional.
+
+The [Blender 5.2 preset](skills/jeeph-animation-packs-production/scripts/helium.py) sets up Material Preview and EEVEE using Blender's bundled `forest.exr`. To try it manually, open a new scene, remove the startup light, then use **Scripting → Open → Run Script**. The preset changes that scene's World, render settings and color management. It leaves Blender's startup file alone.
 
 Planning, notes and audio-only work can run without Blender. For [sound training](skills/jeeph-packs-train/references/training-rounds.md#sound-effects-and-sync), choose timing notes, WAV cuts or both. The [SFX extractor](#optional-add-on) is a separate install for measured cues and audio cuts.
 
 ## Animation core
 
-Jeeph Packs v1.7.0 uses the [Alan Becker study and the 12 principles of animation](skills/jeeph-packs/references/alan-becker/animation-core.md) by default. Start with `@jeeph-packs` or call Direction, Production or Character Model directly. Your chosen design, rig, style and sound requirements take priority. With no character design specified, the starting point is an original, simple stick figure.
+Jeeph Packs uses the [Alan Becker study and the 12 principles of animation](skills/jeeph-packs/references/alan-becker/animation-core.md) by default. Start with `@jeeph-packs` or call Direction, Production or Character Model directly. Your chosen design, rig, style and sound requirements take priority. With no character design specified, the starting point is an original, simple stick figure.
 
 The [rolling spool example](skills/jeeph-packs/references/alan-becker/animation-core.md#example-catch-a-rolling-spool) shows how a single contact frame guides a hand pose, camera angle and sound cue. The [production brief](skills/jeeph-animation-packs-production/references/production-brief.md#shared-timing) keeps those decisions on the same timeline.
 
@@ -45,7 +49,7 @@ The [14-episode study notes](skills/jeeph-packs/references/alan-becker/animation
 
 ## Model packs
 
-The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.7.0/jeeph-packs-v1.7.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.8.0/jeeph-packs-v1.8.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
 | Optional download | Contents | Credits and terms |
 | --- | --- | --- |
@@ -81,7 +85,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download and extract the [v1.7.0 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.7.0/jeeph-packs-v1.7.0.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
+1. Download and extract the [v1.8.0 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.8.0/jeeph-packs-v1.8.0.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 

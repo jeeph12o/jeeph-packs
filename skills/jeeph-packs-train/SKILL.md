@@ -1,6 +1,6 @@
 ---
 name: Jeeph Packs Train
-description: Train Jeeph Packs only when the user requests training directly or accepts the offer to learn missing techniques before reanimation. Render visual exercises in Blender 3D with environment shading and volumetric god rays.
+description: Train Jeeph Packs only when the user requests training directly or accepts the offer to learn missing techniques before reanimation. Render visual exercises in Blender 3D with the soft Helium look or the requested reference style.
 ---
 
 # Jeeph Packs Train
@@ -9,7 +9,7 @@ Interactive learning and training for @jeeph-packs. Runs question rounds, verifi
 
 ## Blender 3D training renders
 
-Always render visual exercises, reconstructions, previews and resumed reanimations in Blender 3D. Follow the [Blender 3D render contract](../jeeph-packs/references/blender-3d-render-contract.md) and apply [Environment Shading and Finishing](../jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md) with volumetric god rays and readable shadows. Use 2D motion studies and extracted poses as reference inputs. Keep notes-only work and source inspection separate from rendering. Preserve the approval and upload rules below.
+Render visual exercises, reconstructions, previews and resumed reanimations in Blender 3D. Follow the [Blender 3D render contract](../jeeph-packs/references/blender-3d-render-contract.md). Match the requested reference or existing project; default to [Helium](../jeeph-packs/references/blender-3d-render-contract.md#helium) for new exercises. Use 2D motion studies and extracted poses as reference inputs. Keep notes-only work and source inspection separate from rendering. Preserve the approval and upload rules below.
 
 ## Training during reanimation
 

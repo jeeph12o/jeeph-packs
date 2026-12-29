@@ -11,6 +11,8 @@ For every character, apply [Alan Becker and the 12 principles of animation](../j
 
 Use [silhouette, joint, prop and export checks](references/alan-becker/stick-figures.md) and [support and reach, lesson 15](references/alan-becker/support-and-reach.md). Transfer the tests to the selected rig. Reserve Studio 3D control names, dimensions and test values for those rigs. Preserve the existing face, materials, control names and hierarchy when adapting another model.
 
+For new characters without a specified look, use the rounded forms and materials in [Helium](../jeeph-packs/references/blender-3d-render-contract.md#helium). Pass presentation renders to Production. Keep supplied rigs and their materials intact.
+
 ## Optional character models
 
 Use the character file the user selects. For Jeeph, check the [Roblox model index](references/roblox/models.md) for an existing installation. If missing, offer the optional Jeeph Model Pack or ask for a local path. Skip downloads for planning and for users working with their own rigs. For other characters, request a model the user has rights to use. If Blender is unavailable, work from supplied previews and flag any model checks still needed.
