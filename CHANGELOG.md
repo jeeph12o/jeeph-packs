@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0
+
+- Split the six core skills and the optional Jeeph Model Pack into separate ZIP downloads. The model and its terms are unchanged from v1.4.0.
+- Added model selection and upgrade instructions. Existing Jeeph users can keep their local file.
+
 ## 1.4.0
 
 - Replaced the README banner with a Blender still of Jeeph and The Second Coming high-fiving. Credited Alan Becker for the character and the animation inspiration.

@@ -7,9 +7,9 @@ description: Create, refine, rig, and document reusable character models for Ble
 
 Use this skill when the requested result is a character asset or a documented rig. Begin from the user's supplied files when available.
 
-## Bundled Jeeph model
+## Optional character models
 
-For Jeeph, open the bundled file in Blender using the [Roblox model index](references/roblox/models.md). For other characters, request a model the user has rights to use. If Blender is unavailable, work from supplied previews and flag any model checks still needed.
+Use the character file the user selects. For Jeeph, check the [Roblox model index](references/roblox/models.md) for an existing installation. If missing, offer the optional Jeeph Model Pack or ask for a local path. Skip downloads for planning and for users working with their own rigs. For other characters, request a model the user has rights to use. If Blender is unavailable, work from supplied previews and flag any model checks still needed.
 
 ## Boundaries
 

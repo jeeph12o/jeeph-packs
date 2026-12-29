@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify skill entrypoints and permitted model files
+      - name: Verify six skill entrypoints and keep models separate
         shell: bash
         run: |
           set -euo pipefail
@@ -17,9 +17,9 @@ jobs:
           done
           test -s skills/jeeph-packs-train/references/training-rounds.md
           test -s skills/jeeph-packs-train/references/source-verification.md
-          test -f skills/jeeph-animation-packs-character-model/assets/roblox/Jeeph.blend
           test -f LICENSE-JEEPH.md
-          if find . -type f \( -iname '*.blend' -o -iname '*.blend1' \) ! -path './skills/jeeph-animation-packs-character-model/assets/roblox/Jeeph.blend' | grep -q .; then
-            echo 'Unexpected Blender model file in release.' >&2
+          test "$(find skills -name SKILL.md | wc -l)" -eq 6
+          if git ls-files | grep -Ei '\.(blend[0-9]*|blend(@|\.gz)|glb|gltf|fbx|obj|dae|usd[acz]?|ply|stl|rbxm[lx]?|zip|7z|rar)$'; then
+            echo 'Upload model packs as separate release assets.' >&2
             exit 1
           fi

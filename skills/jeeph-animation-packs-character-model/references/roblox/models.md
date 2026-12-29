@@ -1,5 +1,11 @@
 # Roblox character models
 
-The Jeeph model is included at [assets/roblox/Jeeph.blend](../../assets/roblox/Jeeph.blend) under the separate terms in the repository's `LICENSE-JEEPH.md`.
+The six core skills work without a model. Use your own file or choose the optional [Jeeph Model Pack v1.0.0](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-model-pack-v1.0.0.zip).
 
-Cinder is not included. Provide your own Cinder model file if you have rights to use one.
+## Use Jeeph
+
+1. Check for `assets/roblox/Jeeph.blend` inside the installed `jeeph-animation-packs-character-model/` folder. Versions through v1.4.0 included this file. Back up edited models before upgrading.
+2. If needed, extract the model ZIP. Open `Jeeph.blend` in Blender and give OpenCode its path, or copy the `assets/` folder from `skills/jeeph-animation-packs-character-model/` into the installed character skill folder. Keep existing edits when merging.
+3. Save your scene under a new name. The model ZIP includes `LICENSE-JEEPH.md` with credit and redistribution terms.
+
+For other characters, supply a file you have rights to use. Cinder and The Second Coming are outside this pack.

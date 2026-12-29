@@ -1,7 +1,8 @@
 ![Jeeph Packs — Jeeph and The Second Coming high-five. Animation principles inspired by Alan Becker.](docs/jeeph-packs-banner.png)
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.4.0/jeeph-packs-v1.4.0.zip">Download v1.4.0</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-packs-v1.5.0.zip">Download core skills v1.5.0</a></strong>
+  &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
   &nbsp; · &nbsp; <a href="#train-from-a-reference">Training</a>
   &nbsp; · &nbsp; <a href="#install">Install</a>
   &nbsp; · &nbsp; <a href="#skills">Skills</a>
@@ -14,9 +15,19 @@
 
 # From Rig to Final Frame: 3D Animation in Blender
 
-**Jeeph Packs** is a collection of six [OpenCode](https://opencode.ai/) skills focused on 3D character animation in Blender. Start with the editable [Jeeph character model](skills/jeeph-animation-packs-character-model/references/roblox/models.md). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan.
+**Jeeph Packs** is a collection of six [OpenCode](https://opencode.ai/) skills focused on 3D character animation in Blender. Use your own characters or choose a [model pack](#model-packs). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan.
 
-**New in v1.4.0:** Jeeph and The Second Coming high-five in the new Blender banner. [The Second Coming is a character by Alan Becker](CREDITS.md). The six core skills are unchanged, and the [offline SFX add-on](#optional-add-on) remains a separate download.
+## Model packs
+
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-packs-v1.5.0.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+
+| Optional download | Contents | Terms |
+| --- | --- | --- |
+| [Jeeph Model Pack v1.0.0](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-model-pack-v1.0.0.zip) | Editable `Jeeph.blend` character and rig | [Jeeph model terms](LICENSE-JEEPH.md) |
+
+Extract the model ZIP and open `Jeeph.blend` in Blender. To use the rig with OpenCode, give it the file path or follow the [model installation guide](skills/jeeph-animation-packs-character-model/references/roblox/models.md). If you already have Jeeph from v1.4.0, keep your copy. The model is unchanged.
+
+The Second Coming appears in the [banner artwork](CREDITS.md) only. The [offline SFX add-on](#optional-add-on) is a separate download.
 
 **New in v1.2.0:** Block a [rope swing](skills/jeeph-animation-packs-direction/references/animezang/rope-swing.md), give [two characters different walks at the same pace](skills/jeeph-animation-packs-direction/references/jujutsu-kaisen/paired-walk.md), or plan a [tracking shot](skills/jeeph-animation-packs-production/references/studiobinder/lenses-and-camera-movement.md). When you ask to reanimate a clip, Jeeph Packs flags unfamiliar techniques by timestamp. Choose **Learn first** to study them with the trainer or **Continue with limits** to keep working with the existing guides.
 
@@ -41,8 +52,8 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download `jeeph-packs-v1.2.0.zip` from the [release page](https://github.com/jeeph12o/jeeph-packs/releases/tag/v1.2.0) and extract it.
-2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and merge local edits before replacing files.
+1. Download and extract the [six core skills](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.5.0/jeeph-packs-v1.5.0.zip). Character models are optional.
+2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 
 | Install for | Destination |
@@ -122,8 +133,8 @@ Story Writer and Social are separate local previews. For short videos, the publi
 
 ## Model and licenses
 
-Open [Jeeph.blend](skills/jeeph-animation-packs-character-model/assets/roblox/Jeeph.blend) in Blender. You can pose, edit and animate Jeeph, including for commercial renders. Credit Jeeph as the creator where reasonably practicable. Sharing or selling the source model, including modified copies, requires prior written permission. See the [full model terms](LICENSE-JEEPH.md).
+The optional [Jeeph Model Pack](#model-packs) has separate terms. You can pose, edit and animate Jeeph, including for commercial renders. Credit Jeeph as the creator where reasonably practicable. Sharing or selling the source model, including modified copies, requires prior written permission. See the [full model terms](LICENSE-JEEPH.md).
 
-The [MIT license](LICENSE) covers original skill instructions and scripts. Cinder and third-party media are excluded. Link to external references unless you have permission to redistribute them.
+The [MIT license](LICENSE) covers original skill instructions and scripts. Cinder and third-party character files are excluded. Link to external references unless you have permission to redistribute them.
 
 [Credits](CREDITS.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)

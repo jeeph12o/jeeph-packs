@@ -18,3 +18,7 @@
 Thumbs.db
 .vscode/
 .idea/
+
+# Local character packs stay outside the core download.
+/skills/jeeph-animation-packs-character-model/assets/
+/jeeph-model-pack-*.zip

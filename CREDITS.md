@@ -1,8 +1,8 @@
 # Credits and rights
 
-Jeeph is the maintainer name selected for this release and the creator/rights holder of the bundled Jeeph character model.
+Jeeph is the maintainer name selected for this release and the creator/rights holder of the optional Jeeph character model.
 
-`skills/jeeph-animation-packs-character-model/assets/roblox/Jeeph.blend` is provided under the separate terms in `LICENSE-JEEPH.md`.
+The [Jeeph Model Pack](README.md#model-packs) supplies `Jeeph.blend` separately under the [model terms](LICENSE-JEEPH.md).
 
 Cinder and third-party model files are not included. Any future bundled third-party example must have a compatible license or documented redistribution permission and must be credited here.
 
