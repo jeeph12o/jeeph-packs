@@ -1,17 +1,21 @@
 ---
 name: Jeeph Character Model
-description: Design and rig Blender characters using the Alan Becker study and the 12 principles of animation. Use for stick figures, silhouette and proportion work, model construction, rig controls, support and reach, B-Bone rigs for floppy parts and jiggle physics, facial controls, lip-sync rigs and visemes, deformation checks, asset documentation or HyperFrames handoff.
+description: Design and rig Blender characters using the 12 principles of animation. Use for stick figures, silhouette and proportion work, model construction, rig controls, support and reach, B-Bone rigs for floppy parts and jiggle physics, facial controls, lip-sync rigs and visemes, deformation checks, asset documentation or HyperFrames handoff.
 ---
 
 # Build a reusable character model
 
 ## Animation core
 
-For every character, apply [Alan Becker and the 12 principles of animation](../jeeph-packs/references/alan-becker/animation-core.md). Begin with the supplied files and requested design. For an original figure with no design brief, start with a simple round head, clean continuous limbs, a distinct color and one recognizable proportion or prop. Make the attitude readable at thumbnail size.
+For every character, apply [the 12 principles of animation](../jeeph-packs/references/animation-core.md). Begin with the supplied files and requested design. For an original character, choose a silhouette, proportions and colors that suit the brief. Make the attitude readable at thumbnail size.
 
-Use [silhouette, joint, prop and export checks](references/alan-becker/stick-figures.md) and [support and reach, lesson 15](references/alan-becker/support-and-reach.md). Transfer the tests to the selected rig. Reserve Studio 3D control names, dimensions and test values for those rigs. Preserve the existing face, materials, control names and hierarchy when adapting another model.
+Test silhouette, joint movement, support, reach and prop contact on the selected rig. Preserve the existing face, materials, control names and hierarchy when adapting a model.
 
-For new characters without a specified look, use the rounded forms and materials in [Helium Sunlight](../jeeph-packs/references/blender-3d-render-contract.md#helium). Pass presentation lighting and renders to Production. Keep supplied rigs and their materials intact.
+Choose character shapes and materials to suit the design, reference and scene. Pass presentation lighting and renders to Production. Keep supplied rigs and their materials intact.
+
+## Optional Alan Becker study
+
+For an explicitly requested Alan Becker study or Studio 3D rig check, use [silhouette, joint, prop and export checks](references/alan-becker/stick-figures.md) and [support and reach, lesson 15](references/alan-becker/support-and-reach.md). Reserve Studio 3D control names, dimensions and test values for those rigs.
 
 ## Optional character models
 

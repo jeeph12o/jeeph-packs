@@ -19,7 +19,7 @@
 I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.2/jeeph-packs-v1.9.2.zip">Download core skills v1.9.2</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.3/jeeph-packs-v1.9.3.zip">Download core skills v1.9.3</a></strong>
   &nbsp; · &nbsp; <a href="#blender-rendering">Rendering</a>
   &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>
   &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
@@ -39,19 +39,17 @@ I was trying out Gemini Helium and didn’t expect the animation to turn out thi
 
 ## Blender rendering
 
-**Helium Sunlight is the default for new scenes.** Warm sunlight cuts through a light haze, casts directional shadows and adds a soft glow to bright highlights. [See the camera render](docs/helium-sunlight.jpg) or [check the settings](skills/jeeph-packs/references/blender-3d-render-contract.md#helium).
+Choose [lighting and materials](skills/jeeph-packs/references/blender-3d-render-contract.md#lighting-and-materials) to suit the shot. Jeeph Packs preserves the lighting and materials in existing scenes. Use volumetric rays when the scene calls for them. Ask for [soft Helium](docs/helium.jpg) if you want diffuse daylight.
 
-Just describe the shot. The light rays come with it. Existing scenes, reference matches and requested styles keep their lighting. Ask for **soft Helium** to use the [earlier diffuse daylight look](docs/helium.jpg).
-
-To try the [Blender 5.2 preset](skills/jeeph-animation-packs-production/scripts/sunlight.py) on a new tabletop scene, remove the startup light, then use **Scripting → Open → Run Script**. The preset adds an editable lighting collection, a World, EEVEE settings and a compositor. It leaves Blender's startup file alone. [Adjust the scale and direction](skills/jeeph-packs/references/blender-3d-render-contract.md#apply-the-sunlight-preset) for larger sets.
+The [sunlit soup example](docs/helium-sunlight.jpg) shows the earlier Helium Sunlight preset. When upgrading from an older release, remove `jeeph-animation-packs-production/scripts/sunlight.py` if you copied that preset into your skills folder and have no local edits to keep.
 
 Planning, notes and audio-only work can run without Blender. For [sound training](skills/jeeph-packs-train/references/training-rounds.md#sound-effects-and-sync), choose timing notes, WAV cuts or both. The [SFX extractor](#optional-add-on) is a separate install for measured cues and audio cuts.
 
 ## Animation core
 
-Jeeph Packs uses the [Alan Becker study and the 12 principles of animation](skills/jeeph-packs/references/alan-becker/animation-core.md) by default. Start with `@jeeph-packs` or call Direction, Production or Character Model directly. Your chosen design, rig, style and sound requirements take priority. With no character design specified, the starting point is an original, simple stick figure.
+Jeeph Packs uses the [12 principles of animation](skills/jeeph-packs/references/animation-core.md). Ask for the [Alan Becker study](skills/jeeph-packs/references/alan-becker/animation-core.md) or name Alan Becker or Studio 3D as a reference to include those lessons. Start with `@jeeph-packs` or call Direction, Production or Character Model directly. Your chosen design, rig, style and sound requirements take priority.
 
-The [rolling spool example](skills/jeeph-packs/references/alan-becker/animation-core.md#example-catch-a-rolling-spool) shows how a single contact frame guides a hand pose, camera angle and sound cue. The [production brief](skills/jeeph-animation-packs-production/references/production-brief.md#shared-timing) keeps those decisions on the same timeline.
+The [rolling spool example](skills/jeeph-packs/references/animation-core.md#example-catch-a-rolling-spool) shows how a single contact frame guides a hand pose, camera angle and sound cue. The [production brief](skills/jeeph-animation-packs-production/references/production-brief.md#shared-timing) keeps those decisions on the same timeline.
 
 For a drum solo, use [Drumming and stick control](skills/jeeph-animation-packs-direction/references/drumming.md) to time the release, catch and return to the snare. For a group dance, the [short Renegade guide](skills/jeeph-animation-packs-direction/references/renegade/short-version.md) shows how to keep the wrist cross and palm push readable on simple figures.
 
@@ -59,7 +57,7 @@ The [14-episode study notes](skills/jeeph-packs/references/alan-becker/animation
 
 ## Model packs
 
-The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.2/jeeph-packs-v1.9.2.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.3/jeeph-packs-v1.9.3.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
 | Optional download | Contents | Credits and terms |
 | --- | --- | --- |
@@ -92,7 +90,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download and extract the [v1.9.2 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.2/jeeph-packs-v1.9.2.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
+1. Download and extract the [v1.9.3 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.3/jeeph-packs-v1.9.3.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 

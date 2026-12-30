@@ -1,15 +1,19 @@
 ---
 name: Jeeph Animation Production
-description: Plan and render Blender 3D shots with Helium Sunlight, the Alan Becker study and the 12 principles of animation. Use for camera angles, framing, tracking, orbits, parallax, close-ups, staging, cuts, continuity, animated Shorts, sound effects, audio sync and mixing, anime environments, props, jiggle physics, rigid bodies, materials, image cards, lighting, god rays, visual effects, compositing, rendering or HyperFrames handoff.
+description: Plan and render Blender 3D shots with the 12 principles of animation. Use for camera angles, framing, tracking, orbits, parallax, close-ups, staging, cuts, continuity, animated Shorts, sound effects, audio sync and mixing, anime environments, props, jiggle physics, rigid bodies, materials, image cards, lighting, god rays, visual effects, compositing, rendering or HyperFrames handoff.
 ---
 
 # Produce a Blender animation scene
 
 ## Animation core
 
-For every production task, including camera-only and sound-only requests, apply [Alan Becker and the 12 principles of animation](../jeeph-packs/references/alan-becker/animation-core.md). Use the relevant sections of [Camera, effects and sound cues, lessons 06 to 14](references/alan-becker/scene-and-sound.md). Reuse the same beat times as Direction. Work only on the requested parts.
+For every production task, including camera-only and sound-only requests, apply [the 12 principles of animation](../jeeph-packs/references/animation-core.md). Reuse the same beat times as Direction. Work only on the requested parts.
 
 Start from the change the viewer needs to see or hear. Keep a stable landmark through the action. Test a side view for clearance, a three-quarter view for depth or separated hands, a high view for layout and a low view for scale. Choose the simplest angle that shows the cause and result. Hold through a weight transfer unless the move reveals something essential.
+
+## Optional Alan Becker study
+
+When the user requests the study or names Alan Becker or Studio 3D as a production reference, use the relevant [camera, effects and sound lessons 06 to 14](references/alan-becker/scene-and-sound.md).
 
 ## Boundaries
 
@@ -32,14 +36,14 @@ Start from the change the viewer needs to see or hear. Keep a stable landmark th
    - For an anime background, matching a reference camera or building repeated set pieces, use [Anime environment blockout](references/anime-environment-blockout.md). Check framing and contact surfaces before detailing.
 4. **Design effects and abilities.** Show the origin, path, contact and lasting change. Specify the limit or counter. For desktop or block interactions, track the pointer, pivot or supporting cell. Add trails, contact accents and residue separately. Shorten residue if it suggests a second hit or hides the recovery.
    - For jiggle physics on hair, props or accessories, follow [the rigid body setup](../jeeph-animation-packs-character-model/references/floppy-jiggle-rig.md#set-up-the-simulation) using Character Model's handles. Check the swing and settle against Direction's cues before baking.
-5. **Build the look.** For new scenes without a specified style, follow [Helium Sunlight](../jeeph-packs/references/blender-3d-render-contract.md#helium) and run the [sunlight preset](scripts/sunlight.py). Honor requested styles and existing scene lighting. Apply [Environment Shading and Finishing](references/anime-environment-shading-and-finishing.md) to every shot. Check [volumetric god rays](references/anime-environment-shading-and-finishing.md#volumetric-god-rays) at fixed exposure with haze off and on. Restore the haze for the default render. Check contact shadows, faces, silhouettes, lettering and movement in the camera view.
+5. **Build the look.** Choose [lighting and materials](../jeeph-packs/references/blender-3d-render-contract.md#lighting-and-materials) for the scene. Preserve existing art direction. Apply [Environment Shading and Finishing](references/anime-environment-shading-and-finishing.md) to every shot. When the shot calls for [volumetric god rays](references/anime-environment-shading-and-finishing.md#volumetric-god-rays), compare haze off and on at fixed exposure. Check contact shadows, faces, silhouettes, lettering and movement in the camera view.
    - For set dressing, motivated light or matching faces across locations and reverses, use [StudioBinder: set design and lighting](references/studiobinder/set-design-and-lighting.md).
 6. **Spot and mix sound when in scope.** Respect silent briefs. Choose the listener's position, the material in contact and the action worth accenting. Try a continuous background, a short contact and a distinct recovery only where each helps. Leave space for dialogue and deliberate pauses.
    - Reuse approved project audio. For each missing effect, [search Myinstants first and confirm the exact button](../jeeph-packs-train/references/source-verification.md#myinstants-confirmation) when browsing is allowed. For offline work, confirm a local recording by path. If no match works, offer a link, file or generation. [Ask before every generation attempt](../jeeph-packs-train/references/training-rounds.md#generation-approval), including retries and variations. Wait for explicit approval for that one effect.
-   - Mark the picture event first. Apply [synchronization and mixing](references/alan-becker/scene-and-sound.md#14-synchronization-and-mixing) to check pre-roll, fades, duplicate audio and headroom. Keep audible onset, peak and energy crest distinct. Use the project's clock and material, never a fixed offset from the study.
+   - Mark the picture event first. Check pre-roll, fades, duplicate audio and headroom. Keep audible onset, peak and energy crest distinct. Set offsets from the project's clock and recorded material.
    - Compare at matched loudness in context and in mono. Check the result against delivery specs. Without playback or listening evidence, label proposed cues and pending checks explicitly. Sound planning requires no extraction or download.
 7. **Validate the scene.** Check frame range, camera cuts, timing, contacts, collisions, effect visibility, lighting, and render settings. First inspect the body action with a simple camera and effects disabled; then review the complete cut sequence at delivery speed and confirm that camera and effects preserve the action's direction, contacts, and timing. For an emotional close-up, check expression, eye light, contrast, focus, and facial readability at delivery size.
-   - For animated Shorts, apply lesson 16 in the shared core. Test the first visible task and final change in the phone crop. Recheck the actual cut and audio tail for a loop.
+   - For animated Shorts, test the first visible task and final change in the phone crop. Recheck the actual cut and audio tail for a loop.
    - For retiming, eye trace, transitions, split screens, sound bridges or subtitle readability, use [StudioBinder: editing and subtitles](references/studiobinder/editing-and-subtitles.md).
 8. **Deliver honestly.** Save the editable `.blend` and rendered media at the agreed paths. For visuals, report the look, engine, file paths, proof frames, shadows and any atmosphere checks. Report what was rendered, what was heard and what remains unverified.
 

@@ -1,19 +1,23 @@
 ---
 name: Jeeph Packs
-description: Coordinate Blender 3D animation with Helium Sunlight, the Alan Becker study and the 12 principles of animation. Use for full shots, reanimating clips, character acting and rigs, jiggle physics, camera angles, effects, sound sync, story renders or organizing Jeeph references.
+description: Coordinate Blender 3D animation with the 12 principles of animation. Use for full shots, reanimating clips, character acting and rigs, jiggle physics, camera angles, effects, sound sync, story renders or organizing Jeeph references.
 ---
 
 # Jeeph Packs
 
 ## Animation core
 
-For every animation, model, shot plan or review, apply [Alan Becker and the 12 principles of animation](references/alan-becker/animation-core.md) before making creative choices. Use both by default, even when the brief names neither. Read the shared guide once and give Direction, Character Model and Production the same intent, constraints and cue times.
+For every animation, model, shot plan or review, apply [the 12 principles of animation](references/animation-core.md) before making creative choices. Read the shared guide once and give Direction, Character Model and Production the same intent, constraints and cue times.
 
 Use the requested design and source for character identity and asset selection. Apply the core to how the character moves, how the shot is framed and how the action sounds. Keep ordinary production independent of training and optional add-ons.
 
+## Optional Alan Becker study
+
+Use the [Alan Becker study](references/alan-becker/animation-core.md) only when the user requests it or identifies Alan Becker or Studio 3D as the project reference. Selecting a rig alone does not set the animation style.
+
 ## Blender 3D delivery
 
-Render animations, reanimations, previews and finished stories in Blender 3D. For new shots, default to [Helium Sunlight](references/blender-3d-render-contract.md#helium): rounded forms, warm directional light, visible volumetric rays, contact shadows and subtle bloom. Preserve the user's style, existing art direction and reference matches. Pass the chosen look and timings to Production through both reanimation branches and Story Writer handoffs. Follow the [Blender 3D render contract](references/blender-3d-render-contract.md) for the editable `.blend` and verified render. Keep advice, notes, planning, sound and maintenance within their stated scope.
+Render animations, reanimations, previews and finished stories in Blender 3D. Preserve the user's style, existing art direction and reference matches. Pass the chosen look and timings to Production through both reanimation branches and Story Writer handoffs. Follow the [Blender 3D render contract](references/blender-3d-render-contract.md) for the editable `.blend` and verified render. Keep advice, notes, planning, sound and maintenance within their stated scope.
 
 ## Load the Jeeph skills
 

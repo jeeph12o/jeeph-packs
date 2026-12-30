@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.3
+
+- Removed the Helium Sunlight preset and fixed material settings. Lighting, materials and volumetric effects follow the brief and existing scene. Soft Helium remains available on request.
+- Made the 12 principles of animation the shared guide. Use the Alan Becker study on request or when the brief names Alan Becker or Studio 3D as a reference.
+
 ## 1.9.2
 
 - Added timing guides for drumstick spins, tosses, crossed strokes and fills, plus the short Renegade dance for solo and group shots.
@@ -13,7 +18,7 @@
 ## 1.9.0
 
 - New shots use [Helium Sunlight](docs/helium-sunlight.jpg) by default, including warm directional light, volumetric rays and bloom. The original soft Helium preset remains available.
-- Added a [Blender 5.2 lighting preset](skills/jeeph-animation-packs-production/scripts/sunlight.py) with controls for scene scale, light direction and shadow casters. Existing scenes and requested styles keep their lighting.
+- Added a [Blender 5.2 lighting preset](https://github.com/jeeph12o/jeeph-packs/blob/v1.9.0/skills/jeeph-animation-packs-production/scripts/sunlight.py) with controls for scene scale, light direction and shadow casters. Existing scenes and requested styles keep their lighting.
 
 ## 1.8.0
 

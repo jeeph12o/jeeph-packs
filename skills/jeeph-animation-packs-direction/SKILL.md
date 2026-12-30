@@ -1,13 +1,17 @@
 ---
 name: Jeeph Animation Direction
-description: Direct and review 2D or 3D performance using the Alan Becker study and the 12 principles of animation. Use for blocking, stick figures, facial acting, emotion, microexpressions, anime expressions, dialogue and lip sync, pose design, timing, secondary action and follow-through, choreography, drumming and drumstick tricks, fight reactions, action readability, HyperFrames timing or shot feedback.
+description: Direct and review 2D or 3D performance using the 12 principles of animation. Use for blocking, stick figures, facial acting, emotion, microexpressions, anime expressions, dialogue and lip sync, pose design, timing, secondary action and follow-through, choreography, drumming and drumstick tricks, fight reactions, action readability, HyperFrames timing or shot feedback.
 ---
 
 # Direct character performance
 
 ## Animation core
 
-For every performance, including direct calls to this skill, apply [Alan Becker and the 12 principles of animation](../jeeph-packs/references/alan-becker/animation-core.md). Use the [12 principles guide](references/12-principles.md) alongside [the performance study, lessons 01 to 05](references/alan-becker/performance.md). Reuse them if already loaded.
+For every performance, including direct calls to this skill, apply [the 12 principles of animation](../jeeph-packs/references/animation-core.md). Reuse the shared guide if already loaded.
+
+## Optional Alan Becker study
+
+When the user requests the study or names Alan Becker or Studio 3D as a performance reference, use [performance lessons 01 to 05](references/alan-becker/performance.md).
 
 Start with one sentence a viewer could infer from the action alone. Identify the character's intention, the moment it becomes visible, and what changes afterward.
 

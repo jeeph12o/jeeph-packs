@@ -10,7 +10,7 @@ The banner and the [first-person soup example](README.md) show unofficial fan ar
 
 ## Animation core
 
-Frank Thomas and Ollie Johnston described the [12 principles of animation](skills/jeeph-animation-packs-direction/references/12-principles.md). The guide links to [Alan Becker's educational series](https://www.youtube.com/watch?v=uDqjIdI4bF4). The [animation core](skills/jeeph-packs/references/alan-becker/animation-core.md) pairs those principles with a study of his published work.
+Frank Thomas and Ollie Johnston described the [12 principles of animation](skills/jeeph-animation-packs-direction/references/12-principles.md). Additional reference: [Alan Becker's educational series](https://www.youtube.com/watch?v=uDqjIdI4bF4). The [optional Alan Becker study](skills/jeeph-packs/references/alan-becker/animation-core.md) applies the [shared animation core](skills/jeeph-packs/references/animation-core.md) to examples from his published work.
 
 The [performance](skills/jeeph-animation-packs-direction/references/alan-becker/performance.md) and [camera, effects and sound](skills/jeeph-animation-packs-production/references/alan-becker/scene-and-sound.md) guides link to the examples. The exercises, [modeling choices](skills/jeeph-animation-packs-character-model/references/alan-becker/stick-figures.md) and [rig tests](skills/jeeph-animation-packs-character-model/references/alan-becker/support-and-reach.md) belong to the Jeeph Packs study. Jeeph Packs is an independent project and is not affiliated with or endorsed by Alan Becker.
 
