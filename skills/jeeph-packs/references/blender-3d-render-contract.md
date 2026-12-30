@@ -2,6 +2,8 @@
 
 Use this contract for every visual result produced through Jeeph Packs. It applies to animation renders, reanimations, story visualizations, shot previews, character presentations, environment studies and final exports.
 
+For motion work, follow the [animation brief](../SKILL.md#ask-before-making-an-animation) before scene setup. Carry the agreed movement, art style and lighting through the preview and final render.
+
 ## Required scene
 
 Build and render each shot from an editable Blender 3D scene with a camera, geometry, materials, lighting and a support surface where needed. Save the `.blend` beside the render or at the agreed delivery path.

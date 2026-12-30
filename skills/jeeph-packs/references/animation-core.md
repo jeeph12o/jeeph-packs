@@ -1,5 +1,7 @@
 # Animation core: the 12 principles of animation
 
+When making an animation, [ask for missing creative choices](../SKILL.md#ask-before-making-an-animation) before designing the shot, even when a specialist works alone. Reuse the brief from any earlier handoff.
+
 Read the [12 principles guide](../../jeeph-animation-packs-direction/references/12-principles.md) once per task. Apply the relevant principles to each animation, model, shot plan or review, including work done by a single specialist.
 
 **The brief comes first.** Preserve the chosen character, rig, style, performance, timing, format and sound requirements. Choose poses, shots and sounds for the current project.

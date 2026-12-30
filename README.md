@@ -19,7 +19,7 @@
 I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.3/jeeph-packs-v1.9.3.zip">Download core skills v1.9.3</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.4/jeeph-packs-v1.9.4.zip">Download core skills v1.9.4</a></strong>
   &nbsp; · &nbsp; <a href="#blender-rendering">Rendering</a>
   &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>
   &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
@@ -39,6 +39,8 @@ I was trying out Gemini Helium and didn’t expect the animation to turn out thi
 
 ## Blender rendering
 
+Before animating, Jeeph Packs [checks the brief](skills/jeeph-packs/SKILL.md#ask-before-making-an-animation) for movement, art style and lighting. It asks about missing choices together. You can also leave those choices to the team. For example: “Use snappy movement and flat colors. Choose the lighting for me.”
+
 Choose [lighting and materials](skills/jeeph-packs/references/blender-3d-render-contract.md#lighting-and-materials) to suit the shot. Jeeph Packs preserves the lighting and materials in existing scenes. Use volumetric rays when the scene calls for them. Ask for [soft Helium](docs/helium.jpg) if you want diffuse daylight.
 
 The [sunlit soup example](docs/helium-sunlight.jpg) shows the earlier Helium Sunlight preset. When upgrading from an older release, remove `jeeph-animation-packs-production/scripts/sunlight.py` if you copied that preset into your skills folder and have no local edits to keep.
@@ -57,7 +59,7 @@ The [14-episode study notes](skills/jeeph-packs/references/alan-becker/animation
 
 ## Model packs
 
-The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.3/jeeph-packs-v1.9.3.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.4/jeeph-packs-v1.9.4.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
 | Optional download | Contents | Credits and terms |
 | --- | --- | --- |
@@ -90,7 +92,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download and extract the [v1.9.3 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.3/jeeph-packs-v1.9.3.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
+1. Download and extract the [v1.9.4 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.4/jeeph-packs-v1.9.4.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 

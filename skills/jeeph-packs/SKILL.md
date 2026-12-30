@@ -5,6 +5,24 @@ description: Coordinate Blender 3D animation with the 12 principles of animation
 
 # Jeeph Packs
 
+## Ask before making an animation
+
+For each new animation, reanimation or animated preview, including a story handoff, settle the creative brief **before designing the shot, blocking or rendering**. The first skill handling the animation asks. Reuse the user's instructions and approved project choices. Treat a reference as binding only for the aspects the user wants matched. A motion reference alone leaves art style and lighting open.
+
+Use `question` in the user's language. Ask the missing choices together in one call, with `multiple: false` for each. Tailor the examples to the scene, allow custom answers and offer **You choose** for each choice. Offer **Match reference** or **Keep project settings** when applicable.
+
+| Header | Question | Example choices |
+|---|---|---|
+| Animation style | How should the movement feel? | Natural and fluid, snappy and exaggerated, stepped poses, stop-motion |
+| Art style | What should the characters and world look like? | Realistic 3D, cel-shaded anime, clay, graphic low-poly |
+| Lighting | How should the scene be lit? | Soft daylight, warm sunset, dramatic shadows, neon night |
+
+Include other open choices that affect the result: mood and color palette, setting, camera movement and framing, duration and aspect ratio, or sound. Keep the questions short. For training exercises, follow the trainer's one-question-at-a-time rule.
+
+**Wait for answers.** If `question` is unavailable, ask in chat. Dismissal or silence leaves the animation paused. Honor “you choose” for the delegated choices and “skip questions” for the remaining brief. When the brief is complete, summarize it once and proceed without a second approval. Pass it to Direction, Character Model and Production, including both reanimation paths. Reuse it across shots, revisions and resumed work unless the user changes direction.
+
+Skip this questionnaire for advice, reviews, planning alone, standalone assets, stills, audio-only work, unchanged rerenders and skill maintenance.
+
 ## Animation core
 
 For every animation, model, shot plan or review, apply [the 12 principles of animation](references/animation-core.md) before making creative choices. Read the shared guide once and give Direction, Character Model and Production the same intent, constraints and cue times.

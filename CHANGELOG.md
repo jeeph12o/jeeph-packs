@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.4
+
+- Added a shared brief for animation, reanimation and animated previews. Reuse the user's choices and references, ask about missing movement, art style and lighting choices together, and record any decisions left to the team.
+- Added fields for those choices to the production brief so they follow the shot through rendering.
+
 ## 1.9.3
 
 - Removed the Helium Sunlight preset and fixed material settings. Lighting, materials and volumetric effects follow the brief and existing scene. Soft Helium remains available on request.

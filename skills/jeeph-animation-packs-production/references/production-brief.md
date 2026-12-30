@@ -10,6 +10,10 @@ For a visual deliverable, follow the [Blender 3D render contract](../../jeeph-pa
 
 | Field | Value |
 |---|---|
+| Animation style / timing and movement | |
+| Art style / palette and mood | |
+| Lighting / time of day | |
+| Reference details to match / choices delegated to the team | |
 | Blender version / renderer | |
 | FPS / frame range | |
 | Resolution / aspect ratio | |

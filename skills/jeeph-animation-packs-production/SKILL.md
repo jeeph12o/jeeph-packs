@@ -23,7 +23,7 @@ When the user requests the study or names Alan Becker or Studio 3D as a producti
 
 ## Workflow
 
-1. **Set the delivery contract.** Always use the [Blender 3D render contract](../jeeph-packs/references/blender-3d-render-contract.md) for visual outputs, including direct requests and story handoffs. Record frame rate, frame range, resolution, aspect ratio, renderer, output path, audio needs, and any delivery format. State defaults when the user leaves a choice open.
+1. **Set the delivery contract.** For animation, [resolve the creative brief](../jeeph-packs/SKILL.md#ask-before-making-an-animation) or reuse the handoff. Always use the [Blender 3D render contract](../jeeph-packs/references/blender-3d-render-contract.md) for visual outputs, including direct requests and story handoffs. Record frame rate, frame range, resolution, aspect ratio, renderer, output path, audio needs, and any delivery format. State technical defaults and any creative choices the user delegated.
    - For recording a take, planning Foley or checking a mix against picture, use [StudioBinder: sound for animation](references/studiobinder/sound-for-animation.md).
 2. **Gather the handoff.** For character shots, use the asset and control notes from `jeeph-animation-packs-character-model` and the beat sheet or shot plan from `jeeph-animation-packs-direction`. For animated or heavily edited fight references, use Direction's `references/cinematic-fight-performance.md` to separate the performer path from camera movement, cuts, and effects. For a set alone, record the intended views and a known dimension. Mark assumptions.
 3. **Lay out the scene and coverage.** Establish scale, ground, travel space, props, and environment.
