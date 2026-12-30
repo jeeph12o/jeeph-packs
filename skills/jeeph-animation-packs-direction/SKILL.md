@@ -1,6 +1,6 @@
 ---
 name: Jeeph Animation Direction
-description: Direct and review 2D or 3D performance using the Alan Becker study and the 12 principles of animation. Use for blocking, stick figures, facial acting, emotion, microexpressions, anime expressions, dialogue and lip sync, pose design, timing, secondary action and follow-through, choreography, fight reactions, action readability, HyperFrames timing or shot feedback.
+description: Direct and review 2D or 3D performance using the Alan Becker study and the 12 principles of animation. Use for blocking, stick figures, facial acting, emotion, microexpressions, anime expressions, dialogue and lip sync, pose design, timing, secondary action and follow-through, choreography, drumming and drumstick tricks, fight reactions, action readability, HyperFrames timing or shot feedback.
 ---
 
 # Direct character performance
@@ -20,6 +20,10 @@ Block the thought with the head, chest, hands and supporting foot. Check the key
 - **Direct a supported rope swing, inversion or grip change:** use the [rope swing timing map](references/animezang/rope-swing.md) to separate travel, body rotation and contact.
 
 - **Direct contrasting walks at a shared pace:** use the [Jujutsu Kaisen paired walk](references/jujutsu-kaisen/paired-walk.md) for visible timing cues and a two-character drill.
+
+- **Block the short TikTok Renegade:** use [Renegade for stick figures](references/renegade/short-version.md) for the wrist cross, palm push and shoulder bounce in solo or group shots, including Roblox-style stories.
+
+- **Block or review drumming and drumstick tricks:** use [Drumming and stick control](references/drumming.md) for finger spins, tosses and catches, crossed hi-hat strokes, wide fills and snare returns.
 
 - **Plan or review a performance:** use the passes below. For a worked jump and timing chart, read [Rio: Star Reach](references/rio-star-reach.md).
 - **Choose an animation method, stage a change of thought or mix holds across body parts:** use [StudioBinder: animation methods and timing](references/studiobinder/animation-methods-and-timing.md) for a 24 fps exercise with fixed contact and reaction cues.

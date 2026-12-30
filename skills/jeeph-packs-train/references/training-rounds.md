@@ -5,7 +5,8 @@ Use these prompts as a question bank. Follow [Ask interactively in every phase](
 ## Start here
 
 - If the lesson is unspecified, ask what to study. Offer Direction and performance, Scene and effects, Sound effects and sync, Character and rigging, or Source verification. Let the user name a different topic.
-- If no reference was supplied, ask what they have. Offer Video, Audio recording, Image, Text or link, or No reference yet. Request the actual reference in a follow-up only if it is still missing.
+- Run the [project scan](source-verification.md#project-scan) as soon as the topic is known. List relevant paths and what matched. Ask: “I found [path and detail]. Should I use this project reference alone or also look online for more?” Offer **Use local only (Recommended)** and **Also browse online**. Wait before any web lookup. If several files differ, ask which to use separately.
+- When no local match exists, reuse supplied references and follow the search route. Ask for a path, attachment or link only if still needed.
 - Suggest the owning skill from the lesson. Ask the user to choose only if the lesson spans owners and their preference affects the result.
 
 ## Direction and performance
@@ -34,11 +35,20 @@ Use these prompts as a question bank. Follow [Ask interactively in every phase](
 Ask only for missing details, one at a time. Skip the motion reconstruction question for sound alone.
 
 - Which sound should we study? Offer examples from the reference, such as a splash, footstep or impact.
-- What should the lesson produce? Offer timing notes, individual WAVs, or both. Honor any request for notes only.
+- For each [Myinstants effect](source-verification.md#myinstants-confirmation), ask “Is this the right sound for [cue]? [button title] [full Myinstants button URL]” Offer **Yes, use this** and **No, wrong sound**. For a local file without a button, show the filename and path instead. Wait for an explicit answer.
+- On rejection or no match, follow [Generation approval](#generation-approval).
+- After confirmation, [save the approved Myinstants effect](source-verification.md#save-myinstants-effects-in-the-project). If the task ends at saving the original, skip timing and export questions.
+- When the desired output is unclear, ask whether the user wants the original file, timing notes, individual WAVs or a combination. Honor any request for notes only.
 - Which time range contains the sound? Accept source timestamps or a scan of the supplied recording.
 - For sync to another shot, which frame should the sound land on? Ask for the target frame rate separately if it cannot be read from the shot.
 
 Continue with [Recorded sound effects](source-verification.md#recorded-sound-effects).
+
+### Generation approval
+
+Ask one question for one cue immediately before generating. Describe the proposed sound and method. For example, “For the exam slam, would you like to send a link, attach audio, or let me synthesize one short paper thump locally now?” Offer **Send a link**, **Attach audio**, **Generate once** and **Skip for now**. Accept a URL or file path under **Type your own answer**. Wait for any promised file or link, then confirm the replacement.
+
+Only **Generate once** or an equivalent explicit answer authorizes one attempt at that effect. Ask again before every retry, variation, additional effect or generated layer, including previews and scripted synthesis. Never batch approvals or infer consent from a rejected button, silence, a general production request or earlier approval. If declined or dismissed, leave the cue pending. Obtain separate permission for uploads or cloud processing.
 
 ## Character, model, rig, deformation, expression controls
 

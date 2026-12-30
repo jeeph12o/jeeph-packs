@@ -19,7 +19,7 @@
 I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.1/jeeph-packs-v1.9.1.zip">Download core skills v1.9.1</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.2/jeeph-packs-v1.9.2.zip">Download core skills v1.9.2</a></strong>
   &nbsp; · &nbsp; <a href="#blender-rendering">Rendering</a>
   &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>
   &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
@@ -53,11 +53,13 @@ Jeeph Packs uses the [Alan Becker study and the 12 principles of animation](skil
 
 The [rolling spool example](skills/jeeph-packs/references/alan-becker/animation-core.md#example-catch-a-rolling-spool) shows how a single contact frame guides a hand pose, camera angle and sound cue. The [production brief](skills/jeeph-animation-packs-production/references/production-brief.md#shared-timing) keeps those decisions on the same timeline.
 
+For a drum solo, use [Drumming and stick control](skills/jeeph-animation-packs-direction/references/drumming.md) to time the release, catch and return to the snare. For a group dance, the [short Renegade guide](skills/jeeph-animation-packs-direction/references/renegade/short-version.md) shows how to keep the wrist cross and palm push readable on simple figures.
+
 The [14-episode study notes](skills/jeeph-packs/references/alan-becker/animation-core.md#return-to-an-earlier-action) show how to match a repeated action across edits with different frame rates. The [performance guide](skills/jeeph-animation-packs-direction/references/alan-becker/performance.md) covers recovery and group reactions. The [rig guide](skills/jeeph-animation-packs-character-model/references/alan-becker/support-and-reach.md#two-hands-and-two-feet-under-load) checks both hands and feet under load. The [sound suggestions](skills/jeeph-animation-packs-production/references/alan-becker/scene-and-sound.md#sound-proposals-from-the-14-episodes) use visual cues from silent study copies.
 
 ## Model packs
 
-The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.1/jeeph-packs-v1.9.1.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.2/jeeph-packs-v1.9.2.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
 | Optional download | Contents | Credits and terms |
 | --- | --- | --- |
@@ -90,7 +92,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download and extract the [v1.9.1 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.1/jeeph-packs-v1.9.1.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
+1. Download and extract the [v1.9.2 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.2/jeeph-packs-v1.9.2.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 
@@ -126,11 +128,13 @@ Keep the clip local. Show me the timing before saving notes to Direction.
 ```
 
 1. **Choose the lesson.** The trainer asks one question at a time. Choose notes, 2D reconstruction or 3D motion extraction.
-2. **Check the evidence.** The trainer inspects frames and records timestamps. If the source is unclear, it asks for more detail.
+2. **Check the evidence.** The trainer [checks your project first](skills/jeeph-packs-train/references/source-verification.md#project-scan). If it finds a match, you can use it alone or include online references. Ask for local-only research to keep the entire search offline.
 3. **Approve the destination.** Review the lesson and evidence before any edits. Timing notes go under `jeeph-animation-packs-direction/references/<source>/`. Camera lessons go to Production and rig lessons to Character Model.
 4. **Reuse it.** The trainer links the notes from the owning `SKILL.md` and reports the changed paths. Ask `@jeeph-packs` to use that lesson in your next shot.
 
 Training edits local skill files. Review changes before sharing them. The [trainer](skills/jeeph-packs-train/SKILL.md) lists external helpers separately. Notes can be taken without reconstruction tools. Uploads and paid jobs require approval.
+
+For missing sound effects, Production and Training show you the [exact Myinstants button](skills/jeeph-packs-train/references/source-verification.md#myinstants-confirmation) when online lookup is allowed. Confirm the sound before use, supply your own recording or skip the cue. Each [generation attempt](skills/jeeph-packs-train/references/training-rounds.md#generation-approval) needs separate approval.
 
 ## Optional social profiles (separate preview)
 

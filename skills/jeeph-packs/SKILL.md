@@ -47,7 +47,9 @@ Run this check when the user asks to reanimate a video clip. Skip it when the tr
 
 ## Identify the source before filing
 
-For each new technique, reference, example, animation, model or asset, use the source the user explicitly names. If they leave the source unnamed, search the web before choosing a folder, even when the material looks familiar.
+During `@jeeph-packs-train`, follow the trainer's [project scan and source choices](../jeeph-packs-train/references/source-verification.md#project-scan) in place of the search steps below. Respect local-only choices and confirm each soundboard button before use.
+
+Outside training, use the source the user explicitly names for each new technique, reference, example, animation, model or asset. If they leave the source unnamed, search the web before choosing a folder when online research is allowed. For offline work, ask for missing evidence.
 
 1. Inspect the supplied image or model preview. For video, use `watch` to examine distinctive frames at relevant timestamps; captions alone cannot establish a visual match. For text alone, extract specific terms, credits or descriptions.
 2. Search using distinctive public clues such as emblems, costumes, locations, interface text or move names. Keep user files local unless the user authorizes an upload.

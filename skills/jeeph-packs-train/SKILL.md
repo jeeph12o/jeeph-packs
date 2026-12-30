@@ -5,7 +5,7 @@ description: Train Jeeph Packs only when the user requests training directly or 
 
 # Jeeph Packs Train
 
-Interactive learning and training for @jeeph-packs. Runs question rounds, verifies sources with watch/browser/last30days, reconstructs motion with motion2code and scenario-video-to-motion, and files each confirmed technique into the right jeeph-packs skill folder before applying it to @jeeph-packs.
+Train @jeeph-packs from project references first. Ask before expanding a local match to a web search. Verify the selected source, then file each approved technique in the skill that owns it.
 
 ## Blender 3D training renders
 
@@ -15,7 +15,7 @@ Render visual exercises, reconstructions, previews and resumed reanimations in B
 
 For a reanimation request, start training only after the user accepts the [training offer](../jeeph-packs/SKILL.md#check-for-missing-techniques-before-reanimation) or explicitly asks to train first.
 
-- Use the approved gaps as the lesson and the existing clip as the reference. Keep the original deliverable and constraints. Reuse inspected frames, timestamps and answers. Start with the first unresolved question in Phase 1 or proceed directly to source verification if intake is complete.
+- Use the approved gaps as the lesson and retain the existing clip as the reference. Keep the original deliverable and constraints. Reuse inspected frames, timestamps and answers. Run the project scan for each new gap even if intake is complete.
 - Consent to train covers the agreed techniques only. Wait for explicit approval before applying lessons to installed skills, unless the user explicitly requested automatic application. Obtain separate permission for uploads or cloud processing.
 - After verifying approved changes, resume the original reanimation with the new guidance. If the user declines saving, leave the pack unchanged and continue with existing guidance. Flag any remaining approximations by timestamp. Skip the training offer for gaps already handled.
 
@@ -25,7 +25,7 @@ When the user asks to study their own TikTok or YouTube posts or performance rep
 
 ## Before each session
 
-Reuse skills already loaded in this conversation. Load the rest in parallel and keep them loaded:
+Reuse skills already loaded in this conversation. Load the relevant skills in parallel. Defer online research tools until the project scan permits browsing and reconstruction tools until the user chooses reconstruction.
 
 - @jeeph-packs — pack-wide guidance and the filing rules
 - @jeeph-animation-packs-direction — acting, timing, choreography, performance
@@ -39,18 +39,20 @@ Reuse skills already loaded in this conversation. Load the rest in parallel and 
 - @scenario-video-to-motion — extract 3D motion from video onto a skeleton
 - @caveman — terse output voice for this skill
 
-Check the browser connection with `tools.browser.tabs.list()` and follow `watch`'s setup check once per session. If a skill or check fails, name it, state what cannot be verified, and continue with the available tools.
+Before first use in a session, check the browser connection with `tools.browser.tabs.list()` for online research and follow `watch`'s setup check for video inspection. Skip online checks for local-only work. If a skill or check fails, name it, state what cannot be verified, and continue with the available tools.
 
 ## How a training session works
 
 A session has four phases, each with its own questions:
 
-1. Identify what to learn (grill-me rounds)
-2. Verify the source (watch + browser + last30days)
+1. Identify what to learn and scan the project folder.
+2. Verify the chosen references and confirm any soundboard selections.
 3. Organize by source into jeeph-packs skill folders
 4. Apply the lesson to @jeeph-packs
 
 ### Phase 1: Identify what to learn
+
+Once the topic is clear, follow [Project scan](references/source-verification.md#project-scan) before any online lookup. If a match exists, show the path and ask whether to use it alone or also browse for more. Reuse an explicit choice or wait for the answer. Carry that choice into Phase 2.
 
 Use `grill-me` for decision ordering: ask only questions whose prerequisites are settled. Use the [question guide](references/training-rounds.md) to pick the next relevant question. In this workflow, present one question at a time, even when several decisions are ready.
 
@@ -63,15 +65,15 @@ Use `grill-me` for decision ordering: ask only questions whose prerequisites are
 
 ### Phase 2: Verify the source
 
-For an agreed sound effects or audio sync lesson, follow [Recorded sound effects](references/source-verification.md#recorded-sound-effects). Skip audio extraction for unrelated training and notes-only requests.
+Use the project scan result. For online research, follow [TikTok, Fandom and primary sources](references/source-verification.md#online-references). Keep local-only work offline.
+
+For each missing effect, [check Myinstants first](references/source-verification.md#myinstants-confirmation) when browsing is allowed. Confirm the exact selection even for notes or automatic filing. [Save approved recordings in the project](references/source-verification.md#save-myinstants-effects-in-the-project) and reuse the originals. If no match works, offer a link, file or generation. [Ask before every generation attempt](references/training-rounds.md#generation-approval), including retries and variations. For measured cues or WAVs, follow [Recorded sound effects](references/source-verification.md#recorded-sound-effects). Skip extraction for notes only.
 
 Follow [source verification](references/source-verification.md). Keep private details out of searches. Ask before uploading files, using cloud processing or spending credits. For notes only, skip reconstruction. For selected reconstruction, use `motion2code` for flat 2D animation or `scenario-video-to-motion` for human motion on a skeleton. Use authorized material and compare results with the reference at the recorded timestamps. If tools are missing, offer notes instead.
 
-For video: use `watch` to inspect distinctive frames at relevant timestamps. Captions alone cannot establish a visual match. For local video use `--engine local --no-whisper` unless the user authorizes cloud processing.
+For [video](references/source-verification.md#video), inspect timestamped frames with `watch`. For [text or images](references/source-verification.md#text-or-images), compare distinctive details against the selected references.
 
-For text or images: extract specific terms, credits, descriptions; then search with `browser` and `last30days` using distinctive clues (emblems, costumes, move names, interface text). Prioritize the original creator, studio, or game publisher. Compare supplied visuals with published footage.
-
-Record the match, supporting URL, distinguishing details, and timestamps. Treat platform and inspiration as separate facts (e.g., Roblox recreation inspired by Jujutsu Kaisen → record `roblox` and `jujutsu-kaisen` separately). If the source is unclear or evidence conflicts, ask the user for the source or a clearer reference before filing.
+Record the match, local path or supporting URL, distinguishing details and relevant timestamps. Keep [platform and inspiration](references/source-verification.md#platform-vs-inspiration) separate. If the source is unclear or evidence conflicts, ask the user for the source or a clearer reference before filing.
 
 ### Phase 3: Organize by source
 
@@ -111,6 +113,6 @@ When applying a lesson:
 
 Caveman voice: answer first, kill ceremony, short words, one idea per sentence, no em/en dashes outside quotes, no ## headers in body, no greeting or closer. Preserve all technical terms, paths, and errors verbatim.
 
-When a source is confirmed, report: match, URL, distinguishing details, timestamps, and the target folder. When uncertain, state uncertainty and do not assign a folder.
+When a source is confirmed, report the match, local path or URL, distinguishing details, applicable timestamps and target folder. For Myinstants include the approved button URL and the saved project path or state why the file is pending. When uncertain, state uncertainty and do not assign a folder.
 
 For training during reanimation, include the training report with the original deliverable. Include the `.blend`, rendered files and lighting checks for visual exercises. For standalone training, stop after the report and any agreed exercise.

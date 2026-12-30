@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.2
+
+- Added timing guides for drumstick spins, tosses, crossed strokes and fills, plus the short Renegade dance for solo and group shots.
+- Training checks the project for references first and asks before expanding a local match to an online search.
+- Production and Training reuse approved audio, confirm the exact Myinstants selection and request approval for each generation attempt. Approved recordings stay in the project.
+
 ## 1.9.1
 
 - Removed the Stick Figures Studio download and updated the model guide. The separate Jeeph Model Pack remains available.
