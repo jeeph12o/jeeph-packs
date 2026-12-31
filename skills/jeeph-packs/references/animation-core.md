@@ -1,12 +1,14 @@
-# Animation core: the 12 principles of animation
+# Animation core
 
 When making an animation, [ask for missing creative choices](../SKILL.md#ask-before-making-an-animation) before designing the shot, even when a specialist works alone. Reuse the brief from any earlier handoff.
+
+## The 12 principles of animation
 
 Read the [12 principles guide](../../jeeph-animation-packs-direction/references/12-principles.md) once per task. Apply the relevant principles to each animation, model, shot plan or review, including work done by a single specialist.
 
 **The brief comes first.** Preserve the chosen character, rig, style, performance, timing, format and sound requirements. Choose poses, shots and sounds for the current project.
 
-## Build the beat
+### Build the beat
 
 Name the change a viewer should notice. For example, “She saves the spool, but the thread slips over the edge.” Give each beat one main focus. Use the principles to solve the shot; apply only the passes relevant to the request.
 
@@ -16,6 +18,22 @@ Name the change a viewer should notice. For example, “She saves the spool, but
 | Block the action | 2. Anticipation · 4. Straight ahead action and pose to pose · 9. Timing | Pin the decision, contact and changed state. Vary the wait separately from the length of the accent. Flip the keys in order. Animate loose details straight ahead once their attachments work. |
 | Show force and direction | 1. Squash and stretch · 6. Slow in and slow out · 7. Arcs · 10. Exaggeration | Trace the hips and leading tip. Compare spacing into a pause with spacing into an impact. Push one bend, extension or hold. Preserve volume, planted contacts and deliberate hard stops. |
 | Finish the reaction | 5. Follow through and overlapping action · 8. Secondary action | Offset the stops of the body and loose parts. Give the free hand or gaze a reason to move. Hide each extra action and check that restoring it adds attitude without obscuring the result. |
+
+Before setting curves, flip the key poses. Can a viewer identify the intention, the force or contact that changes things, and the result? If the idea is unclear, revise the first ambiguous pose or camera angle.
+
+## Blender animation
+
+Carry the chosen poses, supports and cue times into [Blender animation](blender/animation.md) when planning, keying or reviewing Blender motion. Use only the checks that fit the task. A written plan can describe a test without opening a scene.
+
+| Shot problem | What to do in Blender | What to verify |
+| --- | --- | --- |
+| The intent disappears between poses | [Block the performance](blender/animation.md#block-the-performance). | Hide controls in the shot camera. Check depth and balance in a second view. |
+| A foot slides or a hand slips | [Choose controls and contact space](blender/animation.md#choose-controls-and-contact-space). For a prop, [pose the grip](blender/animation.md#pose-a-grip). | Track the touching patch relative to its support through the hold, switch and release. |
+| A run floats or hitches | [Build a run cycle](blender/animation.md#build-a-run-cycle). | Check loading, push-off, clearance and the return to each support with travel applied once. |
+| A linked part moves twice or detaches | [Separate driven motion from acting](blender/animation.md#separate-driven-motion-from-acting). | Move one input. Inspect the hinge, attachment and free end separately. |
+| Smoothing changes weight or rhythm | [Check curves and playback](blender/animation.md#check-curves-and-playback). | Compare the block and final motion at the same rate. Step through contacts and the actual loop boundary. |
+
+If a held pose fails, [isolate the rig or mesh problem](../../jeeph-animation-packs-character-model/references/blender/rigging-and-hands.md#find-the-failing-layer) on the selected asset. For live work use the [direct Blender MCP workflow](../SKILL.md#blender-mcp-workflow). For visual delivery follow the [render contract](blender-3d-render-contract.md).
 
 ## Coordinate the shot
 

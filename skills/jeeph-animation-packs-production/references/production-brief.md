@@ -26,11 +26,15 @@ For a visual deliverable, follow the [Blender 3D render contract](../../jeeph-pa
 
 ## Shared timing
 
-Use the [animation core](../../jeeph-packs/references/animation-core.md#coordinate-the-shot) and Direction's existing beat times. If a cue sheet already exists, add the relevant columns there. Record the first frame and audio time origin. Label proposed cues and keep a silent brief silent.
+Use the [animation core](../../jeeph-packs/references/animation-core.md#coordinate-the-shot) and Direction's existing beat times. Add relevant columns to the current cue sheet. Record the effective frame rate, first frame and audio time at that frame. Label proposed cues and keep a silent brief silent.
+
+At normal speed, `cue seconds = audio seconds at first frame + (cue frame - first frame) / effective fps`. If frame 101 lines up with 2.00 seconds in the recording at 24 fps, frame 113 lands at 2.50 seconds. Round only when mapping to the destination frame or sample.
 
 | Frame or time | Pose, support and target | Angle, move or cut | Visible change | Sound or silence | Playback check |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
+
+For [Blender motion](../../jeeph-packs/references/blender/animation.md#check-curves-and-playback), mark first touch, load, last held frame, release and reaction as needed. Record the support, the contact point and any control switch. For a loop, distinguish the last displayed frame from the closing key and note the travel per repeat. Check the contact in a fixed view, then through the actual camera move or cut.
 
 For a recorded cue, note the file, in-file anchor, audible onset if known and tail. After retiming, check the affected cut, contact, response and audio together. Check overlap, fades and levels against the delivery requirements.
 

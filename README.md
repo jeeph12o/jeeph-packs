@@ -19,7 +19,7 @@
 I was trying out Gemini Helium and didn’t expect the animation to turn out this well, so I rushed the prompt. That’s why the spelling and grammar are a little off. I even typed “2nd home coming” instead of “The Second Coming.”
 
 <p align="center">
-  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.5/jeeph-packs-v1.9.5.zip">Download core skills v1.9.5</a></strong>
+  <strong><a href="https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.6/jeeph-packs-v1.9.6.zip">Download core skills v1.9.6</a></strong>
   &nbsp; · &nbsp; <a href="#blender-rendering">Rendering</a>
   &nbsp; · &nbsp; <a href="#animation-core">Animation core</a>
   &nbsp; · &nbsp; <a href="#model-packs">Model packs</a>
@@ -37,13 +37,11 @@ I was trying out Gemini Helium and didn’t expect the animation to turn out thi
 
 **Jeeph Packs** is a collection of six [OpenCode](https://opencode.ai/) skills focused on 3D character animation in Blender. Use your own characters or choose a [model pack](#model-packs). Describe a scene and ask for key poses, timing in frames, rig checks or a camera and lighting plan.
 
-## Blender Director and MCP
+## Blender MCP
 
-Jeeph Packs handles creative direction: acting, timing, character requirements and camera intent. When installed, Blender Director selects technical specialists for the shot. They share one Blender MCP connection to inspect the scene, make changes and review key frames.
+Jeeph Packs coordinates Direction, Character Model and Production. It connects directly to Blender through [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) to inspect the scene, make changes and review key frames.
 
-[arjun988/blender-skills](https://github.com/arjun988/blender-skills) provides `blender-director` and the specialist skills for modeling, rigging, animation, lighting and review. [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) provides the MCP server and Blender add-on that let an agent inspect and edit a running Blender scene.
-
-Both projects are separate installs. See [setup and connection check](docs/dependencies.md#live-blender-setup). To test the connection without editing your scene, try:
+Install the MCP server and Blender add-on separately. See [setup and connection check](docs/dependencies.md#live-blender-setup). To test the connection without editing your scene, try:
 
 ```text
 @jeeph-packs Check Blender MCP and report the active camera and frame range. Do not edit the scene.
@@ -61,7 +59,10 @@ Planning, notes and audio-only work can run without Blender. For [sound training
 
 ## Animation core
 
-Jeeph Packs uses the [12 principles of animation](skills/jeeph-packs/references/animation-core.md). Start with `@jeeph-packs` or call Direction, Production or Character Model directly. Your chosen design, rig, style and sound requirements take priority.
+Start with `@jeeph-packs` or call Direction, Character Model or Production directly. All four use the same [animation core](skills/jeeph-packs/references/animation-core.md) and keep your chosen design, rig, style and sound requirements.
+
+1. **[The 12 principles of animation](skills/jeeph-animation-packs-direction/references/12-principles.md).** Plan the poses and timing first. Each principle has a practical test you can repeat from the same camera.
+2. **[Blender animation](skills/jeeph-packs/references/blender/animation.md).** Check the poses in Blender, keep a grip on a moving handle, solve foot slide and review the loop at playback speed. If a pose fails even while held, see [rigging and hands](skills/jeeph-animation-packs-character-model/references/blender/rigging-and-hands.md).
 
 The [rolling spool example](skills/jeeph-packs/references/animation-core.md#example-catch-a-rolling-spool) shows how a single contact frame guides a hand pose, camera angle and sound cue. The [production brief](skills/jeeph-animation-packs-production/references/production-brief.md#shared-timing) keeps those decisions on the same timeline.
 
@@ -75,7 +76,7 @@ The [14-episode study notes](skills/jeeph-animation-packs-direction/references/a
 
 ## Model packs
 
-The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.5/jeeph-packs-v1.9.5.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
+The [core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.6/jeeph-packs-v1.9.6.zip) contains all six skills and no character files. You can skip model downloads entirely, or download a model on its own for Blender.
 
 | Optional download | Contents | Credits and terms |
 | --- | --- | --- |
@@ -108,7 +109,7 @@ One way to time those 48 frames:
 
 ## Install
 
-1. Download and extract the [v1.9.5 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.5/jeeph-packs-v1.9.5.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
+1. Download and extract the [v1.9.6 core ZIP](https://github.com/jeeph12o/jeeph-packs/releases/download/v1.9.6/jeeph-packs-v1.9.6.zip), or use the [six skill folders](skills/) from the source checkout. Character models are optional.
 2. Copy all six folders **inside** [`skills/`](skills/) to one of the locations below. If upgrading, back up your lessons and any `assets/` folders, then merge local edits before replacing files.
 3. In OpenCode, type `@jeeph-packs` followed by your shot brief. If the skills do not appear, use `/reload`.
 
@@ -176,7 +177,7 @@ Install either companion separately by copying its folder from `skills/` into th
 
 | Companion | What it adds | Release |
 | --- | --- | --- |
-| Story Writer (`@story-writer`) | Asks for a format and genre, then writes the script and timed shot list for your animation. | Install the `story-writer` folder separately. |
+| [Story Writer](https://github.com/jeeph12o/tiktok-storyteller) (`@story-writer`) | Writes stories and scripts. Requires [last30days](https://github.com/mvanhorn/last30days-skill) for research before each new story. Recording and animation require an explicit request. | [v2.0.2](https://github.com/jeeph12o/tiktok-storyteller/releases/tag/v2.0.2) |
 | [Story Voice](https://github.com/jeeph12o/story-voice) | Records narration or prepares supplied audio and measures the take for animation. | [v1.0.0](https://github.com/jeeph12o/story-voice/releases/tag/v1.0.0) |
 
 With both installed, try:
@@ -186,8 +187,6 @@ With both installed, try:
 Write a 30-second mystery about Jeeph getting a voice message from tomorrow.
 Record the spoken lines with a local voice. Time the shots to the take at 24 fps.
 ```
-
-Story Writer and Social are separate local previews. For short videos, the published [TikTok Storyteller](https://github.com/jeeph12o/tiktok-storyteller) also works with Story Voice.
 
 ## Model and licenses
 

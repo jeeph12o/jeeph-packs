@@ -1,8 +1,14 @@
 # Changelog
 
+## 1.9.6
+
+- [Animation Core](README.md#animation-core) starts with practical checks for all 12 principles, followed by a Blender guide for blocking, grips, run cycles, curves and playback. The optional [Alan Becker study](README.md#creative-direction) includes timestamped examples of each principle.
+- Added [rigging and hand construction checks](skills/jeeph-animation-packs-character-model/references/blender/rigging-and-hands.md) and [production timing notes](skills/jeeph-animation-packs-production/references/production-brief.md#shared-timing) for contacts, control changes and loop boundaries.
+- Jeeph Packs now coordinates Direction, Character Model and Production itself and connects [directly to Blender through MCP](README.md#blender-mcp).
+
 ## 1.9.5
 
-- Added [Blender Director and MCP integration](README.md#blender-director-and-mcp) with setup instructions and credits for `arjun988/blender-skills` and `ahujasid/blender-mcp`. Both are separate installs.
+- Added [Blender Director and MCP integration](https://github.com/jeeph12o/jeeph-packs/blob/v1.9.5/README.md#blender-director-and-mcp) with setup instructions and credits for `arjun988/blender-skills` and `ahujasid/blender-mcp`. Both are separate installs.
 - Moved the optional Alan Becker study to Creative Direction. The 12 principles remain the shared animation core.
 
 ## 1.9.4

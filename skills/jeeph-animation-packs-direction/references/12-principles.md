@@ -1,24 +1,24 @@
 # The 12 principles in a shot
 
-Use the 12 principles described by Frank Thomas and Ollie Johnston to plan and test drawings, rigs and props. Choose the checks that fit the shot.
+Use the 12 principles described by Frank Thomas and Ollie Johnston to plan and test drawings, rigs and props. Keep the approved style and fixed cues. Choose the checks that fit the shot. When reviewing, find the first unclear beat, change one cause and replay at the same speed, size and camera angle.
 
 ## 1. Squash and stretch
 
-Use shape change to show speed and material. A soft ball flattens broadly; a hard ball can sell the same impact through spacing and a sharp change of direction. Save the longest stretch for the fast approach. Compress on contact or during absorption, then recover.
+Compare two bounces on the same path. Let a soft ball stretch along its fast approach, flatten against the floor, widen across it and recover. Show a hard rebound with spacing and a sharp reversal. If scaling around the center lifts the base or sinks it into the floor, move the center to keep the touching surface in place.
 
-**Check:** Compare rest, maximum stretch and maximum compression. Keep volume consistent. For a deformable 3D part with local Z scale factor `s > 0`, multiply its rest scale by `(1/√s, 1/√s, s)`. On a rigid block character, get the contrast from folded knees and an extended spine first. Keep the shoes anchored.
+**Check:** Compare rest, maximum stretch and maximum compression. To preserve volume under simple local Z scaling by `s > 0`, multiply the rest scales by `(1/√s, 1/√s, s)`. Check the resulting silhouette and contact. On a rigid figure, fold the knees and extend the spine while keeping planted shoes anchored.
 
 ## 2. Anticipation
 
 Give the audience a clue and the character a source of force. A glance can direct attention to a handle before the hand moves. A crouch stores the effort for a leap. A large throw can start with a small forward shift before the backswing.
 
-**Check:** Pause before the release. Can a first-time viewer predict the action and its direction? If the surprise is intentional, decide where their eyes should be when it happens.
+**Check:** Hide the reveal and freeze the preceding pose. Can a first-time viewer point to where the action will happen? In a group, aim the witnesses toward one empty gap before the object enters. Delay a competing glance if it splits attention. For an intentional surprise, decide where the viewer should be looking instead.
 
 ## 3. Staging
 
 Assign one point of interest to each beat. Use pose, contrast, set dressing, framing and pauses to pass attention from one subject to another. Leave room ahead of a moving figure. Show the whole body for a weight transfer and move closer when the expression carries the story.
 
-**Check:** Shrink the frame and mute the shot. If a bright prop wins over the reaching hand, reduce its contrast or delay its movement. Give the viewer time to register the result before starting a reaction.
+**Check:** Shrink the frame and mute the shot. For a slip, can the eye find the hazard, follow the step and see the fall before the witnesses react? If the cause disappears, give it a clear frame or delay a competing movement. For a held pose, try one clue to the previous action, such as an empty box beside an unfinished meal. Remove it if it steals the next beat.
 
 ## 4. Straight ahead action and pose to pose
 
@@ -26,7 +26,7 @@ Choose **pose to pose** for a destination, contact, acting change or synchronize
 
 ### Planning the poses
 
-Decide which parts to animate together and which poses to solve first.
+For a jump across a gap, place the takeoff and landing on their supports first. Set the deepest load and the apex, then choose how the feet clear the edge. Check distance and balance before adding the trailing cloth.
 
 | Pass | Decision across the entire shot | Ready to continue when… |
 |---|---|---|
@@ -39,56 +39,58 @@ A pose can do two jobs: a fingertip touching a target can be both a story key an
 
 Once the torso works, advance frame by frame on the loose parts. Keep each attachment at its moving base; use the tip's previous position to decide its drag. On release, a detached object continues along its own path. See [Rio's passes](rio-star-reach.md) for a complete example.
 
+**Check:** Flip only the story keys, then insert the breakdowns. The intention should survive both passes and the feet should clear the edge in the second. If a loose shape drifts, return to its last useful silhouette and work toward the next known boundary.
+
 ## 5. Follow through and overlapping action
 
 **Drag** is the lag behind a moving leader. **Overlap** gives the parts different starts, turns and stops. **Follow through** carries a part past the leader's stop before settling. Try elbow, forearm, hand in sequence. Give a flexible tip more freedom than a stiff fastening.
 
-**Check:** Step through the stop. Mark the contact, the body settling and the last free part coming to rest. Keep any grip intact. Reduce each successive swing unless a new force enters.
+**Check:** Track the base and tip separately. Mark the leader's start, reversal and stop, then the tip's widest swing and settle. A stem can still lean the old way while its pot reverses. Delaying the whole stem would detach it. Keep the attachment and any grip intact. Reduce each successive swing unless a new force enters.
 
 ## 6. Slow in and slow out
 
-At equal time intervals, close positions mean slow travel; wide gaps mean speed. Cluster samples near a deliberate pause and spread them through a sweep. In a drawing, favor the slower end with extra in-betweens. In Blender, shape the relevant Bézier handles in the Graph Editor.
+At equal time intervals, close positions mean slow travel; wide gaps mean speed. Cluster samples near a deliberate pause and spread them through a sweep. Treat each move between reversals separately. A quick turn followed by a careful return can have two different spacing patterns.
 
-**Check:** Look at neighboring positions on both sides of the fastest frame. Smooth accidental jumps in spacing. A falling object should still gain downward speed into a hard floor; let the collision change its velocity.
+**Check:** For a turn from rest to rest, try six equal-time samples at 0, 5, 25, 75, 95 and 100 percent of the path. Compare with equal distances over the same duration. Ease only where the effort calls for it. A falling object gains downward speed into a hard floor; let the collision change its velocity.
 
 ## 7. Arcs
 
-Trace one landmark at a time. A wrist sweeping around an elbow follows a curve. A ball in free flight can travel steadily sideways while rising and falling under gravity. A head can dip slightly through a turn. Keep straight paths where a rail or a deliberate performance choice calls for them.
+Trace one landmark at a time. A wrist sweeping around an elbow follows a curve. A head can dip slightly through a turn. Keep straight paths where a rail or a deliberate performance choice calls for them.
 
-**Check:** Use onion skins or refreshed Motion Paths. Follow the hips, leading hand and toe separately. Inspect a corner for a real impact or reversal. Where the joint should swing freely, move the breakdown off the straight chord and preserve limb length.
+**Check:** Use onion skins or motion paths. For free flight under uniform gravity in a side view, plot horizontal and vertical positions separately. Horizontal gaps can stay equal while vertical gaps close toward the apex and reopen on descent. For an accidental pointed peak, smooth the height change while preserving sideways progress. For a swinging arm that cuts a straight shortcut, move the breakdown off the chord and preserve limb length.
 
 ## 8. Secondary action
 
 Let a smaller gesture reveal how the character feels. The same knock can feel impatient with a clenched free hand or furtive with a glance over the shoulder. A cuff swinging after the knock is physical overlap. The glance communicates intent.
 
-**Check:** Hide the gesture. The knock should still read. Restore it and check that it changes the attitude while leaving the face, contact and important pause visible.
+**Check:** Hide the gesture. The knock should still read. Restore it and name the attitude it adds. If a gesture hides a crucial expression, compare covering the face with both hands against wiping one cheek and clearing the eyes before the head lifts. Choose the version that reveals or deliberately conceals the thought.
 
 ## 9. Timing
 
 Choose how long each action takes. A quick turn can read as alarm; the same poses spread over more time can suggest scrutiny. Compare two durations before adjusting spacing within the chosen duration. At 24 fps, a change from frame 5 to frame 17 takes 12 intervals, or half a second.
 
-**Check:** Mark contact, reaction and sync cues in frames. Drawing on ones changes the drawing every frame; twos hold each for two frames. At fixed playback fps, vary exposure where it helps clarity and preserve the duration of the beat. In Blender the effective rate is `fps / fps_base`.
+**Check:** Separate duration, spacing and exposure. Vary the interval count on a flexible beat. Lock that duration and change only the distances between poses. Then compare ones and twos: 12 displayed frames can show 12 single-frame drawings or six two-frame holds. Both last half a second at 24 fps. Split a hold if it would bury a required contact. Keep sync cues and the project rate fixed.
 
 ## 10. Exaggeration
 
 Name the idea to strengthen: effort, relief, suspicion. Try a deeper bend, sharper turn or longer pause. Fast accents may need a stronger silhouette or an extra frame to register.
 
-**Check:** Compare two takes at delivery speed. Push one variable until the meaning changes or contact breaks, then back off. Keep the smallest change that communicates the intended idea.
+**Check:** Anchor a gripping hand and move the shoulders and hips farther away within reach. View the entry, peak and exit together at delivery speed. If the accent vanishes, try a clearer peak, then separately try a longer exposure where timing permits. Back off if the grip slips or the emotion changes. Keep the smallest change that communicates the idea.
 
 ## 11. Solid drawing
 
-Construct the pose with volumes, perspective and a ground plane. Use overlaps to show depth and negative space to separate important shapes. In 3D, inspect the support foot, pelvis and weight shift. Vary paired limbs when accidental symmetry makes a pose look flat.
+Construct the pose with volumes, perspective and a ground plane. Turn a box for the torso and wrap cross-contours around the limbs. Check near and far joints against the same floor perspective. Use overlap for depth and negative space for separation. If paired elbows and knees flatten the pose, vary one side's angle, depth or timing. Keep intentional symmetry.
 
-**Check:** At rest, the body should balance over its support. During a lean or step, identify what catches the weight next. Check a second view for joint flips or penetration, then judge the silhouette from the shot camera.
+**Check:** For a figure standing still on both feet, drop a line from the center of mass toward the floor. If it lands outside the base of support, shift the hips or move a foot. During a step, identify what catches the weight next. Check a second view for joint flips or penetration, then judge the silhouette from the shot camera.
 
 ## 12. Appeal
 
 Decide what makes this character interesting. Vary the large shapes, emphasize a characteristic proportion and simplify details that hide the expression. With a fixed rig, use posture and gesture to express the same choices.
 
-**Check:** Compare the neutral pose and the reaction at thumbnail size. Can the viewer recognize the character and describe the attitude? If the pose feels generic, try a different distribution of weight before adding decoration.
+**Check:** Make three thumbnail comparisons between neutral and reaction. Read the silhouettes, then vary one proportion or redistribute the weight on a fixed rig, then hide small costume details. Keep the simplest version that preserves identity and attitude. Repeat for a threatening pose: a distinctive, unsettling shape can have appeal.
 
 ## Applying the guide in production
 
-In Blender, preview blocking with Constant interpolation on a working copy. Keep a reference preview. Smooth only the channels that need it and compare both versions from the same camera. For a loop, check the gap across the seam against its neighbors. For a hand planted on a moving object, measure drift relative to the object.
+For Blender motion, continue with the second part of [Animation Core](../../jeeph-packs/references/animation-core.md#blender-animation) for stepped blocking, support changes, curve edits and loop checks.
 
 These review techniques draw on Harvey Newman's guides to [blocking and polish](https://anim.works/blocking-spline-polish-animation-passes) and [onion skinning and motion paths](https://anim.works/onion-skinning-ghosting-animation). Use the [shot checklist](shot-checklist.md) for a quick pass.

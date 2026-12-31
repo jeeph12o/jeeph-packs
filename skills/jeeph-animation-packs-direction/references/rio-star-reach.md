@@ -8,7 +8,7 @@ This is a standalone timing study; it does not depend on a character rig or help
 
 ## Build the jump in passes
 
-Use the [08:36 sequence](https://www.youtube.com/watch?v=uDqjIdI4bF4&t=516s). Read the rows by pass first, then play the poses in frame order.
+Use the [pose planning passes](12-principles.md#planning-the-poses). Read the rows by pass first, then play the poses in frame order.
 
 | Pass | Frames | Pose and purpose | Check before continuing |
 |---|---|---|---|

@@ -7,7 +7,7 @@ description: Direct and review 2D or 3D performance using the 12 principles of a
 
 ## Animation core
 
-For every performance, including direct calls to this skill, apply [the 12 principles of animation](../jeeph-packs/references/animation-core.md). Reuse the shared guide if already loaded.
+For every performance, including direct calls, follow the [shared animation core](../jeeph-packs/references/animation-core.md) once. Apply [the 12 principles of animation](references/12-principles.md) first. For motion in Blender, test the chosen poses and timing with the second part, [Blender animation](../jeeph-packs/references/animation-core.md#blender-animation).
 
 Start with one sentence a viewer could infer from the action alone. Identify the character's intention, the moment it becomes visible, and what changes afterward.
 
@@ -18,6 +18,9 @@ Block the thought with the head, chest, hands and supporting foot. Check the key
 Follow the requested performance style. If the user requests the [Alan Becker study](references/alan-becker/study.md) or names Alan Becker or Studio 3D as a creative reference, use the [performance lessons](references/alan-becker/performance.md) and pass the relevant cues to Character Model and Production.
 
 ## Choose the work
+
+- **Run cycle:** choose the attitude and cadence, then [check contacts, flight and stride travel](../jeeph-packs/references/blender/animation.md#build-a-run-cycle). Preserve any deliberate asymmetry.
+- **Catch, carry or release a prop:** mark first touch, the load and the first visible gap. [Pose the grip](../jeeph-packs/references/blender/animation.md#pose-a-grip) and check the hand against the moving surface.
 
 - **Fight or group action:** mark the approach, contact or miss, recipient's change of balance and next support. Stagger witnesses' reactions so the decisive hand and its target stay visible. Test the exchange without trails or impact sounds.
 
@@ -43,7 +46,7 @@ Follow the requested performance style. If the user requests the [Alan Becker st
 ## Work in passes
 
 1. **Set the intention and constraints.** Record the frame rate, duration, style, contacts, sync cues, and the viewer's focus for each beat. Mark assumptions.
-2. **Block the complete action.** Follow the [08:36 demonstration](https://www.youtube.com/watch?v=uDqjIdI4bF4&t=516s): story keys, extremes, breakdowns, then in-betweens. Check each pass across the whole shot before refining it.
+2. **Block the complete action.** Follow the [pose planning passes](references/12-principles.md#planning-the-poses): story keys, extremes, breakdowns, then in-betweens. Check each pass across the whole shot before refining it.
 3. **Shape weight and timing.** Mark first touch, compression, release, reaction and recovery where present. Trace the weight-bearing mass and leading limb. Preserve plants, grips and fixed sync points. If a repeated move feels mechanical, vary the wait before it separately from the duration of the move.
 4. **Add performance detail.** Refine facial acting and hand gestures around the blocked contacts. For emotional changes or expressive reactions, read [Facial expression acting](references/facial-expression-acting.md). Let clothing and loose parts follow the main action. Keep secondary gestures subordinate to the intended focus.
 5. **Review against playback.** Compare blocking and final motion at the same speed and framing. Label checks as unverified when playback evidence is unavailable.

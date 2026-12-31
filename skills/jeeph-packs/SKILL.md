@@ -25,7 +25,10 @@ Skip this questionnaire for advice, reviews, planning alone, standalone assets, 
 
 ## Animation core
 
-For every animation, model, shot plan or review, apply [the 12 principles of animation](references/animation-core.md) before making creative choices. Read the shared guide once and give Direction, Character Model and Production the same intent, constraints and cue times.
+Read the [shared animation core](references/animation-core.md) once per task. Give Direction, Character Model and Production the same intent, constraints and cue times.
+
+1. **[The 12 principles of animation](references/animation-core.md#the-12-principles-of-animation).** Start every animation, model, shot plan or review here. Establish what changes, where the viewer looks and how the action carries weight.
+2. **[Blender animation](references/blender/animation.md).** For Blender motion, take those decisions into blocking, controls, grips, run cycles, curves and playback checks. Keep fixed contacts and sync cues intact.
 
 Use the requested design and source for character identity and asset selection. Apply the core to how the character moves, how the shot is framed and how the action sounds. Keep ordinary production independent of training and optional add-ons.
 
@@ -37,19 +40,9 @@ Animation Direction leads acting, poses and timing. Use the [optional Alan Becke
 
 Render animations, reanimations, previews and finished stories in Blender 3D. Preserve the user's style, existing art direction and reference matches. Pass the chosen look and timings to Production through both reanimation branches and Story Writer handoffs. Follow the [Blender 3D render contract](references/blender-3d-render-contract.md) for the editable `.blend` and verified render. Keep advice, notes, planning, sound and maintenance within their stated scope.
 
-## Blender Director integration
-
-For Blender asset work, technical planning, scene reviews and shot production, automatically load or reuse `blender-director` from [arjun988/blender-skills](https://github.com/arjun988/blender-skills) when installed before choosing specialists or operating Blender. Invoking Jeeph Packs alone is sufficient. Resolve skills from the current catalog and read their `SKILL.md` files at the listed paths. Resolve Director's references relative to its own folder. Skip this handoff for purely creative advice, audio-only work, reference filing, skill maintenance and connection-only checks.
-
-- **Jeeph Packs leads creative direction.** Animation Direction sets acting, choreography, poses, contacts and timing. Character Model defines appearance, rig requirements and controls. Production defines staging, camera intent, lighting, effects, audio cues and delivery. Carry the user's references, style, cue times and constraints into one shared brief. Review the result against those choices.
-- **Blender Director leads technical execution.** Use its full Skill Routing table and, for complex tasks, its `references/skill-routing.md`. Select and read the relevant primary and supporting skills for each phase, including style and validation where applicable. List the selected skills and roles in the same brief before production. Reuse loaded skills and add specialists as needs change. For example, a character walk may need `rigging` and `animation`, while a lighting correction may only need `lighting` and `lookdev`.
-- **Run one workflow.** Director sequences the technical passes, executes through the MCP workflow below and validates the result. Keep the requested scope, creative choices and Jeeph render contract intact. Use game budgets and engine exports only for relevant deliverables. Resolve technical problems within the brief and flag any tradeoff that requires changing the user's intent.
-
-If Director or a selected specialist is unavailable, name the missing skill, continue supported work with the available Jeeph skills and MCP tools, and report any unverified steps.
-
 ## Blender MCP workflow
 
-Use the configured [Blender MCP server](https://github.com/ahujasid/blender-mcp) by default whenever Jeeph Packs needs to inspect, build, animate, preview or render a Blender scene. Share one connection and one set of scene checks across Director and the selected specialists. Skip MCP for advice, planning from supplied material, audio-only work and skill maintenance unless the request needs live scene data.
+Jeeph Packs coordinates Blender work directly through the configured [Blender MCP server](https://github.com/ahujasid/blender-mcp). Use one connection and share scene checks across Direction, Character Model and Production. Review each pass against the shared brief. Skip MCP for advice, planning from supplied material, audio-only work and skill maintenance unless the request needs live scene data.
 
 1. **Check the connection.** Inspect the available Blender tools. Use the tool names and parameters exposed by the connected version. Call `get_addon_status` once at the start of live work, then `get_scene_info` with settings. Confirm the target file, scene, camera, frame range and relevant objects before editing. For a connection test, report the result and stop here.
 2. **Work in passes.** Use the available MCP tools directly, including `execute_blender_code` for focused Blender Python changes. Keep reviews read-only. Protect existing work with a separate copy before destructive edits. Recheck affected objects and settings after each major pass. If a call times out, inspect the scene before retrying to avoid duplicating edits.

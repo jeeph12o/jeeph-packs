@@ -7,9 +7,9 @@ description: Design and rig Blender characters using the 12 principles of animat
 
 ## Animation core
 
-For every character, apply [the 12 principles of animation](../jeeph-packs/references/animation-core.md). Begin with the supplied files and requested design. For an original character, choose a silhouette, proportions and colors that suit the brief. Make the attitude readable at thumbnail size.
+Follow the [shared animation core](../jeeph-packs/references/animation-core.md) even when working alone. Apply the 12 principles of animation first. Begin with the supplied files and requested design. For an original character, choose a silhouette, proportions and colors that suit the brief. Make the attitude readable at thumbnail size.
 
-Test silhouette, joint movement, support, reach and prop contact on the selected rig. Preserve the existing face, materials, control names and hierarchy when adapting a model.
+For motion tests, continue to [Blender animation](../jeeph-packs/references/animation-core.md#blender-animation). Check joint movement, support, reach and prop contact on the selected rig. Preserve the existing face, materials, control names and hierarchy when adapting a model.
 
 Choose character shapes and materials to suit the design, reference and scene. Pass presentation lighting and renders to Production. Keep supplied rigs and their materials intact.
 
@@ -35,6 +35,7 @@ For a supported swing, inverted tuck or grip transfer, run the [rope swing pose 
 2. **Inspect the source.** Review the existing file and its collections, object names, materials, scale, origin, and rig before editing. Preserve source structure where practical. Do not clear or overwrite an existing scene without an explicit request.
 3. **Establish the silhouette.** Check front, side, and three-quarter views. Resolve proportion, balance, and readable negative space before adding small details.
 4. **Build for the intended motion.** Keep pivots and control names understandable. Add only the joints, constraints, facial controls, and secondary controls needed for the requested actions. For a fight-capable rig, support a grounded guard, deep evade, long lunge, torso turn, contact, recoil, fall, and recovery without turning speed smears or impact shapes into rig controls.
+   - For skeleton fitting, binding, IK, mechanical links, hand sculpting or finger controls, use [Blender rigging and hands](references/blender/rigging-and-hands.md). When a pose fails, isolate the control, joint or surface before editing the rig.
    - For speaking or emotionally expressive characters, use the [facial controls and speech pose tests](references/model-rig-review.md#facial-controls) to check brows, eyelids, gaze, mouth and useful combinations. Document the available controls for Animation Direction.
    - For a flexible accessory or a large lock of hair, follow [Floppy and jiggle rigs](references/floppy-jiggle-rig.md). Test the bend by hand before connecting the handles to Production's rigid bodies.
 5. **Test representative poses.** Check neutral, crouch, reach, turn, and contact poses as relevant. For action rigs, include anticipation, a long line of attack, an off-balance pose, and a held recovery. Look for joint flips, mesh intersections, foot or hand control drift, facial readability, and unwanted deformation.

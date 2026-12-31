@@ -7,7 +7,9 @@ description: Plan and render Blender 3D shots with the 12 principles of animatio
 
 ## Animation core
 
-For every production task, including camera-only and sound-only requests, apply [the 12 principles of animation](../jeeph-packs/references/animation-core.md). Reuse the same beat times as Direction. Work only on the requested parts.
+For every production task, including camera-only and sound-only requests, start with the 12 principles of animation in the [shared animation core](../jeeph-packs/references/animation-core.md). Reuse Direction's beat times. Work only on the requested parts.
+
+For motion in Blender, continue to [Blender animation](../jeeph-packs/references/animation-core.md#blender-animation). Use the [shared timing sheet](references/production-brief.md#shared-timing) to check that the camera, effects and sound preserve the contact, release and reaction through cuts and retimes.
 
 Start from the change the viewer needs to see or hear. Keep a stable landmark through the action. Test a side view for clearance, a three-quarter view for depth or separated hands, a high view for layout and a low view for scale. Choose the simplest angle that shows the cause and result. Hold through a weight transfer unless the move reveals something essential.
 
