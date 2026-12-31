@@ -21,7 +21,7 @@ jobs:
           test -s docs/helium-sunlight.jpg
           test ! -e skills/jeeph-animation-packs-production/scripts/sunlight.py
           test -s skills/jeeph-packs/references/animation-core.md
-          test -s skills/jeeph-packs/references/alan-becker/animation-core.md
+          test -s skills/jeeph-animation-packs-direction/references/alan-becker/study.md
           test -s skills/jeeph-animation-packs-production/scripts/helium.py
           python -m py_compile skills/jeeph-animation-packs-production/scripts/helium.py
           test -f LICENSE-JEEPH.md

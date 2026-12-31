@@ -1,10 +1,10 @@
 # Alan Becker study (optional)
 
-Use this study of [Alan Becker's published animations](https://www.youtube.com/@alanbecker) only when requested or when the brief names Alan Becker or Studio 3D as a reference. Follow the [shared animation core](../animation-core.md) for general guidance. Treat source frames and timings as examples.
+Use this study of [Alan Becker's published animations](https://www.youtube.com/@alanbecker) only when requested or when the brief names Alan Becker or Studio 3D as a reference. Follow the [shared animation core](../../../jeeph-packs/references/animation-core.md) for general guidance. Treat source frames and timings as examples.
 
 ## Coordinate the shot
 
-- **Performance, lessons 01 to 05:** Use [timing, acting, weight, fights and groups](../../../jeeph-animation-packs-direction/references/alan-becker/performance.md). Show what changed for the other character or object. For a group, choose who leads and who reacts next.
+- **Performance, lessons 01 to 05:** Use [timing, acting, weight, fights and groups](performance.md). Show what changed for the other character or object. For a group, choose who leads and who reacts next.
 - **Camera and editing, 06 to 08:** Use [camera position, motion and cuts](../../../jeeph-animation-packs-production/references/alan-becker/scene-and-sound.md#06-camera-position). Try a held view first. A move or cut should reveal a relationship, shift attention or show a consequence.
 - **World and effects, 09 to 12:** Use [power rules, effects and interactions](../../../jeeph-animation-packs-production/references/alan-becker/scene-and-sound.md#09-power-rules). Establish the origin, path, limit and changed state. Check the action with trails and flashes hidden.
 - **Sound, 13 and 14:** Use [sound effects](../../../jeeph-animation-packs-production/references/alan-becker/scene-and-sound.md#13-sound-effects-from-picture) and [sync and mixing](../../../jeeph-animation-packs-production/references/alan-becker/scene-and-sound.md#14-synchronization-and-mixing). Choose what the listener should notice. Keep proposed cues, measured events and listening judgments separate.

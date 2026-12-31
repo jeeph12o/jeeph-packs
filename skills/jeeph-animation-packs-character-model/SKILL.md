@@ -13,7 +13,7 @@ Test silhouette, joint movement, support, reach and prop contact on the selected
 
 Choose character shapes and materials to suit the design, reference and scene. Pass presentation lighting and renders to Production. Keep supplied rigs and their materials intact.
 
-## Optional Alan Becker study
+## Creative direction
 
 For an explicitly requested Alan Becker study or Studio 3D rig check, use [silhouette, joint, prop and export checks](references/alan-becker/stick-figures.md) and [support and reach, lesson 15](references/alan-becker/support-and-reach.md). Reserve Studio 3D control names, dimensions and test values for those rigs.
 

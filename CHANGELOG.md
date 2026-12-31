@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.5
+
+- Added [Blender Director and MCP integration](README.md#blender-director-and-mcp) with setup instructions and credits for `arjun988/blender-skills` and `ahujasid/blender-mcp`. Both are separate installs.
+- Moved the optional Alan Becker study to Creative Direction. The 12 principles remain the shared animation core.
+
 ## 1.9.4
 
 - Added a shared brief for animation, reanimation and animated previews. Reuse the user's choices and references, ask about missing movement, art style and lighting choices together, and record any decisions left to the team.

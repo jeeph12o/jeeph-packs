@@ -2,6 +2,14 @@
 
 For planning, timing and acting advice, install the six Jeeph folders as described in the [README](../README.md#install). [OpenCode](https://opencode.ai/docs/skills/) discovers each skill by its folder name. Try `@jeeph-packs Plan a two-second reaction shot at 24 fps.` This needs no research tools or rendering software.
 
+## Live Blender setup
+
+1. Install [Blender](https://www.blender.org/download/). Follow [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) to install its add-on, configure the MCP server in your agent and connect the running Blender instance. Use a trusted local connection because the server can execute Python in your scene.
+2. For technical skill routing, install [arjun988/blender-skills](https://github.com/arjun988/blender-skills) for your agent. Keep the shared references with the skills. Confirm your catalog lists `blender-director` and the specialists you need. Reuse your existing Blender MCP server.
+3. Open the intended scene. Ask `@jeeph-packs` for a connection check. Confirm the reported scene, camera and frame range before editing. See the [live workflow](../skills/jeeph-packs/SKILL.md#blender-mcp-workflow) for tool calls and preview checks.
+
+Planning from a brief works without either integration. If the connection fails, a saved file can support local background work. Reconnect for unsaved scene changes. Keep rendering local unless you approve a paid or cloud operation.
+
 ## Tools the pack uses on demand
 
 | Task | Tool and setup | If unavailable |

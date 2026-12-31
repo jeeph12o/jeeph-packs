@@ -29,13 +29,34 @@ For every animation, model, shot plan or review, apply [the 12 principles of ani
 
 Use the requested design and source for character identity and asset selection. Apply the core to how the character moves, how the shot is framed and how the action sounds. Keep ordinary production independent of training and optional add-ons.
 
-## Optional Alan Becker study
+## Creative direction
 
-Use the [Alan Becker study](references/alan-becker/animation-core.md) only when the user requests it or identifies Alan Becker or Studio 3D as the project reference. Selecting a rig alone does not set the animation style.
+Animation Direction leads acting, poses and timing. Use the [optional Alan Becker study](../jeeph-animation-packs-direction/references/alan-becker/study.md) only when requested or when the brief names Alan Becker or Studio 3D as a creative reference. A rig choice alone does not select a style.
 
 ## Blender 3D delivery
 
 Render animations, reanimations, previews and finished stories in Blender 3D. Preserve the user's style, existing art direction and reference matches. Pass the chosen look and timings to Production through both reanimation branches and Story Writer handoffs. Follow the [Blender 3D render contract](references/blender-3d-render-contract.md) for the editable `.blend` and verified render. Keep advice, notes, planning, sound and maintenance within their stated scope.
+
+## Blender Director integration
+
+For Blender asset work, technical planning, scene reviews and shot production, automatically load or reuse `blender-director` from [arjun988/blender-skills](https://github.com/arjun988/blender-skills) when installed before choosing specialists or operating Blender. Invoking Jeeph Packs alone is sufficient. Resolve skills from the current catalog and read their `SKILL.md` files at the listed paths. Resolve Director's references relative to its own folder. Skip this handoff for purely creative advice, audio-only work, reference filing, skill maintenance and connection-only checks.
+
+- **Jeeph Packs leads creative direction.** Animation Direction sets acting, choreography, poses, contacts and timing. Character Model defines appearance, rig requirements and controls. Production defines staging, camera intent, lighting, effects, audio cues and delivery. Carry the user's references, style, cue times and constraints into one shared brief. Review the result against those choices.
+- **Blender Director leads technical execution.** Use its full Skill Routing table and, for complex tasks, its `references/skill-routing.md`. Select and read the relevant primary and supporting skills for each phase, including style and validation where applicable. List the selected skills and roles in the same brief before production. Reuse loaded skills and add specialists as needs change. For example, a character walk may need `rigging` and `animation`, while a lighting correction may only need `lighting` and `lookdev`.
+- **Run one workflow.** Director sequences the technical passes, executes through the MCP workflow below and validates the result. Keep the requested scope, creative choices and Jeeph render contract intact. Use game budgets and engine exports only for relevant deliverables. Resolve technical problems within the brief and flag any tradeoff that requires changing the user's intent.
+
+If Director or a selected specialist is unavailable, name the missing skill, continue supported work with the available Jeeph skills and MCP tools, and report any unverified steps.
+
+## Blender MCP workflow
+
+Use the configured [Blender MCP server](https://github.com/ahujasid/blender-mcp) by default whenever Jeeph Packs needs to inspect, build, animate, preview or render a Blender scene. Share one connection and one set of scene checks across Director and the selected specialists. Skip MCP for advice, planning from supplied material, audio-only work and skill maintenance unless the request needs live scene data.
+
+1. **Check the connection.** Inspect the available Blender tools. Use the tool names and parameters exposed by the connected version. Call `get_addon_status` once at the start of live work, then `get_scene_info` with settings. Confirm the target file, scene, camera, frame range and relevant objects before editing. For a connection test, report the result and stop here.
+2. **Work in passes.** Use the available MCP tools directly, including `execute_blender_code` for focused Blender Python changes. Keep reviews read-only. Protect existing work with a separate copy before destructive edits. Recheck affected objects and settings after each major pass. If a call times out, inspect the scene before retrying to avoid duplicating edits.
+3. **Inspect the shot.** Use `look(mode="frames", view="camera", frames=[...])` at key poses, contacts, cuts and the first and last frames. Check timing, silhouettes, foot sliding, clipping and framing. Use `look(mode="camera", shading="rendered")` for material and lighting proofs. Correct issues within scope and recheck the affected frames.
+4. **Verify delivery.** For requested renders, follow the Blender 3D render contract above. Reopen the saved copy in a separate Blender process, then inspect the actual output for dimensions, frame count, timing and requested audio sync. Distinguish previews from final renders. Use local rendering by default. Obtain explicit approval before paid or cloud operations.
+
+If MCP is unavailable, report the specific failure. Use local Blender in background mode for file-based work when the correct input is available and the task allows it. If the task depends on an unsaved live scene, preserve it and explain what needs reconnecting. State which checks remain unverified.
 
 ## Load the Jeeph skills
 

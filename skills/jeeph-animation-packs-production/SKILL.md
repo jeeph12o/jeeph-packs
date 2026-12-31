@@ -11,7 +11,7 @@ For every production task, including camera-only and sound-only requests, apply 
 
 Start from the change the viewer needs to see or hear. Keep a stable landmark through the action. Test a side view for clearance, a three-quarter view for depth or separated hands, a high view for layout and a low view for scale. Choose the simplest angle that shows the cause and result. Hold through a weight transfer unless the move reveals something essential.
 
-## Optional Alan Becker study
+## Creative direction
 
 When the user requests the study or names Alan Becker or Studio 3D as a production reference, use the relevant [camera, effects and sound lessons 06 to 14](references/alan-becker/scene-and-sound.md).
 

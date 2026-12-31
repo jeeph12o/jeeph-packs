@@ -9,13 +9,13 @@ description: Direct and review 2D or 3D performance using the 12 principles of a
 
 For every performance, including direct calls to this skill, apply [the 12 principles of animation](../jeeph-packs/references/animation-core.md). Reuse the shared guide if already loaded.
 
-## Optional Alan Becker study
-
-When the user requests the study or names Alan Becker or Studio 3D as a performance reference, use [performance lessons 01 to 05](references/alan-becker/performance.md).
-
 Start with one sentence a viewer could infer from the action alone. Identify the character's intention, the moment it becomes visible, and what changes afterward.
 
 Block the thought with the head, chest, hands and supporting foot. Check the key poses small, with labels and effects hidden. For a speaking or expressive character, preserve the take and refine the face over that body action. For a close-up, test the visible gaze and head turn in the actual crop.
+
+## Creative direction
+
+Follow the requested performance style. If the user requests the [Alan Becker study](references/alan-becker/study.md) or names Alan Becker or Studio 3D as a creative reference, use the [performance lessons](references/alan-becker/performance.md) and pass the relevant cues to Character Model and Production.
 
 ## Choose the work
 
